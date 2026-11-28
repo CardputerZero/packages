@@ -1,7 +1,7 @@
 {
   "title": "zread",
   "summary": "A lightweight, distraction-free TUI e-reader written in Rust",
-  "description": "A lightweight, distraction-free TUI e-reader written in Rust (ratatui + crossterm) for the M5Stack Cardputer Zero (aarch64 Linux, 320×170 display) and other small-screen handhelds. Retains reading settings and location.",
+  "description": "A lightweight, distraction-free TUI e-reader written in Rust (ratatui + crossterm) for the M5Stack Cardputer Zero (aarch64 Linux, 320×170 display) and other small-screen handhelds. Retains reading settings and location. Search Gutenberg.org and Standard Ebooks by default with a fallback to the Internet Archive to try and find the book you are looking for.",
   "categories": [
     "Media",
     "Other"
@@ -27,5 +27,5 @@
   ],
   "icon": "zread_icon.png",
   "published_at": "2026-11-22T03:39:42+00:00",
-  "updated_at": "2026-11-26T00:23:15+00:00"
+  "updated_at": "2026-11-28T21:03:17+00:00"
 }
