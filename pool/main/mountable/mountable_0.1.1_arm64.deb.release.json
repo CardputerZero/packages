@@ -1,0 +1,11 @@
+{
+  "filename": "mountable_0.1.1_arm64.deb",
+  "url": "https://github.com/s0liton/packages/releases/download/czdev-buffer/mountable_0.1.1_arm64.deb",
+  "sha256": "1f81366d246d9d381baa32b758fb1688d2943246db05870c75a71e3abc7bedb3",
+  "size": 70036,
+  "package": "mountable",
+  "version": "0.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "s0liton",
+  "uploader_email": "s0liton@users.noreply.github.com"
+}
