@@ -1,0 +1,28 @@
+{
+  "title": "YubiKey OTP",
+  "summary": "Read the TOTP codes stored on your YubiKey",
+  "description": "Shows the OATH codes stored on a plugged-in YubiKey, the same accounts Yubico Authenticator lists, on the Cardputer Zero's screen.\n\n- TOTP codes for every account, with a countdown to the next code\n- Enter shows the selected code full screen in large digits\n- Touch-required and HOTP accounts calculate on Enter (touch the key when asked)\n- Asks for the OATH password if the key has one; nothing is saved\n\nSet the USB switch to Host and plug the key into the port under it (an OTG adapter for USB-A keys). F and X scroll, Enter shows the code, R refreshes, Esc goes back or quits.\n\nThe package installs pcscd and python3-ykman, enables pcscd's socket so the daemon starts only when the app opens, and adds a polkit rule letting members of the users or sudo group reach the smart card daemon from apps and SSH. Tested with a YubiKey 5 NFC.",
+  "categories": [
+    "Security"
+  ],
+  "license": "MIT",
+  "source_repo": "https://github.com/maxrenke/cardputerzero-yubikey-otp",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "author": {
+    "display_name": "Max Renke",
+    "github": "maxrenke"
+  },
+  "screenshots": [
+    "screenshots/1-list.png",
+    "screenshots/2-code.png"
+  ],
+  "icon": "icon.png"
+}
