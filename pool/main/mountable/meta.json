@@ -1,36 +1,35 @@
 {
   "title": "Mountable",
-  "summary": "Turn your Cardputer into a dynamic and bootable USB or CD drive",
-  "description": "Whenever you need to install an OS or boot a live CD, you need to image a USB drive (or burn a disk). With Mountable, you turn your Cardputer Zero into a bootable dynamic USB or CD-ROM drive with the image of your choice. Put your own images on the SD card or download through the provided list of OSes and disk images.",
+  "summary": "Boot computers from ISOs and disk images over USB",
+  "description": "Turns the Cardputer Zero into a USB drive that can present any ISO or disk image. Pick an image on the device, plug it into a computer and boot from it.\n\n- Mount ISOs and raw disk images as a USB disk or CD-ROM, read-only or writable\n- Download images from a built-in catalog of over 100 systems, verified by SHA-256\n- Optional files drive presented next to the image, for drivers and other files\n- Mounts and downloads keep running after you leave the app\n- On-screen guidance when the cable is unplugged or the Host/Slave switch is in the wrong position\n\nControlling the USB port needs administrator rights, so the app asks for the device password when it opens. The password is used once to start the app's service and is not saved. The service stops by itself once the app is closed and nothing is mounted or downloading; the package installs no sudoers file and no always-on service.\n\nNavigate with F (up), X (down), Z (left) and C (right) or the arrow keys; Enter selects and Esc goes back. Your own images go in /srv/mountable/images.",
   "categories": [
-    "System Tools",
-    "Media"
+    "System Tools"
   ],
-  "license": "GPL-3.0",
-  "share_code": "MTBL",
+  "license": "GPL-3.0-only",
+  "share_code": "MNTB",
   "source_repo": "https://github.com/s0liton/Mountable",
   "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
     "additional_hardware": false,
     "background_service": true,
-    "camera": false,
-    "external_display": false,
-    "imu": false,
-    "microphone": false,
-    "network": true
+    "external_display": false
   },
   "author": {
-    "display_name": "s0liton",
+    "display_name": "Pedro Santos",
     "github": "s0liton"
   },
   "screenshots": [
-    "screenshots/screenshot-0.png",
-    "screenshots/screenshot-1.png",
-    "screenshots/screenshot-2.png",
-    "screenshots/screenshot-3.png",
-    "screenshots/screenshot-4.png",
-    "screenshots/screenshot-5.png"
+    "screenshots/1-home.png",
+    "screenshots/2-connect.png",
+    "screenshots/3-images.png",
+    "screenshots/4-catalog.png",
+    "screenshots/5-versions.png",
+    "screenshots/6-settings.png"
   ],
-  "icon": "mountable_icon.png",
+  "icon": "icon.png",
   "published_at": "2026-11-18T05:28:50+00:00",
-  "updated_at": "2026-11-18T05:28:50+00:00"
+  "updated_at": "2026-11-29T00:21:36+00:00"
 }
