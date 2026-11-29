@@ -1,0 +1,11 @@
+{
+  "filename": "qso-zero_0.2.10_arm64.deb",
+  "url": "https://github.com/CzarD0mn/packages/releases/download/czdev-buffer/qso-zero_0.2.10_arm64.deb",
+  "sha256": "44d50d9e23363b3b791a33ac0ee4e400fcced1c64795166a863bc9574e143b82",
+  "size": 1893524,
+  "package": "qso-zero",
+  "version": "0.2.10",
+  "architecture": "arm64",
+  "uploaded_by": "CzarD0mn",
+  "uploader_email": "CzarD0mn@users.noreply.github.com"
+}
