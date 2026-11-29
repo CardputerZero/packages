@@ -1,0 +1,11 @@
+{
+  "filename": "cwdecoder_0.1.2-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/gregweir-5d7c69c8-540e-4431-bfb8-bb038a298ffd__cwdecoder_0.1.2-1_arm64.deb",
+  "sha256": "fd320b0a26f54cde89fbd91282c007f9363006fb8525e0551f14ac4a25209f6c",
+  "size": 685258,
+  "package": "cwdecoder",
+  "version": "0.1.2-1",
+  "architecture": "arm64",
+  "uploaded_by": "gregweir",
+  "uploader_email": "gregweir@users.noreply.github.com"
+}
