@@ -10,7 +10,7 @@
     "screenshots/player.png",
     "screenshots/account.png"
   ],
-  "description": "An unofficial YouTube client sized for the 320x170 screen. Three tabs (For you, Subs, Account), search, compact lists with tiny thumbnails, and one key to start watching. Plays 240p H.264 with sound in software via FFmpeg, seeks with the arrow keys. Search and playback work signed out; to see your own feeds, send a cookies.txt from a phone or computer to the QR-code page on the Account tab. Uses yt-dlp, which the app installs into its own folder on first launch (about 60 MB, needs internet) and can update with U. Not made by or affiliated with Google or YouTube.",
+  "description": "An unofficial YouTube client sized for the 320x170 screen. Three tabs (For you, Subs, Account), search, compact lists with tiny thumbnails, and one key to start watching. Plays 240p H.264 with sound in software via FFmpeg; the arrow keys seek.\n\nNo account needed: search and playback work signed out, and For you shows popular videos.\n\nSIGNING IN (optional: your own For you, Subs, History, Watch later and Liked videos)\n1. On the device: Account tab (3) > Sign in. Leave the QR code and address on screen.\n2. On your computer, open a PRIVATE window and sign in to youtube.com.\n3. Copy that window's cookies:\n- Safari: Develop > Show Web Inspector > Network, reload, right-click the www.youtube.com row of type \"document\" > Copy as cURL\n- Chrome / Edge / Brave: the \"Get cookies.txt LOCALLY\" extension (allow it in Incognito) > Export\n- Firefox: F12 > Network, reload, right-click the www.youtube.com page row > Copy Value > Copy as cURL\n4. Open the address shown on the device, paste (or choose the file) and press \"Send to device\".\n5. Close the private window, without signing out. No browser uses that session any more, so YouTube doesn't rotate it and the sign-in lasts for months.\nIf ZeroTube ever says \"Sign-in expired\", do the steps again. Treat the cookies like a password; they only go to your device.\n\nFull step-by-step guide and troubleshooting:\ngithub.com/shrimpapplepro/zerotube/blob/main/docs/sign-in.md\n\nUses yt-dlp, which the app installs into its own folder on first launch (about 60 MB, needs internet) and can update with U. Not made by or affiliated with Google or YouTube.",
   "license": "MIT",
   "source_repo": "https://github.com/shrimpapplepro/zerotube",
   "icon": "zerotube.png",
@@ -29,5 +29,5 @@
     "display_name": "shrimpapplepro"
   },
   "published_at": "2026-11-26T14:01:41+00:00",
-  "updated_at": "2026-11-28T23:57:31+00:00"
+  "updated_at": "2026-11-29T16:36:27+00:00"
 }
