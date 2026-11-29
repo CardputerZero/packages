@@ -9,27 +9,27 @@
   "share_code": "QSOZ",
   "source_repo": "https://github.com/CzarD0mn/QSO-Zero",
   "permissions": {
-    "camera": false,
-    "microphone": false,
-    "imu": false,
-    "network": true,
     "additional_hardware": true,
     "background_service": false,
-    "external_display": true
+    "camera": false,
+    "external_display": true,
+    "imu": false,
+    "microphone": true,
+    "network": true
   },
   "author": {
     "display_name": "CzarD0mn",
     "github": "CzarD0mn"
   },
   "screenshots": [
-    "screenshots/screenshot-ft8.png",
-    "screenshots/screenshot-js8.png",
-    "screenshots/screenshot-wspr.png",
-    "screenshots/screenshot-setup.png"
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
   ],
-  "icon": "icon-256.png",
+  "icon": "qso-zero_icon.png",
   "published_at": "2026-11-23T02:54:22+00:00",
-  "updated_at": "2026-11-29T02:54:27+00:00",
+  "updated_at": "2026-11-29T20:29:24+00:00",
   "locales": {
     "zh-CN": {
       "title": "QSO-Zero",
