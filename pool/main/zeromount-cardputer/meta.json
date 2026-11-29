@@ -1,0 +1,41 @@
+{
+  "title": "ZeroMount",
+  "summary": "Turn the CardputerZero into a bootable USB drive for any ISO or disk image",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/home-fr.png",
+    "screenshots/live-connected-fr.png",
+    "screenshots/howto-fr.png",
+    "screenshots/howto-port-fr.png",
+    "screenshots/activity-fr.png",
+    "screenshots/catalog-fr.png"
+  ],
+  "description": "ZeroMount turns the CardputerZero into a USB drive that presents any ISO or disk image, so a computer can boot from it. Put your own images in ~/zeromount/images or download them from the built-in catalog (verified by SHA-256). It can present an image as a USB disk or a CD-ROM, read-only or writable, and add a second files drive for drivers and installers.\n\nControlling the USB port needs administrator rights: the app asks for the device password and runs a small root helper through sudo. There is no background service, and the password is kept only in memory while the app is open. The mount lives in the kernel, so it keeps working after you leave the app; an optional timer unmounts it automatically.\n\nBefore use, slide the tiny slider just above the USB-A port towards the screen side (the \"USB (CM0)\" mark on the sticker), and connect the USB-C C2 port (the other end, next to the POWER switch) to the computer. In this position the on-board hub is cut: USB-A, the wired network and USB-C1 stop working. The app shows the connection state and guides you with a small 3D demo.\n\nInterface in French and English. Statically linked Rust build. Inspired by Mountable.",
+  "locales": {
+    "fr": {
+      "title": "ZeroMount",
+      "summary": "Transformez le CardputerZero en clé USB démarrable pour n'importe quelle ISO"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/sukoshi1507/zeromount",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZMNT",
+  "author": {
+    "github": "sukoshi1507",
+    "display_name": "sukoshi1507"
+  },
+  "published_at": "2026-11-29T13:37:05+00:00",
+  "updated_at": "2026-11-29T13:37:05+00:00"
+}
