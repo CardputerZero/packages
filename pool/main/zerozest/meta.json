@@ -1,0 +1,31 @@
+{
+  "title": "ZeroZest player",
+  "summary": "Minimal offline music player with Bluetooth & jack switcher for CardputerZero",
+  "description": "ZeroZest turns your CardputerZero into a pocket-sized, offline music player built for the 320x170 display and 46-key keyboard.\r\n\r\nFeatures:\r\n- Scans ~/Music on your SD card (MP3, FLAC, WAV, OGG, OPUS, M4A, AAC)\r\n- Organized by All Songs, Albums, and Artists\r\n- Lightweight mpv playback engine with progress bar and volume control\r\n- Built-in Bluetooth device scanner, pairing, and 3.5mm headphone jack switcher\r\n\r\nControls:\r\n- Tab: Switch screens (Now Playing / Library / Output)\r\n- Space: Play / Pause\r\n- Q / E: Previous / Next track\r\n- W / S: Volume or scroll lists\r\n- Enter: Open / Play / Connect\r\n- Esc: Go back\r\n- R: Scan for Bluetooth devices",
+  "categories": [
+    "Media",
+    "Lifestyle"
+  ],
+  "license": "GPL-3.0",
+  "share_code": "ZEST",
+  "source_repo": "https://github.com/esp32orange-stack/Zero-Zest",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "🍊𝕆𝕣𝕒𝕟𝕘𝕖•𝕆𝕊🍊",
+    "github": "esp32orange-stack"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png"
+  ],
+  "icon": "zerozest_icon.png",
+  "published_at": "2026-11-29T23:40:30+00:00",
+  "updated_at": "2026-11-29T23:40:30+00:00"
+}
