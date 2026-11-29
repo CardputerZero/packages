@@ -1,0 +1,11 @@
+{
+  "filename": "nettest_0.4.1-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/maximvd-3ff55b59-e277-4f01-ab80-6ba9f34c13dc__nettest_0.4.1-rev1_arm64.deb",
+  "sha256": "fb9ceefb2323ca0f8e03a45b8e1e68092d6bd7226d43ec7bed97394b44f7677a",
+  "size": 2059368,
+  "package": "nettest",
+  "version": "0.4.1-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "maximvd",
+  "uploader_email": "maximvd@users.noreply.github.com"
+}
