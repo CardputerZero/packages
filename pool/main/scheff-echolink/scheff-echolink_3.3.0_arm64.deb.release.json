@@ -1,0 +1,11 @@
+{
+  "filename": "scheff-echolink_3.3.0_arm64.deb",
+  "url": "https://github.com/oumike/packages/releases/download/czdev-buffer/scheff-echolink_3.3.0_arm64.deb",
+  "sha256": "c3763939bbe7f6a628804a70b7752725df985ab1b22a7455fb5b9469abcd5a07",
+  "size": 527772,
+  "package": "scheff-echolink",
+  "version": "3.3.0",
+  "architecture": "arm64",
+  "uploaded_by": "oumike",
+  "uploader_email": "michael.cojocari@gmail.com"
+}
