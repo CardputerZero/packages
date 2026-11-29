@@ -1,0 +1,11 @@
+{
+  "filename": "scheff-zello_3.3.0_arm64.deb",
+  "url": "https://github.com/oumike/packages/releases/download/czdev-buffer/scheff-zello_3.3.0_arm64.deb",
+  "sha256": "6d5bd82383fc4fdccfddf333aa04f306c3c8adf8331f0ba34e1e9fef5af9c3e4",
+  "size": 657466,
+  "package": "scheff-zello",
+  "version": "3.3.0",
+  "architecture": "arm64",
+  "uploaded_by": "oumike",
+  "uploader_email": "michael.cojocari@gmail.com"
+}
