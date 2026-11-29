@@ -11,7 +11,7 @@
     "screenshots/updoit-download.png",
     "screenshots/updoit-done.png"
   ],
-  "description": "A reminder to update your Raspberry Pi OS packages, an helpers to do so. Can also configure your system for daily package update checks.",
+  "description": "A reminder to update your Raspberry Pi OS packages, and helpers to do so. Can also configure your system for daily package update checks.",
   "license": "MIT",
   "source_repo": "https://github.com/Sudrien/updoit-for-cardputer-zero",
   "icon": "updoit-store-icon.png",
@@ -30,5 +30,15 @@
     "display_name": "Sudrien"
   },
   "published_at": "2026-11-21T01:00:20+00:00",
-  "updated_at": "2026-11-21T01:00:20+00:00"
+  "updated_at": "2026-11-29T02:51:03+00:00",
+  "locales": {
+    "zh-CN": {
+      "summary": "提醒你更新 Raspberry Pi OS 软件包",
+      "description": "提醒你更新 Raspberry Pi OS 软件包，并提供更新工具，支持并行下载。还可以为系统设置每日检查软件包更新。"
+    },
+    "ja": {
+      "summary": "Raspberry Pi OS のパッケージ更新をお知らせ",
+      "description": "Raspberry Pi OS のパッケージ更新をお知らせし、更新作業を手助けします（並列ダウンロード対応）。毎日のパッケージ更新チェックも設定できます。"
+    }
+  }
 }
