@@ -1,0 +1,11 @@
+{
+  "filename": "cp0-wallpaper_0.1.1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Geekxboy-86ab276b-ea25-4d88-a4c3-6b191d3de7f1__cp0-wallpaper_0.1.1_arm64.deb",
+  "sha256": "b9804e8136938fffd34d9dd4ee755633b22cdf27f7285379c6b22c26e89f8ff5",
+  "size": 77030,
+  "package": "cp0-wallpaper",
+  "version": "0.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "Geekxboy",
+  "uploader_email": "geekxboy@users.noreply.github.com"
+}
