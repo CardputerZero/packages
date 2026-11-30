@@ -1,0 +1,33 @@
+{
+  "title": "Wifite Studio",
+  "summary": "Always-dark native wifite2 panel with matching options and scan table.",
+  "categories": [
+    "Security",
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/dashboard.png",
+    "screenshots/targets.png",
+    "screenshots/live.png"
+  ],
+  "description": "Wifite Studio gives the CardputerZero a native, always-dark LVGL control panel for Kali's wifite2. Settings mirror wifite2 option names (-i, -c, -2/-5/-ab, -p, -pow, --nodeauths and the attack filters); the scan results use wifite2's NUM/ESSID/CH/ENCR/PWR/WPS/CLIENT columns and target-selection prompt. Choose a target, watch wifite2's own wording in the live log, and stop with one key. Captures are written to a device-local folder and summarised when the run finishes. The package installs the full wifite2 toolchain (aircrack-ng, reaver, tshark, bully, cowpatty, hashcat, hcxdumptool, hcxtools and macchanger). Runs use the normal launcher account and prompt for your sudo password on the LCD; no root service or sudoers rule is installed. Use only on networks you are authorised to assess.",
+  "license": "MIT",
+  "source_repo": "https://github.com/sinXne0/wifite-studio",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "W2ST",
+  "author": {
+    "github": "sinXne0",
+    "display_name": "sinXne0"
+  },
+  "published_at": "2026-11-30T02:58:42+00:00",
+  "updated_at": "2026-11-30T02:58:42+00:00"
+}
