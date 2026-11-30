@@ -410,7 +410,7 @@ class ManifestDiffTests(unittest.TestCase):
             return re.search(r'^\s*(' + name + r'=.*)$', self.workflow, re.M)[1]
         diff_base = re.search(r'if ! (DIFF_BASE_SHA=.*); then', self.workflow)[1]
         immutable = re.search(r'for m in \$\(git diff[^\n]+\n[^\n]+\n\s+done', self.workflow)[0]
-        source = '\n'.join(['ERRORS=""', diff_base, assignment('OUTSIDE'), assignment('TOUCHED_PKGS'),
+        source = '\n'.join(['ERRORS=""', 'ERRORS_ZH=""', diff_base, assignment('OUTSIDE'), assignment('TOUCHED_PKGS'),
                             immutable, assignment('ADDED_MANIFESTS'), assignment('DELETED'),
                             'printf "%s\\0" "$OUTSIDE" "$TOUCHED_PKGS" "$ERRORS" "$ADDED_MANIFESTS" "$DELETED"'])
         return self.shell(source, BASE_SHA='HEAD^', HEAD_SHA='HEAD').split('\0')[:-1]
@@ -442,7 +442,7 @@ class ManifestDiffTests(unittest.TestCase):
         self.commit('rename manifest without changing the binary')
         self.assertEqual(self.classify(), ['', 'sample', '', str(renamed), self.old])
         guard = re.search(r'if \[\[ "\$fname" == \*/\*[^\n]+\n[^\n]+\n\s+fi', self.workflow)[0]
-        source = '\n'.join(['ERRORS=""', 'for manifest in "$MANIFEST"; do',
+        source = '\n'.join(['ERRORS=""', 'ERRORS_ZH=""', 'for manifest in "$MANIFEST"; do',
                             'fname=$(jq -r .filename "$manifest")', 'dir_pkg=sample', guard,
                             'done', 'printf "%s" "$ERRORS"'])
         self.assertIn('must be named after its declared .deb filename', self.shell(source, MANIFEST=str(renamed)))
@@ -450,13 +450,13 @@ class ManifestDiffTests(unittest.TestCase):
     def test_manifest_identity_matches_binary_and_version_must_increase(self):
         guard = re.search(r'if \[\[ "\$\(jq -r \'\.package // empty\'[^\n]+\n.*?\n\s+fi',
                           self.workflow, re.S)[0]
-        source = 'ERRORS=""\n' + guard + '\nprintf "%s" "$ERRORS"'
+        source = 'ERRORS=""\nERRORS_ZH=""\n' + guard + '\nprintf "%s" "$ERRORS"'
         self.assertEqual(self.shell(source, manifest=self.old, ctrl_pkg='sample', new_ver='1.0', ctrl_arch='arm64'), '')
         self.assertIn('must match the .deb control fields',
                       self.shell(source, manifest=self.old, ctrl_pkg='sample', new_ver='2.0', ctrl_arch='arm64'))
         monotonic = re.search(r'if \[\[ -n "\$existing_ver" \]\] && dpkg --compare-versions[^\n]+\n[^\n]+\n\s+fi',
                               self.workflow)[0]
-        source = 'ERRORS=""\n' + monotonic + '\nprintf "%s" "$ERRORS"'
+        source = 'ERRORS=""\nERRORS_ZH=""\n' + monotonic + '\nprintf "%s" "$ERRORS"'
         self.assertIn('is not newer than existing', self.shell(source, existing_ver='1.0', new_ver='1.0'))
         self.assertEqual(self.shell(source, existing_ver='1.0', new_ver='2.0'), '')
 

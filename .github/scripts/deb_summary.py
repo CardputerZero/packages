@@ -54,31 +54,36 @@ def cell(s):
     return str(s).replace("|", "\\|").replace("\n", " ").strip() or "?"
 
 
+def label(en, zh, both=None):
+    language = os.environ.get("BOT_COMMENT_LANGUAGE")
+    return en if language == "en" else zh if language == "zh" else (both if both is not None else en)
+
+
 def main(argv):
     deb = argv[1]
     published = argv[2] if len(argv) > 2 else ""
     installed_kb = field(deb, "Installed-Size")
     rows = [
-        ("Package", f"`{field(deb, 'Package')}`"),
-        ("Version", field(deb, "Version")),
-        ("Previous version / 上一版", published or "— (new package / 新应用)"),
-        ("Architecture", field(deb, "Architecture")),
-        ("Maintainer", field(deb, "Maintainer")),
-        ("Download size / 安装包大小", mib(os.path.getsize(deb))),
-        ("Installed size / 安装后大小", mib(int(installed_kb) * 1024) if installed_kb.isdigit() else "?"),
+        (label("Package", "包名"), f"`{field(deb, 'Package')}`"),
+        (label("Version", "版本"), field(deb, "Version")),
+        (label("Previous version", "上一版", "Previous version / 上一版"), published or label("— (new package)", "—（新应用）", "— (new package / 新应用)")),
+        (label("Architecture", "架构"), field(deb, "Architecture")),
+        (label("Maintainer", "维护者"), field(deb, "Maintainer")),
+        (label("Download size", "安装包大小", "Download size / 安装包大小"), mib(os.path.getsize(deb))),
+        (label("Installed size", "安装后大小", "Installed size / 安装后大小"), mib(int(installed_kb) * 1024) if installed_kb.isdigit() else "?"),
     ]
     try:
         files, elf, machines = contents(deb)
-        rows.append(("Files / 文件数", files))
-        rows.append(("ELF binaries / ELF 二进制",
+        rows.append((label("Files", "文件数", "Files / 文件数"), files))
+        rows.append((label("ELF binaries", "ELF 二进制", "ELF binaries / ELF 二进制"),
                      f"{elf} ({', '.join(sorted(machines))})" if elf else "0"))
     except Exception:
-        rows.append(("Files / 文件数", "?"))
+        rows.append((label("Files", "文件数", "Files / 文件数"), "?"))
     depends = field(deb, "Depends")
     if depends:
-        rows.append(("Depends", depends))
+        rows.append((label("Depends", "依赖项"), depends))
 
-    print("| Field | Value |")
+    print(f"| {label('Field', '字段')} | {label('Value', '值')} |")
     print("|---|---|")
     for k, v in rows:
         print(f"| {k} | {cell(v)} |")

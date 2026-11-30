@@ -41,8 +41,19 @@ FILE_NAMED_DIRS = (
 UDEV_RULES_DIR = "usr/lib/udev/rules.d/"
 # udev runs these keys' commands as root, which apps must not do.
 UDEV_EXEC_KEY = re.compile(r"(?:^|[\s,])(?:RUN|PROGRAM|IMPORT\{program\})(?!\w)")
-UDEV_EXEC_REASON = ("udev rules must not use RUN, PROGRAM or IMPORT{program} (they run commands as root) / "
-                    "udev 规则不能使用 RUN、PROGRAM、IMPORT{program}（这些会以 root 执行命令）")
+# Only GitHub-facing reports select a single language. Keep the existing
+# bilingual output for callers such as the CLI and browser pre-check.
+def message(en, zh, both=None):
+    language = __import__("os").environ.get("BOT_COMMENT_LANGUAGE")
+    if language == "en":
+        return en
+    if language == "zh":
+        return zh
+    return both if both is not None else en + " / " + zh
+
+
+UDEV_EXEC_REASON = message("udev rules must not use RUN, PROGRAM or IMPORT{program} (they run commands as root)",
+                           "udev 规则不能使用 RUN、PROGRAM、IMPORT{program}（这些会以 root 执行命令）")
 ALLOWED_SUMMARY = ("允许 usr/bin/<与包名相关的可执行文件>、"
                    "usr/share|usr/lib|opt|var/lib 下与包名相关的子目录、etc/ 下与包名相关的配置、"
                    "etc/default、man、lintian、bash-completion、tmpfiles.d、udev、logrotate.d 下以包名命名的文件、"
@@ -85,17 +96,17 @@ def install_path_issue(path, pkg):
     upload cannot quietly take over /usr/bin/ls or sshd.service.
     """
     if path.startswith("usr/local/"):
-        return "Debian Policy 9.1.2 forbids packages installing into /usr/local (reserved for the sysadmin) / Debian Policy 9.1.2 禁止软件包写入 /usr/local（那是留给系统管理员的）"
+        return message("Debian Policy 9.1.2 forbids packages installing into /usr/local (reserved for the sysadmin)", "Debian Policy 9.1.2 禁止软件包写入 /usr/local（那是留给系统管理员的）")
     for d in SYSTEMD_DIRS:
         if path.startswith(d):
             unit = path[len(d):]
             if "/" in unit:
-                return "no subdirectories under the systemd unit directory / systemd 服务目录下不应再有子目录"
+                return message("no subdirectories under the systemd unit directory", "systemd 服务目录下不应再有子目录")
             if named_after_pkg(unit, pkg):
                 return None
-            return f"systemd unit name must relate to the package name {pkg} (avoids shadowing system services) / systemd 服务名必须与包名 {pkg} 相关，避免覆盖系统服务"
+            return message(f"systemd unit name must relate to the package name {pkg} (avoids shadowing system services)", f"systemd 服务名必须与包名 {pkg} 相关，避免覆盖系统服务")
     if path.startswith(ALIASED_ROOTS):
-        return "Debian Policy 10.1 forbids /bin /sbin /lib etc. (usr-merge alias paths); use the /usr equivalent / Debian Policy 10.1 禁止软件包写入 /bin /sbin /lib 等 usr-merge 别名路径，请改用 /usr 下的对应位置"
+        return message("Debian Policy 10.1 forbids /bin /sbin /lib etc. (usr-merge alias paths); use the /usr equivalent", "Debian Policy 10.1 禁止软件包写入 /bin /sbin /lib 等 usr-merge 别名路径，请改用 /usr 下的对应位置")
     if path.startswith("usr/share/APPLaunch/") or path.startswith("usr/share/doc/"):
         return None
     for pattern, strip in FILE_NAMED_DIRS:
@@ -103,10 +114,10 @@ def install_path_issue(path, pkg):
         if m:
             d, name = m.group(0), path[m.end():]
             if "/" in name:
-                return f"no subdirectories under {d} / {d} 下不应再有子目录"
+                return message(f"no subdirectories under {d}", f"{d} 下不应再有子目录")
             if named_after_pkg(strip.sub("", name) if strip else name, pkg):
                 return None
-            return f"the file name under {d} must relate to the package name {pkg} / {d} 下的文件名必须与包名 {pkg} 相关"
+            return message(f"the file name under {d} must relate to the package name {pkg}", f"{d} 下的文件名必须与包名 {pkg} 相关")
     # /etc/<pkg>.conf is as much a Debian convention as /etc/<pkg>/ (compare
     # rsyslog.conf, logrotate.conf), so a lone conffile is fine here.
     if path.startswith("etc/"):
@@ -114,24 +125,24 @@ def install_path_issue(path, pkg):
         top = rest.split("/", 1)[0]
         if named_after_pkg(top, pkg):
             return None
-        return f"etc/ may only hold config named after the package {pkg}; {top} does not match / etc/ 下只能放与包名 {pkg} 相关的配置文件或目录，{top} 不符合"
+        return message(f"etc/ may only hold config named after the package {pkg}; {top} does not match", f"etc/ 下只能放与包名 {pkg} 相关的配置文件或目录，{top} 不符合")
     if path.startswith("usr/bin/"):
         exe = path[len("usr/bin/"):]
         if "/" in exe:
-            return "no subdirectories under /usr/bin; put app data in usr/share/<pkg>/ or usr/lib/<pkg>/ / /usr/bin 下不应有子目录，程序数据请放 usr/share/<包名>/ 或 usr/lib/<包名>/"
+            return message("no subdirectories under /usr/bin; put app data in usr/share/<pkg>/ or usr/lib/<pkg>/", "/usr/bin 下不应有子目录，程序数据请放 usr/share/<包名>/ 或 usr/lib/<包名>/")
         if named_after_pkg(exe, pkg):
             return None
-        return f"the filename under /usr/bin must relate to the package name {pkg} (avoids shadowing system commands) / /usr/bin 下的文件名必须与包名 {pkg} 相关，避免覆盖系统命令"
+        return message(f"the filename under /usr/bin must relate to the package name {pkg} (avoids shadowing system commands)", f"/usr/bin 下的文件名必须与包名 {pkg} 相关，避免覆盖系统命令")
     for root in PKG_DIR_ROOTS:
         if path.startswith(root):
             rest = path[len(root):]
             if "/" not in rest:
-                return f"files must not sit directly under {root}; use a {root}<pkg>/ subdirectory / 不能直接放在 {root} 下，请放进 {root}<包名>/ 子目录"
+                return message(f"files must not sit directly under {root}; use a {root}<pkg>/ subdirectory", f"不能直接放在 {root} 下，请放进 {root}<包名>/ 子目录")
             top = rest.split("/", 1)[0]
             if named_after_pkg(top, pkg):
                 return None
-            return f"the directory name {root}{top}/ must relate to the package name {pkg} / {root}{top}/ 的目录名必须与包名 {pkg} 相关"
-    return f"not an allowed install location / 不在允许的安装位置内（{ALLOWED_SUMMARY}）"
+            return message(f"the directory name {root}{top}/ must relate to the package name {pkg}", f"{root}{top}/ 的目录名必须与包名 {pkg} 相关")
+    return message(f"not an allowed install location", f"不在允许的安装位置内（{ALLOWED_SUMMARY}）")
 
 
 # A developer can hit this rule in the browser pre-check or in either CI
@@ -198,6 +209,70 @@ scripts directly.
 </details>
 """
 
+PROMPT_EN = """I am building a Debian package (.deb) for the CardputerZero AppStore, and its submission was rejected by the store install path check.
+Please help modify the packaging script (CMakeLists.txt / debian/rules / install script / Makefile, depending on the project), use compliant install locations, and update Exec and Icon in the .desktop file and resource paths in the source code.
+
+Use the package name PKG. A name relates to PKG if it starts with PKG, ignoring -, _ and . (for fontpreview, font_preview and fontpreview-data qualify, but preview does not).
+
+Allowed:
+- usr/bin/<name>: executable named after the package (Debian Policy 10.1).
+- usr/share/<package-related directory>/**: read-only resources such as images, fonts and audio.
+- usr/lib/<package-related directory>/**: private libraries and plugins.
+- opt/<package-related directory>/**: self-contained bundled directories.
+- etc/<package-related directory>/** or etc/<package-related>.conf: configuration (Debian conffile convention).
+- var/lib/<package-related directory>/**: runtime data.
+- etc/default/<PKG>, etc/logrotate.d/<PKG>, usr/share/lintian/overrides/<PKG>, usr/share/bash-completion/completions/<PKG>, usr/lib/tmpfiles.d/<PKG>.conf, usr/share/man/manN/<PKG>.N.gz: standard Debian shared directories; names begin with the package name.
+- usr/lib/udev/rules.d/NN-<PKG>.rules: udev rules must not use RUN, PROGRAM or program-type IMPORT (they run as root).
+- usr/share/APPLaunch/**: CardputerZero launcher resources, including the required usr/share/APPLaunch/applications/<name>.desktop.
+- usr/share/doc/**: documentation.
+- lib/systemd/system/<package-related>.service or usr/lib/systemd/system/<same>: service name must relate to the package; [Service] must declare User=<non-root user> (the store rejects root-running services).
+
+Forbidden:
+- usr/local/** (Debian Policy 9.1.2).
+- Paths starting with bin/, sbin/, lib/, lib32/, lib64/ or libx32/ (Debian Policy 10.1 usr-merge aliases); use the equivalent under usr/.
+- Files directly under usr/share/ or usr/lib/; use a package-named subdirectory.
+- Subdirectories under usr/bin/.
+- Shared-directory names, executable names or service names unrelated to the package name (to prevent overwriting system files).
+- setuid/setgid files and device files.
+
+My package name PKG = {pkg}
+Rejected paths:
+{paths}
+
+Tell me exactly which files to change, what to change, and how to update resource paths in the source code.
+(Assistant: reply in the same language the user speaks to you.)"""
+HELP_TEMPLATE_EN = """<details>
+<summary>📁 Install path rules + a ready-to-paste AI prompt</summary>
+
+We allow Debian's standard locations and only require that **anything landing
+in a shared directory starts with your package name**, so an app cannot quietly
+shadow system commands or other packages' files. `-`, `_` and `.` are ignored
+in the comparison, so package `fontpreview` may use a `font_preview` directory.
+Copy the block below into an AI assistant (Cursor / Claude / ChatGPT); it
+carries the full policy plus your rejected paths and can fix the packaging
+scripts directly.
+
+```
+{prompt}
+```
+</details>
+"""
+HELP_TEMPLATE_ZH = """<details>
+<summary>安装路径规则 + 可直接交给 AI 的提示词（点开）</summary>
+
+我们放行 Debian 的标准位置，只要求**落在共享目录里的文件名/目录名以你的包名开头**，
+这样一个应用不会悄悄覆盖系统命令或别人的文件。比对时忽略 `-`、`_`、`.` 的差异，
+所以包名 `fontpreview` 用 `font_preview` 目录是可以的。
+把下面整段复制给 AI（Cursor / Claude / ChatGPT），它带着完整规则和你这次被拒的路径，
+可以直接帮你改打包脚本：
+
+```
+{prompt}
+```
+</details>
+"""
+
+
 
 def rejected_paths(deb, pkg):
     """Every path in `deb` the policy rejects, as (path, reason) pairs.
@@ -249,9 +324,9 @@ def main(argv):
     if help_out:
         paths = "\n".join(p for p, _ in bad[:40])
         if len(bad) > 40:
-            paths += f"\n…（另外 {len(bad) - 40} 条同类问题）"
+            paths += message(f"\n… ({len(bad) - 40} more similar issues)", f"\n…（另外 {len(bad) - 40} 条同类问题）", f"\n…（另外 {len(bad) - 40} 条同类问题）")
         with open(help_out, "w") as f:
-            f.write(HELP_TEMPLATE.format(prompt=PROMPT.format(pkg=pkg, paths=paths)))
+            f.write(message(HELP_TEMPLATE_EN, HELP_TEMPLATE_ZH, HELP_TEMPLATE).format(prompt=message(PROMPT_EN, PROMPT, PROMPT).format(pkg=pkg, paths=paths)))
     return 0
 
 

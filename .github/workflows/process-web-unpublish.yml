@@ -52,6 +52,7 @@ jobs:
         run: |
           set -uo pipefail
           ERR=""
+          ERR_ZH=""
           echo "$PKG" | grep -qP '^[a-z0-9][a-z0-9.+\-]+$' || { echo "::error::bad package name"; exit 1; }
           dpkg --validate-version "$VER" || { echo "::error::bad version"; exit 1; }
           case "$ARCH" in arm64|all) ;; *) echo "::error::bad architecture"; exit 1;; esac
@@ -64,7 +65,7 @@ jobs:
               OWNER_MANIFEST=/tmp/withdrawn.json
               ALREADY_REMOVED=true
             else
-              ERR="- ❌ version was not published or previously withdrawn: \`$MANIFEST\`\n"
+              ERR="- ❌ version was not published or previously withdrawn: \`$MANIFEST\`\n"; ERR_ZH="- ❌ 版本未发布或先前已撤回： \`$MANIFEST\`\n"
             fi
           fi
           if [ -z "$ERR" ]; then
@@ -82,9 +83,9 @@ jobs:
             SUBMITTER_LC=$(printf '%s' "$SUBMITTER" | tr '[:upper:]' '[:lower:]')
             if [ "$IS_ADMIN" != "true" ]; then
               if [ -z "$OWNER_LOGIN" ]; then
-                ERR="- ❌ could not verify ownership of \`$PKG\` (no recorded uploader); ask an admin\n"
+                ERR="- ❌ could not verify ownership of \`$PKG\` (no recorded uploader); ask an admin\n"; ERR_ZH="- ❌ 无法验证 \`$PKG\` 的归属（没有记录上传者）；请联系管理员\n"
               elif [ "$OWNER_LOGIN" != "$SUBMITTER_LC" ]; then
-                ERR="- ❌ package '$PKG' is owned by @$OWNER_LOGIN, not @$SUBMITTER\n"
+                ERR="- ❌ package '$PKG' is owned by @$OWNER_LOGIN, not @$SUBMITTER\n"; ERR_ZH="- ❌ 软件包 '$PKG' 归 @$OWNER_LOGIN 所有，而非 @$SUBMITTER\n"
               fi
             fi
           fi
@@ -108,7 +109,7 @@ jobs:
             git push origin "$BRANCH"
             PR_URL=$(gh pr create --base main --head "$BRANCH" \
               --title "unpublish: $PKG $VER (portal request by @$SUBMITTER)" \
-              --body "Removal requested by @$SUBMITTER via the developer portal. Ownership verified against the recorded uploader (\`uploaded_by\`).")
+              --body "Removal requested by @$SUBMITTER via the developer portal. Ownership verified against the recorded uploader (\`uploaded_by\`)."$'\n\n---\n\n'"由 @$SUBMITTER 通过开发者门户请求下架。已根据记录的上传者（\`uploaded_by\`）验证归属。")
             if [ "$AUTO_MERGE" = "true" ]; then
               if gh pr merge "$PR_URL" --squash --delete-branch; then
                 # GITHUB_TOKEN pushes don't trigger the push-based update-index
@@ -121,6 +122,8 @@ jobs:
             fi
           fi
           printf 'errors<<EOM\n%b\nEOM\n' "$ERR" >> "$GITHUB_OUTPUT"
+          D=$(openssl rand -hex 16)
+          printf 'errors_zh<<%s\n%b\n%s\n' "$D" "$ERR_ZH" "$D" >> "$GITHUB_OUTPUT"
 
       - name: Report failure
         if: always() && steps.remove.outputs.errors != ''
@@ -130,6 +133,7 @@ jobs:
           PKG: ${{ github.event.client_payload.package }}
           VER: ${{ github.event.client_payload.version }}
           ERRS: ${{ steps.remove.outputs.errors }}
+          ERRS_ZH: ${{ steps.remove.outputs.errors_zh }}
         run: |
           {
             echo "@$SUBMITTER your unpublish request for \`$PKG $VER\` failed:"
@@ -137,5 +141,11 @@ jobs:
             printf '%b' "$ERRS"
             echo
             echo "Details: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo; echo "---"; echo
+            echo "你对 \`$PKG $VER\` 的下架请求失败："
+            echo
+            printf '%b' "$ERRS_ZH"
+            echo
+            echo "详细信息：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           } > /tmp/issue.md
           gh issue create --title "portal unpublish failed: $PKG $VER" --body-file /tmp/issue.md

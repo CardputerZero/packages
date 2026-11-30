@@ -102,6 +102,18 @@ jobs:
             echo "**Reason:**"
             echo
             printf '%s\n' "$REASON" | sed 's/^/> /'
+            echo; echo "---"; echo
+            echo "@$ACTOR 下架 \`$PKG\`。"
+            echo
+            echo "| 字段 | 值 |"
+            echo "|---|---|"
+            echo "| 归属者 | ${OWNER:+@$OWNER} |"
+            echo "| 版本 | ${VERSIONS:-—} |"
+            echo "| 包名保留 | $RESERVE |"
+            echo
+            echo "**原因：**"
+            echo
+            printf '%s\n' "$REASON" | sed 's/^/> /'
           } > /tmp/pr.md
           PR_URL=$(gh pr create --base main --head "$BRANCH" --title "takedown: $PKG" --body-file /tmp/pr.md)
           MERGED=false
@@ -157,5 +169,7 @@ jobs:
             fi
             echo
             echo "如果你认为这是误判，或者已经修正了问题，请直接在这个 issue 里回复，维护者会重新审核。"
+            echo
+            echo "变更：$PR_URL"
           } > /tmp/issue.md
           gh issue create --title "takedown: $PKG" --body-file /tmp/issue.md
