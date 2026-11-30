@@ -1,7 +1,7 @@
 {
   "title": "PWR",
   "summary": "Shut down or restart your Cardputer Zero",
-  "description": "A small APPLaunch app for Cardputer Zero: Restart or Shut down with confirmation.\r\n\r\nIt runs the usual systemctl reboot / systemctl poweroff path so in a sense, it is just a bloated launcher wrapper. the power button should shut the system first, but sometimes we need that feeling that it is done the right way.",
+  "description": "A small APPLaunch app for Cardputer Zero: Restart or Shut down with confirmation.\r\n\r\nIt runs the usual systemctl reboot / systemctl poweroff path (and shutdown -h +N for the timer), so in a sense it is just a bloated launcher wrapper — but sometimes you want that confirm-and-done feeling.",
   "categories": [
     "System Tools"
   ],
@@ -24,9 +24,10 @@
   "screenshots": [
     "screenshots/screenshot-0.png",
     "screenshots/screenshot-1.png",
-    "screenshots/screenshot-2.png"
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
   ],
   "icon": "pwr_icon.png",
   "published_at": "2026-11-25T11:47:03+00:00",
-  "updated_at": "2026-11-25T11:47:03+00:00"
+  "updated_at": "2026-11-30T08:12:28+00:00"
 }
