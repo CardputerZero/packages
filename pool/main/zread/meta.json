@@ -1,7 +1,7 @@
 {
   "title": "zread",
   "summary": "A lightweight, distraction-free TUI e-reader written in Rust",
-  "description": "zread is a lightweight, distraction-free TUI e-reader written in Rust (ratatui + crossterm) for the M5Stack Cardputer Zero (320×170 display) and other small-screen handhelds.\r\n\r\nRead EPUB 2/3, Markdown, and plain-text books with styled headings, indented quotes, preserved poetry line breaks, hyphen-aware word wrapping, and 4 low-glare color themes. Designed around the Cardputer's keypad (f/x/z/c) with a one-handed Reader Quick Menu (Enter), it includes a Table of Contents, sub-paragraph bookmarks, Go-to page/% jumping, jump-back history, full-text search, quick Markdown notes, and pinned-ORP RSVP speed-reading—automatically saving your display preferences (theme, margins, compact paragraphs, zen mode) and exact reading position.\r\n\r\nGet books directly on the device by searching Standard Ebooks and Project Gutenberg in parallel (with an Internet Archive fallback), or open the built-in Wi-Fi Upload Portal (u) to drag and drop .epub, .md, and .txt files straight from any phone or PC browser.",
+  "description": "zread is a lightweight, distraction-free TUI e-reader written in Rust (ratatui + crossterm) for the M5Stack Cardputer Zero (320×170 display) and other small-screen handhelds.\r\nRead EPUB 2/3, Markdown, and plain-text books with styled headings, indented quotes, preserved poetry line breaks, hyphen-aware word wrapping, and 4 low-glare color themes. Designed around the Cardputer's keypad (f/x/z/c) with a one-handed Reader Quick Menu (Enter), it includes a Table of Contents, sub-paragraph bookmarks, Go-to page/% jumping, jump-back history, full-text search, quick Markdown notes, and pinned-ORP RSVP speed-reading—automatically saving your display preferences (theme, margins, compact paragraphs, zen mode) and exact reading position.\r\nGet books directly on the device by searching Standard Ebooks and Project Gutenberg in parallel (with an Internet Archive fallback), or open the built-in Wi-Fi Upload Portal (u) to drag and drop .epub, .md, and .txt files straight from any phone or PC browser.",
   "categories": [
     "Media",
     "Other"
@@ -27,5 +27,5 @@
   ],
   "icon": "zread_icon.png",
   "published_at": "2026-11-22T03:39:42+00:00",
-  "updated_at": "2026-11-29T03:49:56+00:00"
+  "updated_at": "2026-11-30T04:09:02+00:00"
 }
