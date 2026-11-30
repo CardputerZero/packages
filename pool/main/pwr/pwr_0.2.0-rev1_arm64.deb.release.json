@@ -1,0 +1,11 @@
+{
+  "filename": "pwr_0.2.0-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/mohamedation-ab66f67f-2296-4be3-ae17-c43b5b3b7a22__pwr_0.2.0-rev1_arm64.deb",
+  "sha256": "843f4b18f2d0017838811070d6290e83d65de16f6e3ebc973bbc4c91c8d05d6f",
+  "size": 799344,
+  "package": "pwr",
+  "version": "0.2.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "mohamedation",
+  "uploader_email": "mohamedation@users.noreply.github.com"
+}
