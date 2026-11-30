@@ -1,0 +1,11 @@
+{
+  "filename": "teevee_1.7.2_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/FuzzyDweeb-78026013-2b1a-4659-80e6-94aa1e899c93__teevee_1.7.2_arm64.deb",
+  "sha256": "f0a65e2ff269fa0ba285a64ccf90f513363f340f5ffe094f7aa547a732d628ea",
+  "size": 2494812,
+  "package": "teevee",
+  "version": "1.7.2",
+  "architecture": "arm64",
+  "uploaded_by": "FuzzyDweeb",
+  "uploader_email": "fuzzydweeb@users.noreply.github.com"
+}
