@@ -56,13 +56,15 @@ jobs:
           JS
           )
           if [[ -n "$pending" ]]; then
-            echo "reason=Wait for #$pending to merge or close, then refresh the package and resubmit. 请等待 #$pending 合并或关闭后刷新并重新提交。" >> "$GITHUB_OUTPUT"
+            echo "reason=Wait for #$pending to merge or close, then refresh the package and resubmit." >> "$GITHUB_OUTPUT"
+            echo "reason_zh=请等待 #$pending 合并或关闭后刷新并重新提交。" >> "$GITHUB_OUTPUT"
             exit 1
           fi
           # A preceding PR may already have merged while this run was queued.
           git fetch --no-tags --depth=1 origin refs/heads/main
           if ! git diff --quiet HEAD FETCH_HEAD -- "pool/main/$PKG"; then
-            echo "reason=This package changed after submission. Refresh its listing and resubmit. 应用资料已更新，请刷新后重新提交。" >> "$GITHUB_OUTPUT"
+            echo "reason=This package changed after submission. Refresh its listing and resubmit." >> "$GITHUB_OUTPUT"
+            echo "reason_zh=应用资料已更新，请刷新后重新提交。" >> "$GITHUB_OUTPUT"
             exit 1
           fi
           git switch --detach FETCH_HEAD
@@ -86,47 +88,49 @@ jobs:
         run: |
           set -uo pipefail
           ERR=""
-          python3 .github/scripts/download.py "$DEB_URL" /tmp/pkg.deb || ERR="- ❌ download temporarily unavailable; please retry later (no package change required)\n"
+          ERR_ZH=""
+          python3 .github/scripts/download.py "$DEB_URL" /tmp/pkg.deb || { ERR="- ❌ download temporarily unavailable; please retry later (no package change required)\n"; ERR_ZH="- ❌ 下载暂时不可用；请稍后重试（无需修改安装包）\n"; }
           if [ -f /tmp/pkg.deb ]; then
             GOT=$(sha256sum /tmp/pkg.deb | awk '{print $1}')
-            [ "$GOT" = "$WANT_SHA" ] || ERR="${ERR}- ❌ sha256 mismatch\n"
+            [ "$GOT" = "$WANT_SHA" ] || { ERR="${ERR}- ❌ sha256 mismatch\n"; ERR_ZH="${ERR_ZH}- ❌ sha256 不匹配\n"; }
             PKG=$(dpkg-deb -f /tmp/pkg.deb Package 2>/dev/null || true)
-            [[ "$PKG" == "$DECLARED_PKG" ]] || ERR="${ERR}- ❌ .deb Package differs from the submitted package name\n"
+            [[ "$PKG" == "$DECLARED_PKG" ]] || { ERR="${ERR}- ❌ .deb Package differs from the submitted package name\n"; ERR_ZH="${ERR_ZH}- ❌ .deb 的 Package 字段与提交的包名不一致\n"; }
             VER=$(dpkg-deb -f /tmp/pkg.deb Version 2>/dev/null || true)
             ARCH=$(dpkg-deb -f /tmp/pkg.deb Architecture 2>/dev/null || true)
             MAINT=$(dpkg-deb -f /tmp/pkg.deb Maintainer 2>/dev/null || true)
-            [ -n "$PKG" ] || ERR="${ERR}- ❌ not a valid .deb\n"
-            echo "$PKG" | grep -qP '^[a-z0-9][a-z0-9.+\-]+$' || ERR="${ERR}- ❌ invalid package name '$PKG'\n"
-            case "$ARCH" in arm64|all) ;; *) ERR="${ERR}- ❌ architecture must be arm64/all, got '$ARCH'\n" ;; esac
+            [ -n "$PKG" ] || { ERR="${ERR}- ❌ not a valid .deb\n"; ERR_ZH="${ERR_ZH}- ❌ 不是有效的 .deb\n"; }
+            echo "$PKG" | grep -qP '^[a-z0-9][a-z0-9.+\-]+$' || { ERR="${ERR}- ❌ invalid package name '$PKG'\n"; ERR_ZH="${ERR_ZH}- ❌ 无效的包名 '$PKG'\n"; }
+            case "$ARCH" in arm64|all) ;; *) ERR="${ERR}- ❌ architecture must be arm64/all, got '$ARCH'\n"; ERR_ZH="${ERR_ZH}- ❌ 架构必须是 arm64/all，实际为 '$ARCH'\n" ;; esac
 
             dpkg-deb -c /tmp/pkg.deb > /tmp/contents.txt 2>/dev/null || true
             grep -q 'usr/share/APPLaunch/applications/.*\.desktop$' /tmp/contents.txt \
-              || ERR="${ERR}- ❌ missing usr/share/APPLaunch/applications/*.desktop\n"
+              || { ERR="${ERR}- ❌ missing usr/share/APPLaunch/applications/*.desktop\n"; ERR_ZH="${ERR_ZH}- ❌ 缺少 usr/share/APPLaunch/applications/*.desktop\n"; }
 
             # --- structure & safety scan ---
             # setuid/setgid bits in the archive listing (perm string like -rwsr-xr-x)
             if awk '{print $1}' /tmp/contents.txt | grep -qE '^[-l].{2}[sS]|^[-l].{5}[sS]'; then
-              ERR="${ERR}- ❌ package contains setuid/setgid files\n"
+              ERR="${ERR}- ❌ package contains setuid/setgid files\n"; ERR_ZH="${ERR_ZH}- ❌ 软件包包含 setuid/setgid 文件\n"
             fi
             # device files
             if awk '{print $1}' /tmp/contents.txt | grep -qE '^[bc]'; then
-              ERR="${ERR}- ❌ package contains device files\n"
+              ERR="${ERR}- ❌ package contains device files\n"; ERR_ZH="${ERR_ZH}- ❌ 软件包包含设备文件\n"
             fi
             # --- install path policy ---
             # Shared with validate-pr.yml (the `czdev publish` fork-PR channel)
             # and mirrored in the portal's browser pre-check, so a developer gets
             # the same verdict and the same wording wherever they submit from.
-            python3 .github/scripts/install_path_policy.py \
+            BOT_COMMENT_LANGUAGE=en python3 .github/scripts/install_path_policy.py \
               "$PKG" /tmp/pkg.deb /tmp/bad-paths.txt /tmp/path-help.md
             if [ -s /tmp/bad-paths.txt ]; then
-              ERR="${ERR}- ❌ files in disallowed install locations:\n$(sed 's/^/    /' /tmp/bad-paths.txt)\n"
+              BOT_COMMENT_LANGUAGE=zh python3 .github/scripts/install_path_policy.py "$PKG" /tmp/pkg.deb /tmp/bad-paths-zh.txt /tmp/path-help-zh.md
+              ERR="${ERR}- ❌ files in disallowed install locations:\n$(sed 's/^/    /' /tmp/bad-paths.txt)\n"; ERR_ZH="${ERR_ZH}- ❌ 文件位于不允许的安装位置：\n$(sed 's/^/    /' /tmp/bad-paths-zh.txt)\n"
             fi
             # maintainer scripts: dangerous patterns
             dpkg-deb -e /tmp/pkg.deb /tmp/ctrl 2>/dev/null || true
             for scr in preinst postinst prerm postrm; do
               [ -f "/tmp/ctrl/$scr" ] || continue
               if grep -qE 'rm[[:space:]]+(-[a-zA-Z]+[[:space:]]+)*(/([[:space:]]|$)|/(bin|etc|usr|var|home|boot|lib))|(curl|wget)[^|]*\|[[:space:]]*(ba)?sh|mkfs|/etc/(passwd|shadow|sudoers)|dd[[:space:]][^|]*of=/dev/' "/tmp/ctrl/$scr"; then
-                ERR="${ERR}- ❌ dangerous pattern in maintainer script $scr\n"
+                ERR="${ERR}- ❌ dangerous pattern in maintainer script $scr\n"; ERR_ZH="${ERR_ZH}- ❌ 维护者脚本 $scr 中有危险模式\n"
               fi
             done
             # apps must NOT run as root: reject any bundled systemd *system*
@@ -164,7 +168,7 @@ jobs:
           PY
           )
             if [ -n "$ROOT_SVC" ]; then
-              ERR="${ERR}- ❌ apps must not run as root; these systemd services run as root (add User=<non-root> to [Service]):\n$(echo "$ROOT_SVC" | sed 's/^/    /')\n"
+              ERR="${ERR}- ❌ apps must not run as root; these systemd services run as root (add User=<non-root> to [Service]):\n$(echo "$ROOT_SVC" | sed 's/^/    /')\n"; ERR_ZH="${ERR_ZH}- ❌ 应用不得以 root 运行；以下 systemd 服务以 root 运行（请在 [Service] 中添加 User=<非 root 用户>）：\n$(echo "$ROOT_SVC" | sed 's/^/    /')\n"
             fi
 
             # --- ownership: package names are first-come-first-served, keyed on
@@ -175,14 +179,14 @@ jobs:
             # A name that was taken down stays reserved: the same app cannot
             # come back under it by being uploaded again.
             if [ -f policy/takedowns.json ] && jq -e --arg p "$PKG" 'has($p)' policy/takedowns.json >/dev/null; then
-              ERR="${ERR}- ❌ package name '$PKG' was taken down and is reserved; contact a maintainer\n"
+              ERR="${ERR}- ❌ package name '$PKG' was taken down and is reserved; contact a maintainer\n"; ERR_ZH="${ERR_ZH}- ❌ 包名 '$PKG' 已被下架并保留；请联系维护者\n"
             fi
             SUBMITTER_LC=$(printf '%s' "$SUBMITTER" | tr '[:upper:]' '[:lower:]')
             if [ -n "$OWNER_LOGIN" ] && [ "$IS_ADMIN" != "true" ] && [ "$OWNER_LOGIN" != "$SUBMITTER_LC" ]; then
-              ERR="${ERR}- ❌ package '$PKG' is owned by @$OWNER_LOGIN; only the original uploader or an admin can update it\n"
+              ERR="${ERR}- ❌ package '$PKG' is owned by @$OWNER_LOGIN; only the original uploader or an admin can update it\n"; ERR_ZH="${ERR_ZH}- ❌ 软件包 '$PKG' 归 @$OWNER_LOGIN 所有；只有原始上传者或管理员才能更新\n"
             fi
             if [ -n "$EXISTING" ] && dpkg --compare-versions "$VER" le "$EXISTING"; then
-              ERR="${ERR}- ❌ version $VER is not newer than published $EXISTING\n"
+              ERR="${ERR}- ❌ version $VER is not newer than published $EXISTING\n"; ERR_ZH="${ERR_ZH}- ❌ 版本 $VER 不高于已发布的版本 $EXISTING\n"
             fi
             # Release asset names turn '~' and ':' into '.', so 1.0~rc1 and
             # 1.0.rc1 share one asset and one manifest. Publishing the second
@@ -191,7 +195,7 @@ jobs:
             ASSET_NAME="${PKG}_${VER//[\~:]/.}_${ARCH}.deb"
             if [ -f "pool/main/$PKG/$ASSET_NAME.release.json" ]; then
               TAKEN=$(jq -r '.version // empty' "pool/main/$PKG/$ASSET_NAME.release.json")
-              ERR="${ERR}- ❌ version $VER maps to the same file name ($ASSET_NAME) as published version $TAKEN; pick a version that differs in more than '~' / '.' / ':'\n"
+              ERR="${ERR}- ❌ version $VER maps to the same file name ($ASSET_NAME) as published version $TAKEN; pick a version that differs in more than '~' / '.' / ':'\n"; ERR_ZH="${ERR_ZH}- ❌ 版本 $VER 与已发布版本 $TAKEN 对应相同文件名（$ASSET_NAME）；请选择不仅在 '~' / '.' / ':' 上有差异的版本\n"
             fi
             { echo "pkg=$PKG"; echo "ver=$VER"; echo "arch=$ARCH"; echo "prev=$EXISTING"; } >> "$GITHUB_OUTPUT"
           fi
@@ -200,9 +204,13 @@ jobs:
           # heredoc early and append outputs of its own.
           D=$(openssl rand -hex 16)
           printf 'errors<<%s\n%b\n%s\n' "$D" "$ERR" "$D" >> "$GITHUB_OUTPUT"
+          D=$(openssl rand -hex 16)
+          printf 'errors_zh<<%s\n%b\n%s\n' "$D" "$ERR_ZH" "$D" >> "$GITHUB_OUTPUT"
           if [ -s /tmp/path-help.md ]; then
             D=$(openssl rand -hex 16)
             printf 'path_help<<%s\n%s\n%s\n' "$D" "$(cat /tmp/path-help.md)" "$D" >> "$GITHUB_OUTPUT"
+            D=$(openssl rand -hex 16)
+            printf 'path_help_zh<<%s\n%s\n%s\n' "$D" "$(cat /tmp/path-help-zh.md)" "$D" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Validate listing update
@@ -215,18 +223,21 @@ jobs:
         run: |
           set -uo pipefail
           ERR=""
+          ERR_ZH=""
           echo "$PKG" | grep -qP '^[a-z0-9][a-z0-9.+\-]+$' || { echo "::error::bad package name"; exit 1; }
           IFS='|' read -r EXISTING OWNER_LOGIN < <(bash .github/scripts/package_owner.sh "$PKG")
           SUBMITTER_LC=$(printf '%s' "$SUBMITTER" | tr '[:upper:]' '[:lower:]')
           if [ -z "$EXISTING" ]; then
-            ERR="- ❌ '$PKG' has no published version; publish a .deb first\n"
+            ERR="- ❌ '$PKG' has no published version; publish a .deb first\n"; ERR_ZH="- ❌ '$PKG' 尚无已发布版本；请先发布 .deb\n"
           elif [ "$IS_ADMIN" != "true" ] && [ -z "$OWNER_LOGIN" ]; then
-            ERR="- ❌ could not verify ownership of '$PKG' (no recorded uploader); ask an admin\n"
+            ERR="- ❌ could not verify ownership of '$PKG' (no recorded uploader); ask an admin\n"; ERR_ZH="- ❌ 无法验证 '$PKG' 的归属（没有记录上传者）；请联系管理员\n"
           elif [ "$IS_ADMIN" != "true" ] && [ "$OWNER_LOGIN" != "$SUBMITTER_LC" ]; then
-            ERR="- ❌ package '$PKG' is owned by @$OWNER_LOGIN; only the original uploader or an admin can update it\n"
+            ERR="- ❌ package '$PKG' is owned by @$OWNER_LOGIN; only the original uploader or an admin can update it\n"; ERR_ZH="- ❌ 软件包 '$PKG' 归 @$OWNER_LOGIN 所有；只有原始上传者或管理员才能更新\n"
           fi
           echo "pkg=$PKG" >> "$GITHUB_OUTPUT"
           printf 'errors<<EOM\n%b\nEOM\n' "$ERR" >> "$GITHUB_OUTPUT"
+          D=$(openssl rand -hex 16)
+          printf 'errors_zh<<%s\n%b\n%s\n' "$D" "$ERR_ZH" "$D" >> "$GITHUB_OUTPUT"
 
       - name: Collect store metadata
         id: meta
@@ -239,16 +250,18 @@ jobs:
         run: |
           set -uo pipefail
           ERR=""
+          ERR_ZH=""
           if [ -n "$SOURCE_REPO" ]; then
-            python3 .github/scripts/clone_source_repo.py "$SOURCE_REPO" /tmp/src --skip-if-web-metadata || ERR="- ❌ could not clone source repo (use a repository URL or GitHub /tree/<branch-or-tag> URL)\n"
+            python3 .github/scripts/clone_source_repo.py "$SOURCE_REPO" /tmp/src --skip-if-web-metadata || { ERR="- ❌ could not clone source repo (use a repository URL or GitHub /tree/<branch-or-tag> URL)\n"; ERR_ZH="- ❌ 无法克隆源码仓库（请使用仓库 URL 或 GitHub /tree/<branch-or-tag> URL）\n"; }
           fi
           if [ -z "$ERR" ]; then
-            python3 - <<'EOF' || ERR="- ❌ $(cat /tmp/meta-error.txt 2>/dev/null || echo metadata collection failed)\n"
+            python3 - <<'EOF' || { ERR="- ❌ $(cat /tmp/meta-error.txt 2>/dev/null || echo metadata collection failed)\n"; ERR_ZH="- ❌ $(cat /tmp/meta-error-zh.txt 2>/dev/null || echo 元数据收集失败)\n"; }
           import json, os, shutil, subprocess, sys
           from pathlib import Path
 
-          def fail(msg):
+          def fail(msg, msg_zh=None):
               Path("/tmp/meta-error.txt").write_text(msg)
+              Path("/tmp/meta-error-zh.txt").write_text(msg_zh if msg_zh is not None else "元数据收集失败：" + msg)
               sys.exit(1)
 
           pkg = os.environ["PKG"]
@@ -307,7 +320,7 @@ jobs:
               except ValueError as exc:
                   fail(str(exc))
               except Exception:
-                  fail("download temporarily unavailable for screenshot/icon; please retry later (no package change required)")
+                  fail("download temporarily unavailable for screenshot/icon; please retry later (no package change required)", "截图或图标暂时无法下载；请稍后重试（无需修改安装包）")
               return out_path.read_bytes()
 
           # Highest priority: store metadata + images supplied directly from the
@@ -340,14 +353,14 @@ jobs:
                       name = Path(sh.get("name") or f"screenshot-{i}.png").name
                       data = download(sh["url"], sh.get("sha256"), shots_dir / name)
                       if png_dims(data) != (320, 170):
-                          fail(f"screenshot {name} must be 320x170, got {png_dims(data)}")
+                          fail(f"screenshot {name} must be 320x170, got {png_dims(data)}", f"截图 {name} 必须为 320x170，实际为 {png_dims(data)}")
                       meta["screenshots"].append(f"screenshots/{name}")
               icon = web.get("icon") or {}
               if icon.get("url"):
                   iname = Path(icon.get("name") or f"{pkg}_icon.png").name
                   idata = download(icon["url"], icon.get("sha256"), dest / iname)
                   if png_dims(idata) is None:
-                      fail("icon must be a PNG")
+                      fail("icon must be a PNG", "图标必须是 PNG")
                   meta["icon"] = iname
               write_and_exit()
 
@@ -376,7 +389,7 @@ jobs:
                       for srel in store["screenshots"]:
                           p = app_dir / srel
                           if not p.is_file():
-                              fail(f"screenshot not found in source repo: {srel}")
+                              fail(f"screenshot not found in source repo: {srel}", f"源码仓库中找不到截图：{srel}")
                           shutil.copy2(p, shots / p.name)
                           meta["screenshots"].append(f"screenshots/{p.name}")
                   if store.get("icon") and (app_dir / store["icon"]).is_file():
@@ -417,6 +430,8 @@ jobs:
           EOF
           fi
           printf 'errors<<EOM\n%b\nEOM\n' "$ERR" >> "$GITHUB_OUTPUT"
+          D=$(openssl rand -hex 16)
+          printf 'errors_zh<<%s\n%b\n%s\n' "$D" "$ERR_ZH" "$D" >> "$GITHUB_OUTPUT"
 
       # Same script and wording as the czdev channel (validate-pr.yml), so a
       # submission is judged identically whichever way it arrives.
@@ -428,20 +443,27 @@ jobs:
         run: |
           set -uo pipefail
           ERR=""
-          rm -f /tmp/meta-errors.txt /tmp/meta-warnings.txt /tmp/meta-help.md
+          ERR_ZH=""
+          rm -f /tmp/meta-errors.txt /tmp/meta-warnings.txt /tmp/meta-help.md /tmp/meta-errors-zh.txt /tmp/meta-warnings-zh.txt /tmp/meta-help-zh.md
           # The policy also rejects a placeholder Maintainer (unedited Template).
           DEB_MAINTAINER=$(dpkg-deb -f /tmp/pkg.deb Maintainer 2>/dev/null || true)
           export DEB_MAINTAINER
-          python3 .github/scripts/store_meta_policy.py "$PKG" "pool/main/$PKG" pool/main \
+          BOT_COMMENT_LANGUAGE=en python3 .github/scripts/store_meta_policy.py "$PKG" "pool/main/$PKG" pool/main \
             /tmp/meta-errors.txt /tmp/meta-warnings.txt /tmp/meta-help.md
+          BOT_COMMENT_LANGUAGE=zh python3 .github/scripts/store_meta_policy.py "$PKG" "pool/main/$PKG" pool/main \
+            /tmp/meta-errors-zh.txt /tmp/meta-warnings-zh.txt /tmp/meta-help-zh.md
           if [ -s /tmp/meta-errors.txt ]; then
-            ERR="- ❌ store metadata is incomplete or invalid:\n$(sed 's/^/    /' /tmp/meta-errors.txt)\n"
+            ERR="- ❌ store metadata is incomplete or invalid:\n$(sed 's/^/    /' /tmp/meta-errors.txt)\n"; ERR_ZH="- ❌ 商店元数据不完整或无效：\n$(sed 's/^/    /' /tmp/meta-errors-zh.txt)\n"
           fi
           D=$(openssl rand -hex 16)
           printf 'errors<<%s\n%b\n%s\n' "$D" "$ERR" "$D" >> "$GITHUB_OUTPUT"
+          D=$(openssl rand -hex 16)
+          printf 'errors_zh<<%s\n%b\n%s\n' "$D" "$ERR_ZH" "$D" >> "$GITHUB_OUTPUT"
           if [ -s /tmp/meta-help.md ]; then
             D=$(openssl rand -hex 16)
             printf 'meta_help<<%s\n%s\n%s\n' "$D" "$(cat /tmp/meta-help.md)" "$D" >> "$GITHUB_OUTPUT"
+            D=$(openssl rand -hex 16)
+            printf 'meta_help_zh<<%s\n%s\n%s\n' "$D" "$(cat /tmp/meta-help-zh.md)" "$D" >> "$GITHUB_OUTPUT"
           fi
           if [ -s /tmp/meta-warnings.txt ]; then
             D=$(openssl rand -hex 16)
@@ -498,11 +520,20 @@ jobs:
           {
             printf 'Submitted by @%s via the developer portal.\n\n' "$SUBMITTER"
             printf 'This update replaces older versions automatically after deployment.\n\n'
-            python3 .github/scripts/deb_summary.py /tmp/pkg.deb "$PREV"
+            BOT_COMMENT_LANGUAGE=en python3 .github/scripts/deb_summary.py /tmp/pkg.deb "$PREV"
             printf '| SHA-256 | `%s` |\n' "$WANT_SHA"
             printf '| Binary | [%s](%s) |\n' "$ASSET_NAME" "$DEB_URL"
             [ -n "$SOURCE_REPO" ] && printf '| Source | %s |\n' "$SOURCE_REPO"
             printf '\nAll automated checks passed in [this run](%s/%s/actions/runs/%s).\n' \
+              "${{ github.server_url }}" "${{ github.repository }}" "${{ github.run_id }}"
+            printf '\n---\n\n'
+            printf '由 @%s 通过开发者门户提交。\n\n' "$SUBMITTER"
+            printf '此更新将在部署后自动替换旧版本。\n\n'
+            BOT_COMMENT_LANGUAGE=zh python3 .github/scripts/deb_summary.py /tmp/pkg.deb "$PREV"
+            printf '| SHA-256 | `%s` |\n' "$WANT_SHA"
+            printf '| 二进制文件 | [%s](%s) |\n' "$ASSET_NAME" "$DEB_URL"
+            [ -n "$SOURCE_REPO" ] && printf '| 源码 | %s |\n' "$SOURCE_REPO"
+            printf '\n所有自动校验已通过，详见[此次运行](%s/%s/actions/runs/%s)。\n' \
               "${{ github.server_url }}" "${{ github.repository }}" "${{ github.run_id }}"
           } > /tmp/pr-body.md
           PR_URL=$(gh pr create --base main --head "$BRANCH" \
@@ -541,8 +572,8 @@ jobs:
           git push origin "$BRANCH"
           PR_URL=$(gh pr create --base main --head "$BRANCH" \
             --title "metadata: $PKG store listing (portal update by @$SUBMITTER)" \
-            --body "$(printf 'Store listing update for `%s` by @%s via the developer portal.\n\nOnly `meta.json`, screenshots and the icon change; the published version and binary stay as they are. Ownership and the metadata policy passed in [this run](%s/%s/actions/runs/%s).' \
-              "$PKG" "$SUBMITTER" "${{ github.server_url }}" "${{ github.repository }}" "${{ github.run_id }}")")
+            --body "$(printf 'Store listing update for `%s` by @%s via the developer portal.\n\nOnly `meta.json`, screenshots and the icon change; the published version and binary stay as they are. Ownership and the metadata policy passed in [this run](%s/%s/actions/runs/%s).\n\n---\n\n`%s` 的商店信息更新，由 @%s 通过开发者门户提交。\n\n仅更改 `meta.json`、截图和图标；已发布版本及二进制文件保持不变。归属及元数据校验已通过，详见[此次运行](%s/%s/actions/runs/%s)。' \
+              "$PKG" "$SUBMITTER" "${{ github.server_url }}" "${{ github.repository }}" "${{ github.run_id }}" "$PKG" "$SUBMITTER" "${{ github.server_url }}" "${{ github.repository }}" "${{ github.run_id }}")")
           # Same rule as a version update of a published package: it merges
           # unattended once the checks above pass.
           if [ "$AUTO_MERGE" = "true" ]; then
@@ -560,15 +591,22 @@ jobs:
           SUBMITTER: ${{ github.event.client_payload.login }}
           FILENAME: ${{ github.event.client_payload.filename || format('{0} store listing', github.event.client_payload.package) }}
           ERR0: ${{ steps.listing.outputs.errors }}
+          ERR0_ZH: ${{ steps.listing.outputs.errors_zh }}
           GUARD_REASON: ${{ steps.guard.outputs.reason }}
+          GUARD_REASON_ZH: ${{ steps.guard.outputs.reason_zh }}
           ERR1: ${{ steps.validate.outputs.errors }}
+          ERR1_ZH: ${{ steps.validate.outputs.errors_zh }}
           ERR2: ${{ steps.meta.outputs.errors }}
+          ERR2_ZH: ${{ steps.meta.outputs.errors_zh }}
           ERR3: ${{ steps.metacheck.outputs.errors }}
+          ERR3_ZH: ${{ steps.metacheck.outputs.errors_zh }}
           PATH_HELP: ${{ steps.validate.outputs.path_help }}
+          PATH_HELP_ZH: ${{ steps.validate.outputs.path_help_zh }}
           META_HELP: ${{ steps.metacheck.outputs.meta_help }}
+          META_HELP_ZH: ${{ steps.metacheck.outputs.meta_help_zh }}
         run: |
           if [[ -n "$GUARD_REASON" ]]; then
-            printf '@%s\n\n%s\n' "$SUBMITTER" "$GUARD_REASON" > /tmp/issue.md
+            printf '@%s\n\n%s\n\n---\n\n%s\n' "$SUBMITTER" "$GUARD_REASON" "$GUARD_REASON_ZH" > /tmp/issue.md
             gh issue create --title "Portal submission pending or out of date: $FILENAME" --body-file /tmp/issue.md
             exit 0
           fi
@@ -589,11 +627,27 @@ jobs:
             echo
             if printf '%s%s' "$ERR1" "$ERR2" | grep -F 'download temporarily unavailable' >/dev/null; then
               echo "The upload could not be downloaded after retries. Please wait and submit again at https://dev.cardputer.cc; no package change is required."
-              echo
-              echo "上传文件暂时无法下载，多次重试后仍未恢复。请稍后到 https://dev.cardputer.cc 重新提交，无需修改安装包。"
             else
               echo "Fix the package and upload again at https://dev.cardputer.cc"
-              echo
+            fi
+            echo; echo "---"; echo
+            echo "你通过开发者门户提交的 \`$FILENAME\` 未通过校验："
+            echo
+            printf '%b%b%b%b' "$ERR0_ZH" "$ERR1_ZH" "$ERR2_ZH" "$ERR3_ZH"
+            echo
+            # Set only when a policy check rejected something: states the rule
+            # and hands over a prompt that fixes the packaging or metadata.
+            if [ -n "$PATH_HELP_ZH" ]; then
+              printf '%s\n\n' "$PATH_HELP_ZH"
+            fi
+            if [ -n "$META_HELP_ZH" ]; then
+              printf '%s\n\n' "$META_HELP_ZH"
+            fi
+            echo "详细信息： ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo
+            if printf '%s%s' "$ERR1" "$ERR2" | grep -F 'download temporarily unavailable' >/dev/null; then
+              echo "上传文件暂时无法下载，多次重试后仍未恢复。请稍后到 https://dev.cardputer.cc 重新提交，无需修改安装包。"
+            else
               echo "修复上面列出的问题后，到 https://dev.cardputer.cc 重新上传即可。"
             fi
           } > /tmp/issue.md
