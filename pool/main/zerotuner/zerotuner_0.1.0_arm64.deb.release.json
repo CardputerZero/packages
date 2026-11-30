@@ -1,0 +1,11 @@
+{
+  "filename": "zerotuner_0.1.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Abbbel314-e2122c1a-8ac5-4d2e-ade6-425d8d03da8d__zerotuner_0.1.0_arm64.deb",
+  "sha256": "78fe63386a7dbdaa8be4cc277c2caf48f8c295a3b96d872ad31eb839b767a2ca",
+  "size": 533672,
+  "package": "zerotuner",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "Abbbel314",
+  "uploader_email": "abbbel314@users.noreply.github.com"
+}
