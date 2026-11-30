@@ -1,0 +1,33 @@
+{
+  "title": "Wifite Studio",
+  "summary": "Native wifite2 control panel with target scanning and live output.",
+  "categories": [
+    "Security",
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/dashboard.png",
+    "screenshots/targets.png",
+    "screenshots/live.png"
+  ],
+  "description": "Wifite Studio gives the CardputerZero a native LVGL control panel for Kali's wifite2. Pick a Wi-Fi adapter, scan nearby access points, choose a target, tune band, channel, attack mode and scan time, then watch wifite2 run on the LCD with a one-key stop. Captures are written to a device-local folder and summarised when the run finishes. The package installs the full wifite2 toolchain (aircrack-ng, reaver, tshark, bully, cowpatty, hashcat, hcxdumptool, hcxtools and macchanger) and a narrow sudo rule so no terminal or manual setup is needed. Use only on networks you are authorised to assess.",
+  "license": "MIT",
+  "source_repo": "https://github.com/sinXne0/wifite-studio",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "W2ST",
+  "author": {
+    "github": "sinXne0",
+    "display_name": "sinXne0"
+  },
+  "published_at": "2026-11-30T01:43:04+00:00",
+  "updated_at": "2026-11-30T01:43:04+00:00"
+}
