@@ -1,7 +1,7 @@
 {
   "title": "RFID",
   "summary": "NFC/UHF scan, saved dumps, NTAG emulation and RFID tools",
-  "description": "RFID 1.0.4 for CardputerZero: READ, SAVED, EMU and TOOLS for M5 NFC CAP (SPI), M5 NFC Unit (IIC), PN532, PN532Killer and compatible UHF readers. Includes saved MFC dump writing, MFKey32v2/MFKey64/Staticnested tools and JSON-backed NTAG emulation. Hardware support varies by function; an external reader is required.\r\n\r\n1.0.4 improves GroveNFC emulation and RFID read streaming, verifies PN532Killer ISO15693 block writes by readback, and adjusts NFC Unit listener recovery and MFKey UID input.\r\n\r\nSPI MFC 1K encrypted emulation remains experimental and disabled by default because restart authentication regression is unresolved. Its kernel helper is not installed by this package. The intermittent panel-mode trigger remains under investigation; panel-mode recovery remains enabled.",
+  "description": "RFID 1.0.5 for CardputerZero: READ, SAVED, EMU and TOOLS for M5 NFC CAP (SPI), M5 NFC Unit (IIC), PN532, PN532Killer and compatible UHF readers. Includes saved MFC dump writing, MFKey32v2/MFKey64/Staticnested/AutoPwn tools and JSON-backed NTAG emulation. Hardware support varies by function; an external reader is required.\n\n1.0.5 fixes M5 NFC CAP GPIO26 shared-supply and kernel spidev0.2 CS handling (retaining shared supply and restoring pre-launch routing on exit), adds authenticated ST25R MIFARE Classic Dump with live block streaming for CAP and NFC Unit, integrates the MFC AutoPwn recovery engine with firmware-only Hardnested nonce collection, and declares required apt runtime dependencies.\n\nSPI MFC 1K encrypted emulation remains experimental and disabled by default because restart authentication regression is unresolved. Its kernel helper is not installed by this package. Panel-mode recovery remains enabled.",
   "categories": [
     "Hardware & IoT",
     "Security"
@@ -10,25 +10,31 @@
   "share_code": "RFID",
   "source_repo": "https://github.com/mtoolstec/CardputerZero-RFID",
   "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
     "additional_hardware": true,
     "background_service": false,
-    "camera": false,
-    "external_display": false,
-    "imu": false,
-    "microphone": false,
-    "network": false
+    "external_display": false
   },
   "author": {
     "display_name": "whywilson",
     "github": "whywilson"
   },
   "screenshots": [
-    "screenshots/screenshot-0.png",
-    "screenshots/screenshot-1.png",
-    "screenshots/screenshot-2.png",
-    "screenshots/screenshot-3.png"
+    "screenshots/01.png",
+    "screenshots/02.png",
+    "screenshots/03.png",
+    "screenshots/04.png"
   ],
-  "icon": "rfid_icon.png",
+  "icon": "ic_rfid.png",
   "published_at": "2026-10-21T09:04:48+00:00",
-  "updated_at": "2026-11-12T22:46:10+00:00"
+  "updated_at": "2026-11-30T11:04:34+00:00",
+  "locales": {
+    "zh-CN": {
+      "title": "RFID",
+      "summary": "NFC/UHF 扫描、Dump、模拟与工具集"
+    }
+  }
 }
