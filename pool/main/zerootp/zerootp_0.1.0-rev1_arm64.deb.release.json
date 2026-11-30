@@ -1,0 +1,11 @@
+{
+  "filename": "zerootp_0.1.0-rev1_arm64.deb",
+  "url": "https://github.com/LeslieLeung/packages/releases/download/czdev-buffer/zerootp_0.1.0-rev1_arm64.deb",
+  "sha256": "b7c3601fe1e082e55fa561165412071bac478e3c5911a73ec9d93393d2becc0f",
+  "size": 2152818,
+  "package": "zerootp",
+  "version": "0.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "LeslieLeung",
+  "uploader_email": "leslieleung@pm.me"
+}

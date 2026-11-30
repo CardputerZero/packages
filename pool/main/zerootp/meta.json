@@ -1,0 +1,40 @@
+{
+  "title": "ZeroOTP",
+  "summary": "Offline TOTP and HOTP authenticator for CardputerZero.",
+  "categories": [
+    "Security",
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/home-dark.png",
+    "screenshots/home-light.png",
+    "screenshots/manual-add.png",
+    "screenshots/batch-import.png"
+  ],
+  "description": "Generate time-based (TOTP) and counter-based (HOTP) verification codes on CardputerZero. Add accounts manually, scan otpauth QR codes with the built-in camera, or import supported unencrypted authenticator exports. Browse multiple accounts, view the TOTP countdown, advance HOTP counters, and switch between light and dark themes. Codes are generated locally without a network connection. Account secrets are stored locally without encryption; protect the device and any exported backups. TOTP requires an accurate system clock.",
+  "locales": {
+    "zh-CN": {
+      "summary": "适用于 CardputerZero 的离线 TOTP / HOTP 验证器。",
+      "description": "在 CardputerZero 上离线生成 TOTP 时间验证码和 HOTP 计数验证码。支持手动添加账户、使用内置摄像头扫描 otpauth 二维码，以及导入支持格式的未加密验证器备份。支持多账户浏览、TOTP 倒计时、HOTP 计数推进和深浅色主题。账户密钥以未加密形式保存在本机，请妥善保管设备与导出备份；TOTP 需要准确的系统时间。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/LeslieLeung/ZeroOTP",
+  "icon": "zerootp-store.png",
+  "permissions": {
+    "camera": true,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZTOP",
+  "author": {
+    "github": "LeslieLeung",
+    "display_name": "Leslie Leung"
+  },
+  "published_at": "2026-11-30T03:43:56+00:00",
+  "updated_at": "2026-11-30T03:43:56+00:00"
+}
