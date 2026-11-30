@@ -1,0 +1,32 @@
+{
+  "title": "Latchkey",
+  "summary": "Pocket HTTP header + TLS auditor for authorized testing / bug bounty",
+  "categories": [
+    "Security"
+  ],
+  "screenshots": [
+    "screenshots/result.png",
+    "screenshots/wordpress.png",
+    "screenshots/entry.png"
+  ],
+  "description": "HTTP Audit checks a target over HTTPS and grades its security posture: missing response headers (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy, Permissions-Policy, COOP/CORP), the TLS certificate and negotiated protocol with days-to-expiry, weak Set-Cookie flags (Secure/HttpOnly/SameSite), and a short list of common non-destructive file exposures (.git/HEAD, .env, security.txt, server-status). Emits a 0-100 hygiene score for fast triage and writes JSON reports to the SD card. Batch mode audits a whole scope file. Userspace only - no raw sockets, no root. For authorized targets only.",
+  "license": "MIT",
+  "source_repo": "https://github.com/curtthecoder/httpaudit",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "LKEY",
+  "author": {
+    "github": "curthayman",
+    "display_name": "curtthecoder"
+  },
+  "published_at": "2026-11-30T19:28:24+00:00",
+  "updated_at": "2026-11-30T19:28:24+00:00"
+}
