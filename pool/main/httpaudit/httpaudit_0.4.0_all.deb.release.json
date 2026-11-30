@@ -1,0 +1,11 @@
+{
+  "filename": "httpaudit_0.4.0_all.deb",
+  "url": "https://github.com/curthayman/packages/releases/download/czdev-buffer/httpaudit_0.4.0_all.deb",
+  "sha256": "67b79ab843c6588958f8162b0cd5e147f373f03bc6a4f6eacdff7d32b0218f43",
+  "size": 636264,
+  "package": "httpaudit",
+  "version": "0.4.0",
+  "architecture": "all",
+  "uploaded_by": "curthayman",
+  "uploader_email": "curthayman@users.noreply.github.com"
+}
