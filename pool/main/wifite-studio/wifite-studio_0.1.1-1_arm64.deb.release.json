@@ -1,0 +1,11 @@
+{
+  "filename": "wifite-studio_0.1.1-1_arm64.deb",
+  "url": "https://github.com/sinXne0/packages/releases/download/czdev-buffer/wifite-studio_0.1.1-1_arm64.deb",
+  "sha256": "e1cd2f53ab90d8f5de1d16a36dc55498a838db0bcd6bbb63ee586fcd497a0353",
+  "size": 1001820,
+  "package": "wifite-studio",
+  "version": "0.1.1-1",
+  "architecture": "arm64",
+  "uploaded_by": "sinXne0",
+  "uploader_email": "sinXne0@users.noreply.github.com"
+}
