@@ -1,0 +1,30 @@
+{
+  "title": "WSJT_Zero",
+  "summary": "Cardputer Zero版WSJT",
+  "description": "Cardputer Zero版WSJT\r\n业余无线电数字协议调制解调\r\n支持FT8、FT4、JT65协议\r\n\r\n\r\n交流QQ群号：423629503",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "WSJT",
+  "source_repo": "https://github.com/RiviaRammer/CardputerZeroApps",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "RiviaRammer",
+    "github": "RiviaRammer"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png"
+  ],
+  "icon": "wsjt-zero_icon.png",
+  "published_at": "2026-11-30T05:54:25+00:00",
+  "updated_at": "2026-11-30T05:54:25+00:00"
+}
