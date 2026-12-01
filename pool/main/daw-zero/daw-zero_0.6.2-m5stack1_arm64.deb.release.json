@@ -1,0 +1,11 @@
+{
+  "filename": "daw-zero_0.6.2-m5stack1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/adrianomoraes-737f85d3-1878-4b35-8515-8c69d89b49a5__daw-zero_0.6.2-m5stack1_arm64.deb",
+  "sha256": "c3fcf891a14a3559988dd77f186bd1c2187facde237d91cad22c0efae3f48894",
+  "size": 903700,
+  "package": "daw-zero",
+  "version": "0.6.2-m5stack1",
+  "architecture": "arm64",
+  "uploaded_by": "adrianomoraes",
+  "uploader_email": "adriano.moraes@gmail.com"
+}
