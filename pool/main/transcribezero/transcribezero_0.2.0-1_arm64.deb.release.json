@@ -1,0 +1,11 @@
+{
+  "filename": "transcribezero_0.2.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/gregweir-5548b656-9a8d-4ca8-b552-5ee927c32517__transcribezero_0.2.0-1_arm64.deb",
+  "sha256": "d7a5ed8c4cb21e44e79e5aac49d00a89320a7dc3c325ec350d555c0fdaef1a9c",
+  "size": 101800,
+  "package": "transcribezero",
+  "version": "0.2.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "gregweir",
+  "uploader_email": "gregweir@users.noreply.github.com"
+}

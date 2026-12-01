@@ -1,0 +1,31 @@
+{
+  "title": "CWDecoderZero",
+  "summary": "Decode audible CW and play typed Morse on Cardputer Zero.",
+  "description": "Use the built-in microphone to turn audible Morse code into text. Put the Cardputer Zero near a radio speaker, match the decoder to the receiver’s CW pitch, and choose a sensitivity setting. The app estimates the sending speed from 8 to 40 WPM. Results depend on the signal, background noise and sending rhythm.\r\n\r\nSwitch to Encode to type a message, preview the dots and dashes, and play it through the speaker at an adjustable speed. The app does not transmit RF. Audio and text are processed locally in memory, with no network required; decoded and typed text are cleared on exit.\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "CWDZ",
+  "source_repo": "https://github.com/gregweir/CWDecoderZero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": false
+  },
+  "author": {
+    "display_name": "Greg Weir VA1GW",
+    "github": "gregweir"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png"
+  ],
+  "icon": "cwdecoder_icon.png",
+  "published_at": "2026-11-29T10:54:38+00:00",
+  "updated_at": "2026-11-29T10:54:38+00:00"
+}

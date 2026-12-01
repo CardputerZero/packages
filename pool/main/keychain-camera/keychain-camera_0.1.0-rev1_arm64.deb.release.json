@@ -1,0 +1,11 @@
+{
+  "filename": "keychain-camera_0.1.0-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/StealthGuy-d77ebe0d-4cc2-4d28-9dc2-e1e60b630276__keychain-camera_0.1.0-rev1_arm64.deb",
+  "sha256": "b079c878d5021ee229c064ca5efeb0215f207f7b078520842015eb1fd84c7c5e",
+  "size": 1413582,
+  "package": "keychain-camera",
+  "version": "0.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "StealthGuy",
+  "uploader_email": "stealthguy@users.noreply.github.com"
+}

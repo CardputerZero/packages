@@ -1,0 +1,47 @@
+{
+  "title": "Kali Cyberdeck",
+  "summary": "Install Kali Linux Cyberdeck Edition (Dual-Boot or Full) with no PC",
+  "categories": [
+    "System Tools",
+    "Security"
+  ],
+  "screenshots": [
+    "screenshots/01-home.png",
+    "screenshots/02-dualboot-split.png",
+    "screenshots/03-downloading.png",
+    "screenshots/04-confirm-replace.png",
+    "screenshots/05-dualboot-ready.png"
+  ],
+  "description": "Install and dual-boot Kali Linux Cyberdeck Edition right on your M5Stack CardputerZero over Wi-Fi (or from a saved .img.xz file) — no computer or SD card reader needed.\n\nTwo Ways to Install:\n- Dual-Boot (Keep Stock OS + Kali): Keeps your Stock OS, files, apps, and Wi-Fi networks safe while adding Kali on a second partition. Switch between Stock OS and Kali with one button, or remove Kali anytime to give 100% of your SD card space back to Stock OS without rebooting.\n- Full Replace (16 GB+ microSD): Writes a clean single-OS Kali Cyberdeck system across the card, protected by a two-step safety lock.\n\nSafety:\n- Runs as a normal app and asks for confirmation before making any disk changes.\n- Checks every download with Ed25519 signatures and SHA-256 checksums before touching your SD card.\n- Only use Kali Linux tools on networks and devices you own or have permission to test.",
+  "locales": {
+    "zh-CN": {
+      "title": "Kali Cyberdeck",
+      "summary": "无需电脑，直接在设备上安装 Kali Cyberdeck（支持双系统共存或完整替换）",
+      "description": "无需 Mac、PC 或读卡器，直接通过 Wi-Fi（或本地 .img.xz 镜像）在 CardputerZero 上安装和管理 Kali Linux Cyberdeck Edition。支持无损双系统共存（保留官方系统并支持一键切换与在线无损卸载扩容）以及整卡替换模式，全程通过 Ed25519 签名与 SHA-256 校验。"
+    },
+    "ja": {
+      "title": "Kali Cyberdeck",
+      "summary": "PC不要でKali Linux Cyberdeck Editionをデュアルブートまたは完全導入",
+      "description": "PCやSDカードリーダーを使わず、CardputerZero単体でWi-Fiまたはローカルの.img.xzからKali Linux Cyberdeck Editionを導入できます。公式OSを残したまま1キーで切り替えられるデュアルブートと、単一OSへの完全書き換えの両方に対応し、Ed25519署名とSHA-256で検証します。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/on-my-machine-works/kali-on-cardputerzero",
+  "icon": "kali-cyberdeck-installer_icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "KALI",
+  "author": {
+    "display_name": "Lwrless",
+    "github": "Lwrless"
+  },
+  "published_at": "2026-11-29T13:11:42+00:00",
+  "updated_at": "2026-11-29T13:11:42+00:00"
+}

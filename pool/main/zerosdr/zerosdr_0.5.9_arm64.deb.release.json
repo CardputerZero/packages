@@ -1,0 +1,11 @@
+{
+  "filename": "zerosdr_0.5.9_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/nullbeing-29005131-bce0-4837-8fa0-ce18c722f635__zerosdr_0.5.9_arm64.deb",
+  "sha256": "e3b6c4203aed10ae0daa02ce9c3c293cc9abbc7fb22ad40747eb11462fba2247",
+  "size": 847760,
+  "package": "zerosdr",
+  "version": "0.5.9",
+  "architecture": "arm64",
+  "uploaded_by": "nullbeing",
+  "uploader_email": "nullbeing@users.noreply.github.com"
+}

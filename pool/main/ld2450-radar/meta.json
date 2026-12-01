@@ -1,0 +1,31 @@
+{
+  "title": "ld2450-radar",
+  "summary": "CardputerZero app that shows the 3 targets tracked by a HLK-LD2450",
+  "description": "CardputerZero app that shows the 3 targets tracked by a HLK-LD2450 24 GHz radar wired to the EXT header, in real time, with optional proximity beeps.",
+  "categories": [
+    "Hardware & IoT"
+  ],
+  "license": "MIT",
+  "share_code": "2450",
+  "source_repo": "https://github.com/yvan-allioux/ld2450-radar",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "milo",
+    "github": "yvan-allioux"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png"
+  ],
+  "icon": "ld2450-radar_icon.png",
+  "published_at": "2026-11-30T00:28:43+00:00",
+  "updated_at": "2026-11-30T00:28:43+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "filename": "snitchzero_0.1.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/ChiefFowks-11841c88-8dae-4f86-88cc-7c50ac50b210__snitchzero_0.1.0-1_arm64.deb",
+  "sha256": "00de899482b9b6d955c09bd38a058c3caa3dd7722eec94a9089de08590accf82",
+  "size": 31154,
+  "package": "snitchzero",
+  "version": "0.1.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "ChiefFowks",
+  "uploader_email": "chieffowks@users.noreply.github.com"
+}

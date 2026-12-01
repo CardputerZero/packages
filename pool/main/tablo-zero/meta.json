@@ -1,0 +1,40 @@
+{
+  "title": "Tablo Zero",
+  "summary": "Watch live TV and recordings from your Tablo OTA DVR",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/channels.png"
+  ],
+  "description": "Streams live over-the-air TV and your recordings from a Tablo 4th Gen DVR (or a legacy Tablo on firmware 2.2.58 or newer) on your home network. Finds the Tablo automatically, needs no Tablo account login, and plays full-screen with sound. Not affiliated with or endorsed by Tablo/Nuvyyo. Settings (frame rate, decode size, audio/video sync) live in ~/.local/share/tablo-zero/tablo.conf.",
+  "locales": {
+    "zh-CN": {
+      "title": "Tablo Zero",
+      "summary": "在 CardputerZero 上观看 Tablo 直播电视和录像"
+    },
+    "ja": {
+      "title": "Tablo Zero",
+      "summary": "Tablo の地上波ライブ放送と録画を CardputerZero で視聴"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/robmac21/tablo-zero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "TBLZ",
+  "author": {
+    "github": "robmac21",
+    "display_name": "robmac21"
+  },
+  "published_at": "2026-11-29T03:51:31+00:00",
+  "updated_at": "2026-11-29T03:51:31+00:00"
+}

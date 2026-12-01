@@ -1,0 +1,11 @@
+{
+  "filename": "ld2450-radar_1.0.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/yvan-allioux-7a598da7-4cf2-4593-b4b2-4dc332a67bc7__ld2450-radar_1.0.0_arm64.deb",
+  "sha256": "9c85a09e3d7170b12b3b4f8b2ef9018e6b6e4463447098839417fde92a528949",
+  "size": 11480,
+  "package": "ld2450-radar",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "yvan-allioux",
+  "uploader_email": "yvan-allioux@users.noreply.github.com"
+}
