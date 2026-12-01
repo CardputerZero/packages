@@ -1,0 +1,11 @@
+{
+  "filename": "zerocart_1.2.4-rev1_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zerocart_1.2.4-rev1_arm64.deb",
+  "sha256": "a4d600b7c591cd1d9be5ffeefd391535cf9d13a484c14739779a503dbf42d71e",
+  "size": 3066044,
+  "package": "zerocart",
+  "version": "1.2.4-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
