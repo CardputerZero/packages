@@ -1,6 +1,6 @@
 {
   "title": "NetShares",
-  "summary": "Browse your NAS and SMB shares, then download or upload files",
+  "summary": "Browse your NAS, SFTP and Nextcloud files, then download or upload them",
   "categories": [
     "System Tools"
   ],
@@ -10,7 +10,7 @@
     "screenshots/transfer.png",
     "screenshots/upload.png"
   ],
-  "description": "NetShares connects the CardputerZero to SMB file shares on a NAS, Unraid or TrueNAS server, or a Windows or macOS computer. Save your servers, browse shares and folders, download files and whole folders to the device, upload files from the device, and create, rename or delete files on the share. Supports SMB 2 and 3, including encrypted SMB 3 connections, with a user login or guest access. Runs entirely as your user: nothing is mounted and no root access is needed. Heads up: this app is almost entirely vibe coded (written with an AI coding assistant). I built it for myself and am sharing it in case it's useful; see the source repository for details.",
+  "description": "NetShares connects the CardputerZero to file servers: SMB shares on a NAS, Unraid or TrueNAS server, or a Windows or macOS computer; SFTP on anything with SSH, such as a Raspberry Pi or a Linux machine; and WebDAV servers such as Nextcloud. Save your servers, browse their folders, download files and whole folders to the device (to the download folder or one you pick), upload files from the device, and create, rename or delete files on the server; mark several items to transfer or delete them together. SMB 2 and 3 (including encrypted SMB 3), with a login or guest access; SFTP with a password or an SSH key, checking server keys like ssh does; WebDAV over HTTPS, with self-signed certificates trusted only once you've checked them. Settings choose the download and upload folders and what to do with files that already exist. Runs entirely as your user: nothing is mounted and no root access is needed. Heads up: this app is almost entirely vibe coded (written with an AI coding assistant). I built it for myself and am sharing it in case it's useful; see the source repository for details.",
   "license": "MIT",
   "source_repo": "https://github.com/ms4sman/cardputerzero-netshares",
   "icon": "icon.png",
@@ -29,5 +29,5 @@
     "display_name": "ms4sman"
   },
   "published_at": "2026-11-28T06:19:04+00:00",
-  "updated_at": "2026-11-28T06:19:04+00:00"
+  "updated_at": "2026-12-01T14:34:15+00:00"
 }
