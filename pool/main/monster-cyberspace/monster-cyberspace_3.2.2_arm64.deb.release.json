@@ -1,0 +1,11 @@
+{
+  "filename": "monster-cyberspace_3.2.2_arm64.deb",
+  "url": "https://github.com/oumike/packages/releases/download/czdev-buffer/monster-cyberspace_3.2.2_arm64.deb",
+  "sha256": "4efa4672e1602e56c4208371cae8bf272962ba462aa027246a4848f9677a6a34",
+  "size": 2023526,
+  "package": "monster-cyberspace",
+  "version": "3.2.2",
+  "architecture": "arm64",
+  "uploaded_by": "oumike",
+  "uploader_email": "michael.cojocari@gmail.com"
+}

@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-WORKFLOW = (ROOT / ".github/workflows/validate-pr.yml").read_text()
+WORKFLOW = (ROOT / ".github/scripts/validate-package-pr.sh").read_text()
 COMMANDS = re.findall(r'git diff [^|\n]+?(?= \|)', WORKFLOW)
 
 
@@ -131,11 +131,11 @@ class PrDiffRegression(unittest.TestCase):
         self.assertIn('git show "$BASE_SHA:.github/scripts/$script"', WORKFLOW)
 
     def test_missing_revision_produces_failure_result(self):
-        match = re.search(r"          if ! DIFF_BASE_SHA=.*?\n          fi", WORKFLOW, re.S)
+        match = re.search(r"^if ! DIFF_BASE_SHA=.*?\nfi$", WORKFLOW, re.S | re.M)
         self.assertIsNotNone(match)
         out = self.repo / "out"
         out.mkdir()
-        script = "\n".join(line[10:] for line in match.group().splitlines())
+        script = match.group()
         script = script.replace("/tmp/out", str(out))
         output = self.repo / "github-output"
         env = {**os.environ, "BASE_SHA": "missing-base", "HEAD_SHA": self.start, "GITHUB_OUTPUT": str(output)}
