@@ -1,0 +1,11 @@
+{
+  "filename": "sentryzero_0.7.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/konstantine-ivanov-e47fabd3-55e3-4f82-bf73-936d7a8f93c4__sentryzero_0.7.0_arm64.deb",
+  "sha256": "40f3f02354a0294881e48cec99887a6fc9f077c2cc2c417a47b92eb2e4389a29",
+  "size": 31183492,
+  "package": "sentryzero",
+  "version": "0.7.0",
+  "architecture": "arm64",
+  "uploaded_by": "konstantine-ivanov",
+  "uploader_email": "konstantine-ivanov@users.noreply.github.com"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "SentryZero",
+  "summary": "Motion detection with phone notifications: records clips, alerts on people",
+  "description": "Turn your CardputerZero into a security camera. While the app is open, it records a clip whenever something moves, and sends you a Telegram notification with a photo when it sees a person.\r\n\r\n- Records on motion: each clip starts 5 seconds before the movement and ends 10 seconds after it.\r\n- Alerts only for people: a small AI model on the device checks for people, so a cat or a moving curtain is recorded but doesn't ping your phone.\r\n- WATCH MODE in Setup: MOTION records any movement, PEOPLE records only while a person is in view.\r\n- Control it from your phone with your own Telegram bot: /arm, /disarm, /snap, /status, /mute, and /get to fetch a recording.\r\n- A silent pinned status message shows it's still watching. You also get a message when USB power is lost or the battery runs low.\r\n- Keeps within a storage limit (4 GB by default) and warns you before it deletes the oldest clips.\r\n- REC ONLY mode keeps clips on the device without Telegram.\r\n- TEST CAMERA to aim and tune it, and help on every screen with fn + H.\r\n\r\nEverything runs on the device: no cloud, no account. Only phones you pair with a one-time code can control it, and it only watches while the app is open. Recording people is regulated in many places, so only record where you're allowed to.",
+  "categories": [
+    "AI",
+    "Media"
+  ],
+  "license": "MIT",
+  "share_code": "SNTR",
+  "source_repo": "https://github.com/konstantine-ivanov/SentryZero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": true,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Konstantine-DM",
+    "github": "konstantine-ivanov"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
+  ],
+  "icon": "sentryzero_icon.png",
+  "published_at": "2026-11-29T19:46:43+00:00",
+  "updated_at": "2026-11-29T19:46:43+00:00"
+}
