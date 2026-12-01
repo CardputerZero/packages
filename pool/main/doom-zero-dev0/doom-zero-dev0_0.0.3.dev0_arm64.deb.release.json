@@ -1,0 +1,11 @@
+{
+  "filename": "doom-zero-dev0_0.0.3.dev0_arm64.deb",
+  "url": "https://github.com/KiloGramowy/packages/releases/download/czdev-buffer/doom-zero-dev0_0.0.3.dev0_arm64.deb",
+  "sha256": "71ed368ec60a524ccb458a331c80bd7f2d3934af699c4132a51316a3c3d529fe",
+  "size": 14655636,
+  "package": "doom-zero-dev0",
+  "version": "0.0.3~dev0",
+  "architecture": "arm64",
+  "uploaded_by": "KiloGramowy",
+  "uploader_email": "KiloGramowy@users.noreply.github.com"
+}
