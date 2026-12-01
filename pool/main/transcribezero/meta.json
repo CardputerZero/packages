@@ -1,0 +1,34 @@
+{
+  "title": "TranscribeZero",
+  "summary": "Turn your Cardputer Zero into an AI voice recorder and transcriber.",
+  "description": "Record voice notes offline on your Cardputer Zero and turn them into text with Ollama. Capture a thought before you forget it, record an interview, or turn a meeting recording into text. No dedicated AI recorder to buy, and no monthly transcription subscription required when you run Ollama on your own server.\r\n\r\nPress Record and speak. TranscribeZero uses the Zero’s built-in microphone and saves WAV files to microSD, even when you’re offline. No external mic, add-on cap, desktop app or account is needed to record.\r\n\r\nWhen you want a transcript, connect the Zero to an Ollama server you configure with a compatible audio model and file transcription support. TranscribeZero sends the recording to that server and saves the returned text beside the WAV. Automatic sync is off by default.\r\n\r\nWant to review your recordings on a bigger screen? Optional companion apps for Windows 11 x64 and Debian/Ubuntu Linux can export and verify files over SSH, play recordings, and organize recordings and transcripts. Find them under Releases in the linked GitHub repository. You don’t need a companion app to transcribe on the Zero.\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW",
+  "categories": [
+    "Creative & Office",
+    "Media"
+  ],
+  "license": "MIT",
+  "share_code": "TRNZ",
+  "source_repo": "https://github.com/gregweir/TranscribeZero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": true
+  },
+  "author": {
+    "display_name": "Greg Weir VA1GW",
+    "github": "gregweir"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "transcribezero_icon.png",
+  "published_at": "2026-11-30T11:35:52+00:00",
+  "updated_at": "2026-11-30T11:35:52+00:00"
+}
