@@ -1,0 +1,11 @@
+{
+  "filename": "wx-radar_0.1.3_arm64.deb",
+  "url": "https://github.com/robmac21/packages/releases/download/czdev-buffer/wx-radar_0.1.3_arm64.deb",
+  "sha256": "b02918ff07e7f66cae7b2e956ba855055c9b8c01c2db58592aa9df89aafa5f4e",
+  "size": 914034,
+  "package": "wx-radar",
+  "version": "0.1.3",
+  "architecture": "arm64",
+  "uploaded_by": "robmac21",
+  "uploader_email": "robmac21@users.noreply.github.com"
+}
