@@ -1,0 +1,11 @@
+{
+  "filename": "fixit_0.1.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/bfeller-b7f15567-c785-4d93-bf42-2e5c3e3e1c5f__fixit_0.1.0_arm64.deb",
+  "sha256": "e2a95c7bf519c124458d833d99934efac3f6f4ac8573800f4a18637170005783",
+  "size": 338072,
+  "package": "fixit",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "bfeller",
+  "uploader_email": "bfeller@users.noreply.github.com"
+}
