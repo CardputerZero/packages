@@ -1,0 +1,11 @@
+{
+  "filename": "retro-zero_0.1.0-5_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/geo-tp-1aa8e8f5-c623-491e-8422-87f7c0dd6914__retro-zero_0.1.0-5_arm64.deb",
+  "sha256": "954d49722ea7555079e6406b9572f48ca4d4835e8bf4bc99ddd6eec273f5eb9e",
+  "size": 653718,
+  "package": "retro-zero",
+  "version": "0.1.0-5",
+  "architecture": "arm64",
+  "uploaded_by": "geo-tp",
+  "uploader_email": "geo-tp@users.noreply.github.com"
+}
