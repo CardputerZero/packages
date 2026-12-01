@@ -1,0 +1,35 @@
+{
+  "title": "ChameleonZero",
+  "summary": "control chameleon ultra using cpz",
+  "description": "ChameleonZero — Bluetooth RFID Manager\r\n\r\nChameleonZero is a Bluetooth-based RFID management application designed for the M5Stack Cardputer Zero. It transforms your Cardputer Zero into a portable controller for the Chameleon Ultra, allowing you to read supported RFID tags, manage emulation slots, configure device settings, and organize saved card data without needing a smartphone.",
+  "categories": [
+    "Radio & Comms",
+    "Emulators"
+  ],
+  "license": "Unlicense",
+  "share_code": "CHAM",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Ramchand",
+    "github": "kakashi2018"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "chameleonzero_icon.png",
+  "published_at": "2026-12-01T23:16:25+00:00",
+  "updated_at": "2026-12-01T23:16:25+00:00"
+}
