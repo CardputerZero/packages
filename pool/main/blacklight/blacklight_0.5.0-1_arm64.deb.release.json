@@ -1,0 +1,11 @@
+{
+  "filename": "blacklight_0.5.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/rwr0N1N-1afab979-d4e0-4989-8f1e-e56300a964e9__blacklight_0.5.0-1_arm64.deb",
+  "sha256": "4a0120de41fd0fec3121f88acba6c8f1ef024bd0d809cfeaee967374f6e240e7",
+  "size": 219484,
+  "package": "blacklight",
+  "version": "0.5.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "rwr0N1N",
+  "uploader_email": "rwr0n1n@users.noreply.github.com"
+}

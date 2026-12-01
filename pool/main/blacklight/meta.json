@@ -1,0 +1,35 @@
+{
+  "title": "BlackLight",
+  "summary": "Control your CPZ from any browser: store, remote screen, files, chat",
+  "description": "BlackLight turns your phone or PC into a companion for the CardputerZero: it runs in any browser, with nothing to install on the phone or PC. Open BlackLight on the CPZ and scan the QR code.\r\n\r\n- Store: browse the official catalogue with screenshots, categories, search, trending and most installed apps, and install or update with one tap\r\n- Remote screen: see the CPZ screen live, with sharp upscaling, sound from the CPZ speaker and a full replica of the CPZ keyboard (or type on your PC keyboard)\r\n- Chat: URC rooms and private messages in a Discord-style view (installs URC if you don't have it)\r\n- Files: upload and download files to and from the CPZ\r\n- Live logs, Wi-Fi, battery, CPU, memory and power controls\r\n- 9 languages, follows your phone or PC language, light and dark themes\r\n\r\nEverything stays on your local network: the CPZ runs a small Python server (standard library only) as your user, never as root. Installing apps, changing Wi-Fi and power actions ask for your CPZ password through the normal sudo; it is kept in memory for 10 minutes and never saved.\r\n\r\nDesigned and tested by rwr0n1n on real hardware, built with the help of AI coding tools. Free and open source (MIT).",
+  "categories": [
+    "System Tools",
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "BLKL",
+  "source_repo": "https://github.com/rwr0N1N/BlackLight",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "rwr0n1n",
+    "github": "rwr0N1N"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
+  ],
+  "icon": "blacklight_icon.png",
+  "published_at": "2026-11-30T02:12:16+00:00",
+  "updated_at": "2026-11-30T02:12:16+00:00"
+}
