@@ -1,0 +1,11 @@
+{
+  "filename": "cardterm_1.4.3_arm64.deb",
+  "url": "https://github.com/fsender/packages/releases/download/czdev-buffer/cardterm_1.4.3_arm64.deb",
+  "sha256": "05117d0e623f313fb9aa6413048f221efef40a54a4859e2854093969935729ea",
+  "size": 1919120,
+  "package": "cardterm",
+  "version": "1.4.3",
+  "architecture": "arm64",
+  "uploaded_by": "fsender",
+  "uploader_email": "fsender@users.noreply.github.com"
+}
