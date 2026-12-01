@@ -1,0 +1,11 @@
+{
+  "filename": "yubikey-otp_0.1.4_arm64.deb",
+  "url": "https://github.com/maxrenke/packages/releases/download/czdev-buffer/yubikey-otp_0.1.4_arm64.deb",
+  "sha256": "80b1d289d61897835c7b757fc631724d5566e172e88607ffdd99bd252ef7a74f",
+  "size": 9176,
+  "package": "yubikey-otp",
+  "version": "0.1.4",
+  "architecture": "arm64",
+  "uploaded_by": "maxrenke",
+  "uploader_email": "maxrenke@users.noreply.github.com"
+}
