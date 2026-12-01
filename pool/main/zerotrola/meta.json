@@ -1,0 +1,35 @@
+{
+  "title": "Zerotrola",
+  "summary": "Local music player: real album order, playlists, favorites, screen-off play",
+  "description": "Zerotrola is a faithful, battery-friendly local music player for the M5Stack Cardputer Zero.\r\n\r\nIt fixes two things the stock players get wrong. It plays with the screen fully off (press any key to wake it), so a paused or playing track never drains the battery just to stay lit. And it keeps every album in its real running order: tracks play by natural filename order (01, 02, ... 10, 11), never scrambled by tags.\r\n\r\nFeatures:\r\n- Folder-based library: one folder is one album. Plays MP3, FLAC and WAV.\r\n- Cover art, title and artist/album read straight from the files.\r\n- Up Next queue: see the upcoming tracks (honoring shuffle) and jump to any of them.\r\n- Playlists as .m3u files: add a whole album or a single song, or type a new playlist name right on the device.\r\n- Favorites: one key drops the playing track into an auto-managed Favorites list.\r\n- Repeat, shuffle, and a \"surprise me\" random pick.\r\n- Number-row shortcuts (keys 4-8: prev / play / next / favorite / queue) lined up under the physical keys.\r\n- A status bar with a now-playing indicator, clock and battery, visible on every screen.\r\n- Dark/light theme, configurable screen-off timeout and brightness, and a built-in folder browser to pick your music directory.\r\n\r\nNo ads, no accounts, no network. Just your own music, played the way the album intended",
+  "categories": [
+    "Media"
+  ],
+  "license": "MIT",
+  "share_code": "ZTRL",
+  "source_repo": "https://github.com/juliomauro/zerotrola",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Julio Mauro",
+    "github": "juliomauro"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "zerotrola_icon.png",
+  "published_at": "2026-12-01T14:50:36+00:00",
+  "updated_at": "2026-12-01T14:50:36+00:00"
+}

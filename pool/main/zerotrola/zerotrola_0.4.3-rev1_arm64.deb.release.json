@@ -1,0 +1,11 @@
+{
+  "filename": "zerotrola_0.4.3-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/juliomauro-286f5b15-0666-4083-9b1b-58354819bbc5__zerotrola_0.4.3-rev1_arm64.deb",
+  "sha256": "12e0423f60db5c719c3f754d3c7e4c1328bf4f05b4f3bd63983777781efab7a4",
+  "size": 2909772,
+  "package": "zerotrola",
+  "version": "0.4.3-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "juliomauro",
+  "uploader_email": "juliomauro@users.noreply.github.com"
+}
