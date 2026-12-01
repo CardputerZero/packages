@@ -1,0 +1,35 @@
+{
+  "title": "106 Zero",
+  "summary": "12-Voice Roland Juno-106 Analog Modeling Synthesizer for M5Stack CardputerZero",
+  "description": "Built on the authentic PatttF/fm-106 DSP engine, featuring all 128 original 1984 Roland Juno-106 factory patches (A11–B88), 32 user patch slots (U01–U32), Stereo BBD Chorus, Vintage Tape FX, Roland Dimension D, 1980s Shimmer Reverb, Arpeggiator, Alesis V61 UI NAV & Relative Edge-Coasting Knobs, CardputerZero mini-keyboard support, and native DAW Zero hosting.",
+  "categories": [
+    "Creative & Office"
+  ],
+  "license": "Proprietary",
+  "share_code": "1060",
+  "source_repo": "https://github.com/adrianomoraes/CardputerZero-106Zero_release",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Adriano Moraes",
+    "github": "adrianomoraes"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "106-zero_icon.png",
+  "published_at": "2026-12-01T21:54:54+00:00",
+  "updated_at": "2026-12-01T21:54:54+00:00"
+}
