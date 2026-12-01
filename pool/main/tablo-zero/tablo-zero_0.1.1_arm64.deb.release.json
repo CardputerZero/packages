@@ -1,0 +1,11 @@
+{
+  "filename": "tablo-zero_0.1.1_arm64.deb",
+  "url": "https://github.com/robmac21/packages/releases/download/czdev-buffer/tablo-zero_0.1.1_arm64.deb",
+  "sha256": "2e6d5a3e8603fb312aead24d303a9b54e31068df731ff7d600706ed85b4ed73d",
+  "size": 903776,
+  "package": "tablo-zero",
+  "version": "0.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "robmac21",
+  "uploader_email": "robmac21@users.noreply.github.com"
+}
