@@ -1,0 +1,30 @@
+{
+  "title": "SlipStream",
+  "summary": "Rhythm game that doubles as music player",
+  "categories": [
+    "Games"
+  ],
+  "license": "MIT",
+  "share_code": "SLIP",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": true,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Sparkadium",
+    "github": "Sparkadium"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "slipstream-zero_icon.png",
+  "published_at": "2026-12-01T14:00:41+00:00",
+  "updated_at": "2026-12-01T14:00:41+00:00"
+}
