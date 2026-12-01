@@ -1,0 +1,11 @@
+{
+  "filename": "zeroptimize_0.1.2-rev1_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zeroptimize_0.1.2-rev1_arm64.deb",
+  "sha256": "fc0ee0c0101856d36ab19a0de2818f0b32494228a1798b0fb21e5c0c01dca6ce",
+  "size": 598876,
+  "package": "zeroptimize",
+  "version": "0.1.2-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
