@@ -1,0 +1,11 @@
+{
+  "filename": "planes-overhead_0.1.0_arm64.deb",
+  "url": "https://github.com/robmac21/packages/releases/download/czdev-buffer/planes-overhead_0.1.0_arm64.deb",
+  "sha256": "6cf6664f08e8ba13bcfbaf433d265dcc73aab0980050abdeeec98a60090a71d0",
+  "size": 950420,
+  "package": "planes-overhead",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "robmac21",
+  "uploader_email": "robmac21@users.noreply.github.com"
+}
