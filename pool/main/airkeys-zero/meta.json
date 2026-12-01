@@ -11,12 +11,12 @@
     "screenshots/menu.png",
     "screenshots/pair.png"
   ],
-  "description": "AirKeys Zero turns the CardputerZero into a wireless Bluetooth keyboard, media remote and mouse. Windows pairs with it like any Bluetooth keyboard, with no PC software. Type with every key, including the Sym and Fn layers and the media keys, with the Spanish or US PC layout. Switch to mouse mode with Ctrl+Alt+M and point with the gyroscope (air mouse), by tilting the device, or with the arrow keys. English and Spanish interface.",
+  "description": "AirKeys Zero turns the CardputerZero into a wireless Bluetooth keyboard, media remote and mouse. Windows pairs with it like any Bluetooth keyboard, with no PC software. Type with every key, including the Sym and Fn layers and the media keys, with the Spanish or US PC layout. Switch to mouse mode with Ctrl+Alt+M and point with the gyroscope (air mouse), by tilting the device, or with the arrow keys. English and Spanish interface. Note: pairing with AirKeys also lets Windows use the CardputerZero's built-in Bluetooth speaker; that audio comes from the CardputerZero itself, not from AirKeys.",
   "locales": {
     "es": {
       "title": "AirKeys Zero",
       "summary": "Teclado Bluetooth, mando multimedia y ratón aéreo para tu PC",
-      "description": "AirKeys Zero convierte el CardputerZero en un teclado, mando multimedia y ratón Bluetooth. Windows lo empareja como cualquier teclado Bluetooth, sin instalar nada en el PC. Escribe con todas las teclas (capas Sym y Fn, teclas multimedia) con distribución española o US. Pasa a modo ratón con Ctrl+Alt+M y apunta con el giroscopio, inclinando el dispositivo o con las flechas. Interfaz en español e inglés."
+      "description": "AirKeys Zero convierte el CardputerZero en un teclado, mando multimedia y ratón Bluetooth. Windows lo empareja como cualquier teclado Bluetooth, sin instalar nada en el PC. Escribe con todas las teclas (capas Sym y Fn, teclas multimedia) con distribución española o US. Pasa a modo ratón con Ctrl+Alt+M y apunta con el giroscopio, inclinando el dispositivo o con las flechas. Interfaz en español e inglés. Nota: al emparejarlo con AirKeys, Windows también puede usar el altavoz Bluetooth integrado del CardputerZero; ese audio lo aporta el propio CardputerZero, no AirKeys."
     }
   },
   "license": "MIT",
