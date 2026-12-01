@@ -1,0 +1,67 @@
+{
+  "title": "IGate APRS",
+  "summary": "Portable APRS iGate: RTL-SDR + Direwolf on 144.800, LoRa-APRS, gated to APRS-IS",
+  "categories": [
+    "Radio & Comms",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/home.png",
+    "screenshots/packets.png",
+    "screenshots/heard.png",
+    "screenshots/radar.png",
+    "screenshots/packet-detail.png",
+    "screenshots/settings.png"
+  ],
+  "description": "Turns the CardputerZero into a pocket APRS iGate. VHF: an RTL-SDR dongle on the USB port receives 144.800 MHz (or any APRS frequency); the app runs rtl_fm and its own Direwolf AFSK1200 decoder and shows the audio level. LoRa-APRS: with the Cap LoRa-1262 it listens on 433.775 MHz SF12 (EU standard, other presets available). Everything heard is gated to APRS-IS following the IGate rules (qAO receive-only q-construct, no TCPIP/NOGATE/RFONLY paths, third-party unwrapping, duplicate filter), with a verified login from your callsign. Optional, licence required and off by default: position beacon on LoRa and a VHF to LoRa cross-band bridge. The iGate beacons its position on APRS-IS. Pages: dashboard with the state of VHF, APRS-IS and LoRa, packet log with gating result, heard stations with distance and bearing, radar view of the stations around you, settings with an on-screen editor for callsign, coordinates, comment and server. Needs an RTL-SDR and/or the Cap LoRa-1262; direwolf and rtl-sdr are installed as dependencies.",
+  "locales": {
+    "it": {
+      "title": "IGate APRS",
+      "summary": "iGate APRS portatile: RTL-SDR + Direwolf su 144.800, LoRa-APRS verso APRS-IS",
+      "description": "Trasforma il CardputerZero in un iGate APRS tascabile. VHF: una chiavetta RTL-SDR sulla USB riceve i 144.800 MHz (o un'altra frequenza APRS); l'app avvia rtl_fm e un proprio decoder Direwolf AFSK1200 e mostra il livello audio. LoRa-APRS: con il Cap LoRa-1262 ascolta i 433.775 MHz SF12 (standard EU, altri preset disponibili). Tutto ciò che riceve viene inoltrato ad APRS-IS secondo le regole IGate (q-construct qAO di solo ricezione, niente percorsi TCPIP/NOGATE/RFONLY, pacchetti third-party, filtro duplicati), con login verificato dal tuo nominativo. Opzionali, con licenza e disattivati di default: beacon di posizione su LoRa e ponte VHF verso LoRa. Pagine: cruscotto con lo stato di VHF, APRS-IS e LoRa, log pacchetti con esito del gating, stazioni ascoltate con distanza e direzione, radar delle stazioni intorno a te, impostazioni con editor per nominativo, coordinate, commento e server. Richiede una RTL-SDR e/o il Cap LoRa-1262; direwolf e rtl-sdr vengono installati come dipendenze."
+    },
+    "en": {
+      "title": "IGate APRS",
+      "summary": "Portable APRS iGate: RTL-SDR + Direwolf on 144.800, LoRa-APRS, gated to APRS-IS"
+    },
+    "es": {
+      "title": "IGate APRS",
+      "summary": "iGate APRS portátil: RTL-SDR + Direwolf en 144.800, LoRa-APRS hacia APRS-IS"
+    },
+    "de": {
+      "title": "IGate APRS",
+      "summary": "Mobiles APRS-iGate: RTL-SDR + Direwolf auf 144.800, LoRa-APRS zu APRS-IS"
+    },
+    "fr": {
+      "title": "IGate APRS",
+      "summary": "iGate APRS portable : RTL-SDR + Direwolf sur 144.800, LoRa-APRS vers APRS-IS"
+    },
+    "ja": {
+      "title": "IGate APRS",
+      "summary": "携帯型 APRS iGate：RTL-SDR + Direwolf（144.800）と LoRa-APRS を APRS-IS へ中継"
+    },
+    "zh-CN": {
+      "title": "IGate APRS",
+      "summary": "便携式 APRS iGate：RTL-SDR + Direwolf（144.800）与 LoRa-APRS 转发至 APRS-IS"
+    }
+  },
+  "license": "GPL-3.0-or-later",
+  "source_repo": "https://github.com/marcs7/CardputerZero-IGateAPRS",
+  "icon": "store_icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "IGAT",
+  "author": {
+    "github": "marcs7",
+    "display_name": "MarcS7 - IS0LTD"
+  },
+  "published_at": "2026-12-01T15:34:18+00:00",
+  "updated_at": "2026-12-01T15:34:18+00:00"
+}
