@@ -308,7 +308,7 @@ class WithdrawalTests(unittest.TestCase):
             path.parent.mkdir(parents=True, exist_ok=True)
             path.touch()
         self.commit('add enough paths to exceed the pipe buffer')
-        text = (ROOT / '.github/workflows/validate-pr.yml').read_text()
+        text = (ROOT / '.github/scripts/validate-package-pr.sh').read_text()
         condition = re.search(r'if ! (git ls-tree[^\n]+); then\n\s+NEW_PKGS=', text)[1]
         script = 'set -o pipefail\nBASE_SHA=HEAD\ntp=sample\nif ! ' + condition + '; then echo new; else echo update; fi'
         self.assertEqual(subprocess.check_output(['bash', '-c', script], text=True).strip(), 'update')
@@ -366,7 +366,7 @@ class WithdrawalTests(unittest.TestCase):
 
 
 class ManifestDiffTests(unittest.TestCase):
-    workflow = (ROOT / '.github/workflows/validate-pr.yml').read_text()
+    workflow = (ROOT / '.github/scripts/validate-package-pr.sh').read_text()
 
     def setUp(self):
         temporary = tempfile.TemporaryDirectory()
@@ -409,7 +409,7 @@ class ManifestDiffTests(unittest.TestCase):
         def assignment(name):
             return re.search(r'^\s*(' + name + r'=.*)$', self.workflow, re.M)[1]
         diff_base = re.search(r'if ! (DIFF_BASE_SHA=.*); then', self.workflow)[1]
-        immutable = re.search(r'for m in \$\(git diff[^\n]+\n[^\n]+\n\s+done', self.workflow)[0]
+        immutable = re.search(r'for m in \$\(git diff[^\n]+\n[^\n]+\n[ \t]*done', self.workflow)[0]
         source = '\n'.join(['ERRORS=""', 'ERRORS_ZH=""', diff_base, assignment('OUTSIDE'), assignment('TOUCHED_PKGS'),
                             immutable, assignment('ADDED_MANIFESTS'), assignment('DELETED'),
                             'printf "%s\\0" "$OUTSIDE" "$TOUCHED_PKGS" "$ERRORS" "$ADDED_MANIFESTS" "$DELETED"'])
