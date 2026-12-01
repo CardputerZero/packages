@@ -1,0 +1,11 @@
+{
+  "filename": "ace-high-holdem_0.5.4-rev1_arm64.deb",
+  "url": "https://github.com/MrGJones/packages/releases/download/czdev-buffer/ace-high-holdem_0.5.4-rev1_arm64.deb",
+  "sha256": "00299914f5b34189ba7ba75b795e0ca427f67396ce36e08baaa40b656bef8c64",
+  "size": 3697664,
+  "package": "ace-high-holdem",
+  "version": "0.5.4-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "MrGJones",
+  "uploader_email": "MrGJones@users.noreply.github.com"
+}

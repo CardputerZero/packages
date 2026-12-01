@@ -1,0 +1,46 @@
+{
+  "title": "Ace High Hold'em",
+  "summary": "12 poker games, video poker, career mode, Wi-Fi and LoRa multiplayer",
+  "categories": [
+    "Games",
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/menu-054.png",
+    "screenshots/holdem-coach.png",
+    "screenshots/omaha-hi-lo.png",
+    "screenshots/seven-card-stud.png",
+    "screenshots/video-poker.png",
+    "screenshots/wifi-qr.png"
+  ],
+  "description": "Proper poker in your pocket, with 12 ways to play: Texas Hold'em, Short Deck, Omaha, Omaha Hi-Lo, Pineapple, Crazy Pineapple, Five-Card Draw, 7-Card Stud, Razz, Stud Hi-Lo, 2-7 Triple Draw and HORSE, at No-Limit, Pot-Limit or Fixed-Limit. Start a career with 500 chips and climb six venues to the World Final, play a Quick Game or a Sit & Go against computer players with their own styles, or take on the Daily Challenge. There's video poker too: Jacks or Better, Bonus Poker and Double Double Bonus, with Double Up. New to poker? A guided tutorial, a hand rankings page and a coach that shows your odds and outs help you learn. Playing with friends? Host a table over Wi-Fi and they join by scanning the QR code on your screen, or play over LoRa radio with the Cap LoRa-1262. Play-money chips only.",
+  "locales": {
+    "zh-CN": {
+      "title": "王牌德州扑克",
+      "summary": "12 种扑克玩法、视频扑克、生涯模式、Wi-Fi 与 LoRa 联机对战"
+    },
+    "ja": {
+      "title": "エースハイ・ホールデム",
+      "summary": "12種類のポーカー、ビデオポーカー、キャリアモード、Wi-Fi・LoRa 対戦"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/MrGJones/ace-high-holdem",
+  "icon": "ace-high-holdem_store.png",
+  "permissions": {
+    "camera": true,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "POKR",
+  "author": {
+    "github": "MrGJones",
+    "display_name": "Glenn Jones"
+  },
+  "published_at": "2026-12-01T07:46:43+00:00",
+  "updated_at": "2026-12-01T07:46:43+00:00"
+}
