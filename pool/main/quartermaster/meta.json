@@ -2,18 +2,18 @@
   "title": "Quartermaster",
   "summary": "Wi-Fi, Bluetooth, aircraft and LoRa mesh wardriver: WiGLE logs, auto uploads",
   "categories": [
-    "Security",
-    "Radio & Comms"
+    "Radio & Comms",
+    "Security"
   ],
   "screenshots": [
-    "screenshots/screenshot-0.png",
-    "screenshots/screenshot-1.png",
-    "screenshots/screenshot-2.png",
-    "screenshots/screenshot-3.png",
-    "screenshots/screenshot-4.png",
-    "screenshots/screenshot-5.png"
+    "screenshots/wardrive-mesh.png",
+    "screenshots/home.png",
+    "screenshots/hardware-mesh.png",
+    "screenshots/nodes.png",
+    "screenshots/logs-mesh.png",
+    "screenshots/recon.png"
   ],
-  "description": "Quartermaster turns the CardputerZero into a wardriver for every supported radio you plug in. Every supported USB Wi-Fi adapter scans at once across 2.4, 5 and 6 GHz, next to the built-in radio and Bluetooth, and it still wardrives with no adapter at all. Add ESP32-C5 boards as Quartermaster Nodes, on USB or wireless through one hub node, and the channels are shared out between them. Flash a node from the Cardputer itself. With an RTL-SDR stick it logs the aircraft around you, and with the Cap LoRa-1262 it logs the Meshtastic and MeshCore nodes it hears. It only listens. GPS comes from a USB receiver, the Cap LoRa-1262, a Grove GPS unit or gpsd, found by itself. Each device is counted once, with only its closest and its furthest sighting. Logs are WigleWifi-1.6 CSV files, and finished logs go by themselves to WiGLE, WDGWars and Wardrift whenever the Cardputer is online. Aircraft and mesh nodes go to WDGWars and Wardrift only. Add your keys by scanning a QR code with your phone or by typing them, and test each one from the device. While you wardrive, Drive Alerts can warn you with a banner and a tone of your choice about Flock cameras, body cameras, camera glasses and the other kinds you pick, from what the scan already hears and without slowing it, and a Dragon Detector on USB adds its own detections. Recon is a separate mode that watches for ALPR and Flock cameras, body cameras, doorbell and security cameras, camera glasses, trackers such as AirTag and SmartTag, Remote ID drones and more, warns you, tells you if a device seems to follow you, and has a signal finder. Deep scan, off by default, lets a spare USB adapter listen in monitor mode during a wardrive or Recon: it only listens, adds every network it hears to the log, and finds Flock cameras from their probes, disconnect floods and evil twins. Large live counters, a log browser with the upload state of every site, a hardware screen for every radio, and Check for updates. GPL-3.0 open source.",
+  "description": "Quartermaster turns the CardputerZero into a wardriver for every supported radio you plug in. Every supported USB Wi-Fi adapter scans at once across 2.4, 5 and 6 GHz, next to the built-in radio and Bluetooth, and it still wardrives with no adapter at all. Add ESP32-C5, C3, C6 and S3 boards as Quartermaster Nodes, up to 20, plugged in or wireless through one hub node, and the channels are shared out between them. Wireless nodes relay for each other, and the hub also takes Dual Band Wardriver and Piglet nodes. With a 6 GHz USB adapter, Quartermaster can also be the 6 GHz node of a Biscuit or Biscuit Pro. Flash a node from the Cardputer itself. With an RTL-SDR stick it logs the aircraft around you, and with the Cap LoRa-1262 it logs the Meshtastic and MeshCore nodes it hears. It only listens. GPS comes from a USB receiver, the Cap LoRa-1262, a Grove GPS unit or gpsd, found by itself. Each device is counted once, with only its closest and its furthest sighting. Logs are WigleWifi-1.6 CSV files, and finished logs go by themselves to WiGLE, WDGWars and Wardrift whenever the Cardputer is online. Aircraft and mesh nodes go to WDGWars and Wardrift only. Add your keys by scanning a QR code with your phone or by typing them, and test each one from the device. While you wardrive, Drive Alerts can warn you with a banner and a tone of your choice about Flock cameras, body cameras, camera glasses and the other kinds you pick, from what the scan already hears and without slowing it, and a Dragon Detector on USB adds its own detections. Recon is a separate mode that watches for ALPR and Flock cameras, body cameras, doorbell and security cameras, camera glasses, trackers such as AirTag and SmartTag, Remote ID drones and more, warns you, tells you if a device seems to follow you, and has a signal finder. Deep scan, off by default, lets a spare USB adapter listen in monitor mode during a wardrive or Recon: it only listens, adds every network it hears to the log, and finds Flock cameras from their probes, disconnect floods and evil twins. Large live counters, a log browser with the upload state of every site, a hardware screen for every radio, and Check for updates. GPL-3.0 open source.",
   "locales": {
     "zh-CN": {
       "title": "Quartermaster",
@@ -26,15 +26,15 @@
   },
   "license": "GPL-3.0-only",
   "source_repo": "https://github.com/valleytechsolutions/Quartermaster",
-  "icon": "quartermaster_icon.png",
+  "icon": "icon.png",
   "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
     "additional_hardware": true,
     "background_service": true,
-    "camera": false,
-    "external_display": false,
-    "imu": false,
-    "microphone": false,
-    "network": true
+    "external_display": false
   },
   "share_code": "WARD",
   "author": {
@@ -42,5 +42,5 @@
     "display_name": "Valleytech Solutions"
   },
   "published_at": "2026-11-22T15:32:35+00:00",
-  "updated_at": "2026-11-30T18:36:16+00:00"
+  "updated_at": "2026-12-01T05:32:52+00:00"
 }
