@@ -1,0 +1,11 @@
+{
+  "filename": "opencartazero_1.1.1_arm64.deb",
+  "url": "https://github.com/stefexec/packages/releases/download/czdev-buffer/opencartazero_1.1.1_arm64.deb",
+  "sha256": "5add7e51813b9b958660f16ed2ff6d8ea7ff24f2479a3b0dcbb3f4cca390df59",
+  "size": 37192,
+  "package": "opencartazero",
+  "version": "1.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "stefexec",
+  "uploader_email": "stefexec@users.noreply.github.com"
+}
