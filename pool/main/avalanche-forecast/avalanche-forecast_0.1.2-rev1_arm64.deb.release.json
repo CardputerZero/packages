@@ -1,0 +1,11 @@
+{
+  "filename": "avalanche-forecast_0.1.2-rev1_arm64.deb",
+  "url": "https://github.com/rprouse/packages/releases/download/czdev-buffer/avalanche-forecast_0.1.2-rev1_arm64.deb",
+  "sha256": "db1eff5c5228fbc662c346ec58afa991e11166a62f90bc23afcc15f0ee695762",
+  "size": 2474278,
+  "package": "avalanche-forecast",
+  "version": "0.1.2-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "rprouse",
+  "uploader_email": "rob@prouse.org"
+}
