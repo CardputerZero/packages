@@ -1,0 +1,11 @@
+{
+  "filename": "meshtandem_1.7.17_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/kakashi2018-3e4597b1-69ad-4f76-952e-cac01c9e6830__meshtandem_1.7.17_arm64.deb",
+  "sha256": "353e1c278d3ac2db0dfdbe1665fbd1c91c3b4903b81bb38c4c17997d81f51f4b",
+  "size": 2783632,
+  "package": "meshtandem",
+  "version": "1.7.17",
+  "architecture": "arm64",
+  "uploaded_by": "kakashi2018",
+  "uploader_email": "kakashi2018@users.noreply.github.com"
+}
