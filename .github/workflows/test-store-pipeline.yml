@@ -17,7 +17,10 @@ jobs:
       - name: Test retries, withdrawals and release classification
         run: python3 -m unittest discover -s tests -v
       - name: Check shell syntax
-        run: bash -n oss/sync-apt-repo.sh .github/scripts/package_owner.sh
+        run: |
+          bash -n oss/sync-apt-repo.sh
+          bash -n .github/scripts/package_owner.sh
+          bash -n .github/scripts/validate-package-pr.sh
       - name: Install ossutil 1.7.7 for local OSS regression tests
         run: |
           curl --fail --location --retry 3 --max-time 300 \
