@@ -1,0 +1,11 @@
+{
+  "filename": "netshares_1.1.0-1_arm64.deb",
+  "url": "https://github.com/ms4sman/packages/releases/download/czdev-buffer/netshares_1.1.0-1_arm64.deb",
+  "sha256": "cc39ae4e3b5f7680fa48f5c569fea17acafbf46f85b8cadde38dff3f819d19d8",
+  "size": 1320534,
+  "package": "netshares",
+  "version": "1.1.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "ms4sman",
+  "uploader_email": "ms4sman@users.noreply.github.com"
+}
