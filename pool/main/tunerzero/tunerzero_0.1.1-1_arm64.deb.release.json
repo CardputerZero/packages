@@ -1,0 +1,11 @@
+{
+  "filename": "tunerzero_0.1.1-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/gregweir-c14fba21-9dec-4207-9af7-dcc6784f9e31__tunerzero_0.1.1-1_arm64.deb",
+  "sha256": "c3b2a7ac72202907bab06448a7de467e84cc96c421ce51c1e1a81fd9e1bc1848",
+  "size": 729832,
+  "package": "tunerzero",
+  "version": "0.1.1-1",
+  "architecture": "arm64",
+  "uploaded_by": "gregweir",
+  "uploader_email": "gregweir@users.noreply.github.com"
+}
