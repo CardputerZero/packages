@@ -1,0 +1,43 @@
+{
+  "title": "Vegas Poker",
+  "summary": "Full-pay Vegas video poker with card backs to unlock",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/deal.png",
+    "screenshots/paytable.png",
+    "screenshots/backs.png",
+    "screenshots/menu.png"
+  ],
+  "description": "Five-card draw video poker the way the loose machines on the Strip pay it: Jacks or Better 9/6 (99.5% return), Bonus Poker 8/5 and Double Double Bonus 9/6. Play for points only: start with 2,500 free credits (no cash value), pick 1, 5, 25 or 100 credits per coin, and bet one to five coins; a royal flush on max coins pays 4,000. Reach 10k, 20k, 50k and 100k credits to unlock new card backs. W E R T Y hold cards, Space deals and draws, Tab shows the pay table. Your credits are saved between games.",
+  "locales": {
+    "zh-CN": {
+      "title": "Vegas Poker",
+      "summary": "拉斯维加斯风格的全赔率视频扑克，可解锁卡背"
+    },
+    "ja": {
+      "title": "Vegas Poker",
+      "summary": "ラスベガス風フルペイ・ビデオポーカー、カードの裏面を解放"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/robmac21/vegas-poker",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "VGPK",
+  "author": {
+    "github": "robmac21",
+    "display_name": "robmac21"
+  },
+  "published_at": "2026-12-02T00:29:30+00:00",
+  "updated_at": "2026-12-02T00:29:30+00:00"
+}
