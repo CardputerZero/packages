@@ -1,0 +1,36 @@
+{
+  "title": "ZeroGM",
+  "summary": "Dice, roll tables, generators, timers and campaign notes for tabletop RPG game m",
+  "description": "ZeroGM is an offline, system-agnostic game master toolkit for the Cardputer Zero: an animated dice roller with presets and full dice notation, timers, counters and an initiative tracker with alarms that ring in the background, roll tables for encounters, events, weather, rumors and loot, NPC and dungeon generators, and a campaign hub for notes on characters, NPCs, locations, factions, dungeons and sessions. Everything is keyboard driven, every screen has a key help popup, and the content is plain JSON you can extend with your own tables.",
+  "categories": [
+    "Games",
+    "Lifestyle"
+  ],
+  "license": "MIT",
+  "share_code": "GAME",
+  "source_repo": "https://github.com/Dagamant/ZeroGM",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": true,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Dagamant",
+    "github": "Dagamant"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "zerogm_icon.png",
+  "published_at": "2026-12-02T14:15:37+00:00",
+  "updated_at": "2026-12-02T14:15:37+00:00"
+}
