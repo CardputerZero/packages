@@ -1,0 +1,11 @@
+{
+  "filename": "pocket-dice_1.0.0_all.deb",
+  "url": "https://github.com/New-Kringster/packages/releases/download/czdev-buffer/pocket-dice_1.0.0_all.deb",
+  "sha256": "8dab984a1fc9491cc6fdc6a842aeb01eaf7b37971497e40dd1a34238482e8f36",
+  "size": 10944,
+  "package": "pocket-dice",
+  "version": "1.0.0",
+  "architecture": "all",
+  "uploaded_by": "New-Kringster",
+  "uploader_email": "New-Kringster@users.noreply.github.com"
+}
