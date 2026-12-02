@@ -1,0 +1,11 @@
+{
+  "filename": "cybercam_0.8.1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/cybern0mads-9afc8d4d-1c85-4939-9f49-61be9ca67cff__cybercam_0.8.1_arm64.deb",
+  "sha256": "c0752fb6d69405d3af984268ff632ed0b731f4ccc9f2f02d1878c53327694a42",
+  "size": 180188,
+  "package": "cybercam",
+  "version": "0.8.1",
+  "architecture": "arm64",
+  "uploaded_by": "cybern0mads",
+  "uploader_email": "cybern0mads@users.noreply.github.com"
+}
