@@ -1,0 +1,11 @@
+{
+  "filename": "vegas-poker_0.1.1_arm64.deb",
+  "url": "https://github.com/robmac21/packages/releases/download/czdev-buffer/vegas-poker_0.1.1_arm64.deb",
+  "sha256": "948d566af5d33e24b26272f923554850a0ddb8ecd0c2946320c886d1e6b3b623",
+  "size": 818666,
+  "package": "vegas-poker",
+  "version": "0.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "robmac21",
+  "uploader_email": "robmac21@users.noreply.github.com"
+}
