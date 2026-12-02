@@ -1,0 +1,32 @@
+{
+  "title": "Audio",
+  "summary": "Adjust Cardputer Zero output volume and microphone routing.",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/output.png",
+    "screenshots/input.png",
+    "screenshots/volumes.png"
+  ],
+  "description": "Keyboard-driven output and microphone controls for Cardputer Zero. View the ES8389 audio path, adjust pending levels before applying them, select microphone inputs, and restore output settings. Works with Debian 13 ARM64 and the launcher audio session. Listing screenshots use demonstration data; physical routing and keyboard behavior require device verification.",
+  "license": "MIT",
+  "source_repo": "https://github.com/BeatingLawrence/cp0-audio",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "CZAU",
+  "author": {
+    "github": "BeatingLawrence",
+    "display_name": "BeatingLawrence"
+  },
+  "published_at": "2026-12-02T21:31:19+00:00",
+  "updated_at": "2026-12-02T21:31:19+00:00"
+}
