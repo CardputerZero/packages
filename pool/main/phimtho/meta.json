@@ -1,0 +1,33 @@
+{
+  "title": "Phim Tho",
+  "summary": "A film-look camera: 24 live looks, Night mode and a strength dial",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/viewfinder.png",
+    "screenshots/strength.png",
+    "screenshots/mono.png",
+    "screenshots/photos.png"
+  ],
+  "description": "Pick a look, see it live in the viewfinder, press Space, and get a finished JPEG.\n\n24 looks, from balanced and warm to cool and black & white. MIX sets how strong a look is, and each look remembers its own.\n\nNight mode (N) takes 8 frames, aligns and averages them, and brightens dark scenes. Hold still for half a second.\n\nAlso: light and dark info frames, exposure compensation, automatic portrait shots, and a photo view. Photos are 8 MP (Night: 2 MP), saved in Pictures/DCIM/PhimTho.\n\nKeys: Up/Down or F/X pick a setting, Left/Right or Z/C change it, Space shoots, Tab opens photos, fn+H shows all keys, hold Esc to exit.\n\nUses the CardputerZero's built-in camera. No account, no network. Open source (MIT).",
+  "license": "MIT",
+  "source_repo": "https://github.com/shrimpapplepro/phimtho-zero",
+  "icon": "phimtho.png",
+  "permissions": {
+    "camera": true,
+    "microphone": false,
+    "imu": true,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "PTHO",
+  "author": {
+    "github": "shrimpapplepro",
+    "display_name": "shrimpapplepro"
+  },
+  "published_at": "2026-12-02T16:38:58+00:00",
+  "updated_at": "2026-12-02T16:38:58+00:00"
+}
