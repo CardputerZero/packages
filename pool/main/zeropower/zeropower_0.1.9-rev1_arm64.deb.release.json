@@ -1,0 +1,11 @@
+{
+  "filename": "zeropower_0.1.9-rev1_arm64.deb",
+  "url": "https://github.com/baltamir1978/packages/releases/download/czdev-buffer/zeropower_0.1.9-rev1_arm64.deb",
+  "sha256": "8c89c74673a011f70d3e35b7bdfef8d415252a7e032d4bf18e45bf28d4dfa3e4",
+  "size": 1088762,
+  "package": "zeropower",
+  "version": "0.1.9-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "baltamir1978",
+  "uploader_email": "baltamir1978@users.noreply.github.com"
+}
