@@ -1,0 +1,11 @@
+{
+  "filename": "crazero-golf_1.1.0-rev1_arm64.deb",
+  "url": "https://github.com/MrGJones/packages/releases/download/czdev-buffer/crazero-golf_1.1.0-rev1_arm64.deb",
+  "sha256": "0294f86085b425ed192a5538e9127b07fc632d65332bb50c6fb0f4127ef2822c",
+  "size": 2922504,
+  "package": "crazero-golf",
+  "version": "1.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "MrGJones",
+  "uploader_email": "MrGJones@users.noreply.github.com"
+}
