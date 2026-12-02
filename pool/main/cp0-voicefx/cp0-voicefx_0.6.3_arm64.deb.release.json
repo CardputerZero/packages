@@ -1,0 +1,11 @@
+{
+  "filename": "cp0-voicefx_0.6.3_arm64.deb",
+  "url": "https://github.com/BeatingLawrence/packages/releases/download/czdev-buffer/cp0-voicefx_0.6.3_arm64.deb",
+  "sha256": "bae1e0268765097e4314226a75bb81634c337cc54dd7b7bcbb8016f422c3fbdb",
+  "size": 33548,
+  "package": "cp0-voicefx",
+  "version": "0.6.3",
+  "architecture": "arm64",
+  "uploaded_by": "BeatingLawrence",
+  "uploader_email": "BeatingLawrence@users.noreply.github.com"
+}
