@@ -1,0 +1,11 @@
+{
+  "filename": "zerostream-audio_1.0.1_arm64.deb",
+  "url": "https://github.com/Smudio/packages/releases/download/czdev-buffer/zerostream-audio_1.0.1_arm64.deb",
+  "sha256": "0f4990724194a8f8024406a531fbc7ef475cc9a522a675e9bf89cbac2de54e93",
+  "size": 46408,
+  "package": "zerostream-audio",
+  "version": "1.0.1",
+  "architecture": "arm64",
+  "uploaded_by": "Smudio",
+  "uploader_email": "Smudio@users.noreply.github.com"
+}
