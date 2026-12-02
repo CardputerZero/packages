@@ -1,0 +1,34 @@
+{
+  "title": "Crazero Golf",
+  "summary": "36 holes of 3D crazy golf with windmills, loops of water and daft golfers",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/s1title.png",
+    "screenshots/s5windmill.png",
+    "screenshots/s3golfer.png",
+    "screenshots/s4course.png",
+    "screenshots/s8sheet.png",
+    "screenshots/s7lobby.png"
+  ],
+  "description": "Proper 3D crazy golf in your pocket. Putt your way through four courses and 36 holes: Beginner Greens, Seaside Links, Funfair and the Summit, each unlocked by finishing the one before. Ramps, plateaus, sand, water, ice and pits, plus windmills, sliding blocks, spinners and pinball bumpers. Build your golfer in the editor - spray tans, swooping hair, Viking helmets, top hats and loud trousers - or pick a parody preset or hit Random. Play solo, pass and play with up to four friends, or play online over Wi-Fi or LoRa (Cap LoRa-1262) where everyone plays the course at once and the scoresheet updates live.",
+  "license": "MIT",
+  "icon": "crazero-golf_store.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "GOLF",
+  "author": {
+    "github": "MrGJones",
+    "display_name": "Glenn Jones"
+  },
+  "published_at": "2026-12-01T14:02:36+00:00",
+  "updated_at": "2026-12-01T14:02:36+00:00"
+}
