@@ -1,0 +1,11 @@
+{
+  "filename": "slipstream-zero_0.1.10_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Sparkadium-487a7e75-f466-441a-aa6a-f3b45c036728__slipstream-zero_0.1.10_arm64.deb",
+  "sha256": "a7ba7d239e63f19164e188e9ea0ae5c5cfc3b9ced3cee37697467aa33b388413",
+  "size": 1943820,
+  "package": "slipstream-zero",
+  "version": "0.1.10",
+  "architecture": "arm64",
+  "uploaded_by": "Sparkadium",
+  "uploader_email": "sparkadium@users.noreply.github.com"
+}
