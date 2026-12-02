@@ -1,7 +1,7 @@
 {
   "title": "CyberCam",
-  "summary": "8MP retro camera with GIFs, MP4, timelapse, stop-motion & Wi-Fi gallery",
-  "description": "CyberCam is an open-source camera application for the M5Stack Cardputer Zero, developed by Cybern0mads.\r\n\r\nTransform your Cardputer Zero into a creative handheld camera featuring full-resolution 8MP photography, retro filters, animated GIFs, and MP4 video recording.\r\n\r\nFeatures:\r\n\r\n8MP Photography: Capture full-resolution JPEG images.\r\n\r\n16 Retro & Cyberpunk Filters: Game Boy-inspired, VHS, C64, neon, pixel-art, and other creative looks.\r\n\r\nGIF & Boomerang: Create animated clips directly on your device.\r\n\r\nMP4 Video: Record videos using the Cardputer Zero camera.\r\n\r\nTimelapse: Capture images automatically and export them to MP4.\r\n\r\nStop Motion: Create animations with onion-skin preview and GIF/MP4 export.\r\n\r\nOn-Device Gallery: Browse and view captured media.\r\n\r\nWi-Fi Gallery: Access and download your creations through a token-protected browser interface.\r\n\r\nKeyboard Controls: Designed for the Cardputer Zero's compact display and keyboard.\r\n\r\nNew in v0.5.3: Improved timelapse export reliability, encoding progress, and Gallery access after recording.\r\n\r\nCyberCam is an independent community project by Cybern0mads.\r\n\r\nSource: https://github.com/cybern0mads/CyberCam",
+  "summary": "Native 8MP camera with 26 creative filters, Full HD video with audio, GIFs, time",
+  "description": "CyberCam v0.8.1 by CyberN0mads is an open-source, native C++ camera application designed exclusively for the M5Stack Cardputer Zero.\r\n\r\nCompletely rewritten for improved performance, memory efficiency and recording reliability, CyberCam transforms your Cardputer Zero into a versatile creative handheld camera.\r\n\r\n**FEATURES**\r\n\r\n• Full-resolution 8MP (3280×2464) JPEG photography.\r\n• 26 creative retro, cinematic and cyber-inspired filters.\r\n• Hardware-accelerated H.264 video recording up to Full HD 1080p.\r\n• Native microphone recording with AAC audio and adjustable gain.\r\n• Animated GIF capture and export.\r\n• Timelapse recording with configurable intervals and playback speed.\r\n• Dual capture — save original and filtered photographs together.\r\n• Integrated Gallery with photo, GIF and video playback, thumbnails, zoom, metadata and pair switching.\r\n• Burst shooting, self-timer, digital zoom, exposure compensation, white balance and adjustable filter intensity.\r\n\r\n**WHAT'S NEW IN v0.8.1**\r\n\r\n• Native ARM64 C++ camera engine.\r\n• Direct libcamera integration.\r\n• Asynchronous MP4 recording pipeline.\r\n• Improved microphone buffering and recording stability.\r\n• Optimized high-resolution photography and creative filters.\r\n• Redesigned camera controls, settings and Gallery.\r\n• Compact installation package of approximately 176 KiB.\r\n\r\n**HARDWARE VALIDATION**\r\n\r\n• 12/12 C++ regression test suites passed.\r\n• 673 creative, Gallery and filter equivalence checks passed.\r\n• 8/8 targeted recording tests passed.\r\n• 48/48 comprehensive hardware QA tests passed.\r\n• Three five-minute GBOY endurance recordings completed without reported frame queue drops or audio loss.\r\n\r\nCyberCam operates entirely offline. No cloud services, network connection, external hardware or background services are required for normal operation.\r\n\r\nRequires compatible Cardputer Zero ARM64 firmware with libcamera 0.8 and FFmpeg 7.1 libraries. High-resolution capture depends on available camera memory. Tested regular video performance is approximately 16.6 FPS.\r\n\r\nOpen source under the MIT License.\r\n\r\nSource code, releases and documentation:\r\nhttps://github.com/cybern0mads/CyberCam",
   "categories": [
     "Creative & Office",
     "Media"
@@ -26,9 +26,11 @@
     "screenshots/screenshot-0.png",
     "screenshots/screenshot-1.png",
     "screenshots/screenshot-2.png",
-    "screenshots/screenshot-3.png"
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
   ],
   "icon": "cybercam_icon.png",
   "published_at": "2026-11-20T12:47:07+00:00",
-  "updated_at": "2026-11-20T12:47:07+00:00"
+  "updated_at": "2026-12-02T02:20:32+00:00"
 }
