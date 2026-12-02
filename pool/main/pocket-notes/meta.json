@@ -1,0 +1,30 @@
+{
+  "title": "Pocket Notes",
+  "summary": "Type a quick note that saves itself after every key",
+  "categories": [
+    "Creative & Office"
+  ],
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png"
+  ],
+  "description": "A tiny notepad. Type on the keyboard and your note is saved to ~/notes.txt after every key, so it is still there next time you open it. Enter starts a new line and Backspace deletes. Made with AI as an example for the CardputerZero app guide.",
+  "license": "MIT",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "NOTE",
+  "author": {
+    "github": "New-Kringster",
+    "display_name": "New-Kringster"
+  },
+  "published_at": "2026-12-02T07:55:15+00:00",
+  "updated_at": "2026-12-02T07:55:15+00:00"
+}
