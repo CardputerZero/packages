@@ -1,0 +1,36 @@
+{
+  "title": "ZeroGoPro",
+  "summary": "GoPro remote: record, photo, live preview, presets and media over BLE/USB/Wi-Fi",
+  "description": "ZeroGoPro turns the Cardputer Zero into a pocket remote for a GoPro camera, over Bluetooth LE, USB-C or Wi-Fi.\r\n\r\nFEATURES\r\n- Start and stop recording, take photos and switch video / photo / time lapse from the keyboard\r\n- Live viewfinder preview on the 320x170 screen\r\n- Bluetooth LE control with automatic upgrade to the camera's Wi-Fi when the preview or media is needed; your previous Wi-Fi network is restored on exit\r\n- USB-C wired control through the camera's USB network\r\n- Large Basic interface plus an Advanced interface with Live, Presets, Media, Wi-Fi and Setup pages\r\n- Live battery, storage, recording time, camera model, mode and preset status\r\n- Load any preset the camera reports, including custom presets\r\n- Browse the camera's media list and download a clip or photo\r\n- Locate the camera (beep/flash) and keep it awake while the app is open\r\n\r\nREQUIRED\r\n- A GoPro camera with the Open GoPro API (tested on HERO13 Black; HERO9 Black and newer recommended)\r\n- Pair the camera once over Bluetooth (Preferences > Connections > Connect Device > GoPro Quik App), or connect it by USB, or enable its Wi-Fi access point\r\n- NetworkManager and BlueZ, which the Cardputer Zero image provides; ffmpeg for the live preview\r\n\r\nKEYS\r\nSpace shutter; 1/2/3 video/photo/lapse in Basic, 1-5 pages in Advanced; F preview; B Bluetooth; U USB; V Basic/Advanced; W Wi-Fi; L locate; R refresh; H help; hold Esc to exit.\r\n\r\nGoPro, HERO and the GoPro logo are trademarks or registered trademarks of GoPro, Inc. All rights to the GoPro name and marks belong to GoPro, Inc. ZeroGoPro is an independent community project; it is not affiliated with, endorsed by or sponsored by GoPro, Inc.",
+  "categories": [
+    "Hardware & IoT",
+    "Media"
+  ],
+  "license": "AGPL-3.0",
+  "share_code": "ZGPR",
+  "source_repo": "https://github.com/J0s3f/ZeroGoPro",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Josef H.B. Schneider",
+    "github": "J0s3f"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "zerogopro_icon.png",
+  "published_at": "2026-12-02T23:06:00+00:00",
+  "updated_at": "2026-12-02T23:06:00+00:00"
+}
