@@ -1,0 +1,11 @@
+{
+  "filename": "106-zero_1.0.1-m5stack1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/adrianomoraes-0fd38a3b-a2e5-42da-b5fc-6716e4b8bb94__106-zero_1.0.1-m5stack1_arm64.deb",
+  "sha256": "da66cc27e1fbd485a02fe44cda481fad5f7ba82e0ba9ac4fae2436f60a373257",
+  "size": 675560,
+  "package": "106-zero",
+  "version": "1.0.1-m5stack1",
+  "architecture": "arm64",
+  "uploaded_by": "adrianomoraes",
+  "uploader_email": "adrianomoraes@users.noreply.github.com"
+}
