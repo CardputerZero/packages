@@ -1,6 +1,6 @@
 {
   "title": "Crazero Golf",
-  "summary": "36 holes of 3D crazy golf, daft golfers, online play and controller support",
+  "summary": "45 holes of 3D crazy golf, daft golfers, online play and controller support",
   "categories": [
     "Games"
   ],
@@ -12,7 +12,7 @@
     "screenshots/store-5-sheet.png",
     "screenshots/store-6-lobby.png"
   ],
-  "description": "Proper 3D crazy golf in your pocket. Putt through four courses and 36 holes - Beginner Greens, Seaside Links, Funfair and the Summit - each unlocked by finishing the one before. Curved bends and round arenas, mounds, bowls, banked corners, ramps and sloping greens (with arrows showing the slope), sand, water, ice and pits, plus windmills, sliding blocks, spinners and pinball bumpers. Build your golfer in the editor - spray tans, swooping hair, Viking helmets, top hats and loud trousers - or pick a parody preset or hit Random. Play solo, practise any hole, take the Daily Challenge, pass and play with up to four friends, or play online over Wi-Fi or LoRa (Cap LoRa-1262) with a live scoresheet. Works with Bluetooth game controllers such as the 8BitDo Micro (D mode), with remappable buttons, zoom on L2/R2 and a controls diagram in the game. Plug a TV into the HDMI port to play on the big screen, with sound through the TV. Hole-in-one replays included.",
+  "description": "Proper 3D crazy golf in your pocket. Putt through five courses and 45 holes - Beginner Greens, Seaside Links, Funfair, the Summit and Pirate Cove - each unlocked by finishing the one before. Curved bends and round arenas, mounds, bowls, banked corners, ramps and sloping greens (with arrows showing the slope), sand, water, ice and pits, plank bridges over lagoons, plus windmills, sliding blocks, spinners and pinball bumpers. Build your golfer in the editor - spray tans, swooping hair, Viking helmets, top hats and loud trousers - or pick a parody preset or hit Random. Play solo, practise any hole, take the Daily Challenge, pass and play with up to four friends, or play online over Wi-Fi or LoRa (Cap LoRa-1262) with a live scoresheet. Works with Bluetooth game controllers such as the 8BitDo Micro (D mode), with remappable buttons, zoom on L2/R2 and a controls diagram in the game. Plug a TV into the HDMI port to play on the big screen, with sound through the TV. Each course has its own scenery - palms, pines, beach huts, stalls and a shipwreck - with spectators watching your putts, gulls, ducks and rabbits, background sounds and a shuffled soundtrack of light bossa, swing, calypso, waltz, lounge and ragtime tunes. Hole-in-one replays included.",
   "license": "MIT",
   "icon": "crazero-golf_store.png",
   "permissions": {
@@ -30,11 +30,11 @@
     "display_name": "Glenn Jones"
   },
   "published_at": "2026-12-01T14:02:36+00:00",
-  "updated_at": "2026-12-02T12:44:33+00:00",
+  "updated_at": "2026-12-02T13:39:43+00:00",
   "locales": {
     "zh-CN": {
       "title": "Crazero 迷你高尔夫",
-      "summary": "36 洞 3D 迷你高尔夫：风车、水池、冰面和搞怪球手"
+      "summary": "45 洞 3D 迷你高尔夫：风车、水池、冰面和搞怪球手"
     }
   }
 }
