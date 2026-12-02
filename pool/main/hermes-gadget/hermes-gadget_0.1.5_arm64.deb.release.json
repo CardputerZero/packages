@@ -1,0 +1,11 @@
+{
+  "filename": "hermes-gadget_0.1.5_arm64.deb",
+  "url": "https://github.com/GottZ/packages/releases/download/czdev-buffer/hermes-gadget_0.1.5_arm64.deb",
+  "sha256": "979357bf0f3ae28bca37bd2d6546f7d85951ae3fc4471eb44df6f1ab67c918c7",
+  "size": 727688,
+  "package": "hermes-gadget",
+  "version": "0.1.5",
+  "architecture": "arm64",
+  "uploaded_by": "GottZ",
+  "uploader_email": "github@GottZ.de"
+}
