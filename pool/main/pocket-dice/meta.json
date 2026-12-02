@@ -1,0 +1,30 @@
+{
+  "title": "Pocket Dice",
+  "summary": "Roll one to three dice with a little tumble animation",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/1.png",
+    "screenshots/2.png"
+  ],
+  "description": "A simple dice roller. Press Enter or Space to roll, and 1, 2 or 3 to choose how many dice. The last few totals stay on screen so you can keep score. Made with AI as an example for the CardputerZero app guide.",
+  "license": "MIT",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "DICE",
+  "author": {
+    "github": "New-Kringster",
+    "display_name": "New-Kringster"
+  },
+  "published_at": "2026-12-02T07:54:51+00:00",
+  "updated_at": "2026-12-02T07:54:51+00:00"
+}
