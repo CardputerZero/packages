@@ -1,0 +1,11 @@
+{
+  "filename": "cardputer-uart_0.2.9_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/InnerFireZ-d0566203-0aa3-44a4-9fc6-8e5224ef68de__cardputer-uart_0.2.9_arm64.deb",
+  "sha256": "869b56031c0b6e7af8a7b607f101c39433e5702c2bfdfd65b1ad44c71e133dcc",
+  "size": 459532,
+  "package": "cardputer-uart",
+  "version": "0.2.9",
+  "architecture": "arm64",
+  "uploaded_by": "InnerFireZ",
+  "uploader_email": "innerfirez@users.noreply.github.com"
+}
