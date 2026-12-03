@@ -1,0 +1,33 @@
+{
+  "title": "FlashcardZero",
+  "summary": "Study your own CSV flashcards offline on the Cardputer Zero.",
+  "description": "Turn a plain CSV into a deck you can study on your Cardputer Zero. Try to recall the answer, reveal it, and give yourself one of four grades. Difficult cards come back sooner, and your progress is saved after each grade.\r\n\r\nStart with Morse Characters or Master your Cardputer, or copy your own UTF-8 CSVs to ~/decks/. Add, edit, or remove cards using the Zero’s keyboard. Review one deck or several, filter by tag, or listen to Morse questions through the built-in speaker and replay them before revealing the answer.\r\n\r\nSee your last 30 days of study activity and export your review history to CSV. FlashcardZero works offline: decks, settings and study data stay on the Zero’s system microSD unless you copy them yourself. No accounts, telemetry, cloud sync or app network requests. You can use SSH separately to transfer a deck.\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW.",
+  "categories": [
+    "Education"
+  ],
+  "license": "MIT",
+  "share_code": "FCZ0",
+  "source_repo": "https://github.com/gregweir/FlashcardZero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Greg Weir VA1GW",
+    "github": "gregweir"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "flashcardzero_icon.png",
+  "published_at": "2026-12-03T18:37:30+00:00",
+  "updated_at": "2026-12-03T18:37:30+00:00"
+}
