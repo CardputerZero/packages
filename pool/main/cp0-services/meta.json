@@ -1,0 +1,32 @@
+{
+  "title": "Services",
+  "summary": "Manage installed Cardputer Zero app services and autostart.",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/list.png",
+    "screenshots/detail.png",
+    "screenshots/transitions.png"
+  ],
+  "description": "Inspect and manage package-owned Cardputer Zero app services: state, PID, start, stop, restart and autostart. The UI runs as the launcher user. System actions use a validating helper and existing sudo authorization; an administrator may need to configure the documented local permission. The package installs no sudoers rule. Listing screenshots use demonstration data.",
+  "license": "MIT",
+  "source_repo": "https://github.com/BeatingLawrence/cp0-services",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "CZSV",
+  "author": {
+    "github": "BeatingLawrence",
+    "display_name": "BeatingLawrence"
+  },
+  "published_at": "2026-12-02T21:32:09+00:00",
+  "updated_at": "2026-12-02T21:32:09+00:00"
+}

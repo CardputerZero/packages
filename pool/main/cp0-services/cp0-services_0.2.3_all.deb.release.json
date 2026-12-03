@@ -1,0 +1,11 @@
+{
+  "filename": "cp0-services_0.2.3_all.deb",
+  "url": "https://github.com/BeatingLawrence/packages/releases/download/czdev-buffer/cp0-services_0.2.3_all.deb",
+  "sha256": "1fc28ab1f018b1a76ef8a18d30eb3613f8b59378c99d2188dc15f3211717a6b8",
+  "size": 30662,
+  "package": "cp0-services",
+  "version": "0.2.3",
+  "architecture": "all",
+  "uploaded_by": "BeatingLawrence",
+  "uploader_email": "BeatingLawrence@users.noreply.github.com"
+}
