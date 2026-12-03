@@ -1,0 +1,11 @@
+{
+  "filename": "igateaprs_0.1.0_arm64.deb",
+  "url": "https://github.com/marcs7/packages/releases/download/czdev-buffer/igateaprs_0.1.0_arm64.deb",
+  "sha256": "8b6220422f3ca1171df681f080e8f76fa90d9c768ff9b50bddc87ce581d0f75f",
+  "size": 2129680,
+  "package": "igateaprs",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "marcs7",
+  "uploader_email": "marcs7@users.noreply.github.com"
+}
