@@ -1,0 +1,11 @@
+{
+  "filename": "zeromount-cardputer_0.2.4-rev1_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zeromount-cardputer_0.2.4-rev1_arm64.deb",
+  "sha256": "fd4246b034f848fc6a0b2c600cb92cbe8705f274198b7a3ffd85b6b1d27ec75e",
+  "size": 902776,
+  "package": "zeromount-cardputer",
+  "version": "0.2.4-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
