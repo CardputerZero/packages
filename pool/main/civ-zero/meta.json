@@ -13,7 +13,7 @@
     "screenshots/07-stats.png",
     "screenshots/08-settings.png"
   ],
-  "description": "Each device runs its own civilization: a small tribe that learns, grows and advances through 12 eras to a pre-singularity age, deciding for itself and getting wiser with every era. Watch a little animated village change with every era, name your people, or start over any time. Devices that come within radio range discover each other (alert plus the stranger's stats), trade resources, and civilizations that meet often form alliances that speed both along. Rarely, a greedy civilization turns warlike and raids the others. Redeem codes for one-off boosts. Alerts are sound-only. Uses Bluetooth LE on every device; adds LoRa automatically when the M5Stack Cap LoRa-1262 is fitted. Chat with nearby players over radio (with a block option), see lifetime statistics, tune sound, LED and Eco mode in Settings, keep an eye on the battery, and check the store for updates (it only downloads the public package list; nothing about you is sent).",
+  "description": "Each device runs its own civilization: a small tribe that learns, grows and advances through 12 eras to a pre-singularity age, deciding for itself and getting wiser with every era. Watch a little animated village change with every era, name your people, or start over any time. Devices that come within radio range discover each other (alert plus the stranger's stats), trade resources, and civilizations that meet often form alliances that speed both along. Rarely, a greedy civilization turns warlike and raids the others. Redeem codes for one-off boosts. Alerts are sound-only. Uses Bluetooth LE on every device; adds LoRa automatically when the M5Stack Cap LoRa-1262 is fitted. Chat with nearby players over radio (with a block option), see lifetime statistics, tune sound, LED and Eco mode in Settings, keep an eye on the battery, and check the store for updates (it only downloads the public package list; nothing about you is sent). Join the Civ Zero community on Discord for tips, neighbour meetups and exclusive in-game codes: https://discord.gg/FWJcjj6DQK",
   "license": "MIT",
   "source_repo": "https://github.com/ChiefFowks/civ-zero",
   "icon": "icon.png",
@@ -32,5 +32,5 @@
     "display_name": "TheWebWard"
   },
   "published_at": "2026-11-29T04:08:59+00:00",
-  "updated_at": "2026-12-03T00:27:41+00:00"
+  "updated_at": "2026-12-03T00:57:15+00:00"
 }
