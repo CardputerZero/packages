@@ -1,0 +1,11 @@
+{
+  "filename": "rad-pomo_1.0.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/snow42crash-b8fc0dee-5dcb-4042-9a16-f4d5c740111c__rad-pomo_1.0.0_arm64.deb",
+  "sha256": "6f779d94c3ade9a64a4511732de3541e876dcd77332ef0258203c688bd7210d3",
+  "size": 313132,
+  "package": "rad-pomo",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "snow42crash",
+  "uploader_email": "snow42crash@users.noreply.github.com"
+}
