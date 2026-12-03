@@ -1,0 +1,11 @@
+{
+  "filename": "raspyjack_0.1.6-raspyjack1_arm64.deb",
+  "url": "https://github.com/7h30th3r0n3/packages/releases/download/czdev-buffer/raspyjack_0.1.6-raspyjack1_arm64.deb",
+  "sha256": "4253ebdd8ce2bd2934dd5461c43db244bba781d2561db20e20805e73130b201d",
+  "size": 29972424,
+  "package": "raspyjack",
+  "version": "0.1.6-raspyjack1",
+  "architecture": "arm64",
+  "uploaded_by": "7h30th3r0n3",
+  "uploader_email": "7h30th3r0n3@users.noreply.github.com"
+}
