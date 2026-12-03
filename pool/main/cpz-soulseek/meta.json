@@ -1,0 +1,32 @@
+{
+  "title": "Soulseek",
+  "summary": "Search and download music from Soulseek on your CardputerZero.",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/search.png",
+    "screenshots/downloads.png",
+    "screenshots/menu.png"
+  ],
+  "description": "Soulseek on the CardputerZero. Sign in with your account, search the network, and queue tracks or whole folders. The transfer list shows progress, speed and queue place; stop or retry a transfer there. Downloads keep going while another app is in front or the screen is dark, and a shell notice says when one finishes. Passwords live in the system keyring, and the download folder is yours to choose.\n\nThis is an unofficial Soulseek client. It searches and downloads; it does not share files or serve uploads yet.",
+  "license": "MIT",
+  "source_repo": "https://github.com/jmas/gh0st-soulseek-app",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "SLSK",
+  "author": {
+    "github": "jmas",
+    "display_name": "Olex Maslakov"
+  },
+  "published_at": "2026-12-03T20:39:34+00:00",
+  "updated_at": "2026-12-03T20:39:34+00:00"
+}
