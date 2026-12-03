@@ -1,0 +1,11 @@
+{
+  "filename": "zerogopro_0.1.2_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/J0s3f-f73fa7e4-0371-4ba8-a79f-9aabf826da3e__zerogopro_0.1.2_arm64.deb",
+  "sha256": "89e1bc56477c4a68dcb93b8a4fcc73b7bb27c9833ba402145a9a8814ee71fd3d",
+  "size": 776104,
+  "package": "zerogopro",
+  "version": "0.1.2",
+  "architecture": "arm64",
+  "uploaded_by": "J0s3f",
+  "uploader_email": "github.com@netpage.dk"
+}
