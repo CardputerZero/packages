@@ -1,0 +1,11 @@
+{
+  "filename": "leeksearch_1.0.0_arm64.deb",
+  "url": "https://github.com/therezor/packages/releases/download/czdev-buffer/leeksearch_1.0.0_arm64.deb",
+  "sha256": "cc8c9e46aceaf07c0b271187e8a83d3bf9b36444de7e0365b600e9f747fb7b58",
+  "size": 568760,
+  "package": "leeksearch",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "therezor",
+  "uploader_email": "therezor@users.noreply.github.com"
+}
