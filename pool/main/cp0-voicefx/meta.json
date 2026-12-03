@@ -5,22 +5,22 @@
     "Media"
   ],
   "screenshots": [
-    "screenshots/main.png",
-    "screenshots/routing.png",
-    "screenshots/help.png"
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
   ],
   "description": "Local live voice effects with 18 SoX presets, pitch and effect controls, per-preset settings, compression and limiting. Includes ALSA routing, analog and HDMI output, and a UAC2 USB microphone mode. USB use needs the documented administrator setup. Listing screenshots use simulated devices; the first-capture warm-up still requires testing on the target hardware.",
   "license": "MIT",
   "source_repo": "https://github.com/BeatingLawrence/cp0-voicefx",
-  "icon": "icon.png",
+  "icon": "cp0-voicefx_icon.png",
   "permissions": {
-    "camera": false,
-    "microphone": true,
-    "imu": false,
-    "network": false,
-    "additional_hardware": true,
+    "additional_hardware": false,
     "background_service": false,
-    "external_display": true
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": false
   },
   "share_code": "CZVF",
   "author": {
@@ -28,5 +28,5 @@
     "display_name": "BeatingLawrence"
   },
   "published_at": "2026-12-02T21:32:08+00:00",
-  "updated_at": "2026-12-02T21:32:08+00:00"
+  "updated_at": "2026-12-03T17:22:01+00:00"
 }
