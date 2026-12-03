@@ -1,0 +1,11 @@
+{
+  "filename": "zerogm_1.0.0-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Dagamant-6f03eadc-455f-44c8-a4f4-48c91885e6b5__zerogm_1.0.0-rev1_arm64.deb",
+  "sha256": "bb6583228858182878a06a3a019dfc87cbd001a41c41a2e23fff87bcc6a803ee",
+  "size": 4245060,
+  "package": "zerogm",
+  "version": "1.0.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "Dagamant",
+  "uploader_email": "dagamant@users.noreply.github.com"
+}
