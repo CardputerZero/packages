@@ -1,0 +1,11 @@
+{
+  "filename": "cp0-audio_0.4.6_all.deb",
+  "url": "https://github.com/BeatingLawrence/packages/releases/download/czdev-buffer/cp0-audio_0.4.6_all.deb",
+  "sha256": "fbb106f57a5f6b9c0524b6c40b45ca0841a11d3c0c5598e1a805659209a96996",
+  "size": 43322,
+  "package": "cp0-audio",
+  "version": "0.4.6",
+  "architecture": "all",
+  "uploaded_by": "BeatingLawrence",
+  "uploader_email": "BeatingLawrence@users.noreply.github.com"
+}
