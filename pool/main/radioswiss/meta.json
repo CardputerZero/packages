@@ -1,0 +1,67 @@
+{
+  "title": "RadioSwiss",
+  "summary": "Ham radio multitool: APRS & LoRa iGate, tracker, ADS-B, LoRa decoder, scanners",
+  "categories": [
+    "Radio & Comms",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/menu.png",
+    "screenshots/aprs.png",
+    "screenshots/lora.png",
+    "screenshots/adsb.png",
+    "screenshots/mesh.png",
+    "screenshots/scanner.png"
+  ],
+  "description": "A Swiss army knife for radio amateurs, built around the hardware you plug in. APRS VHF: an RTL-SDR on USB receives 144.800 MHz through rtl_fm and Direwolf; packets are gated to APRS-IS following the IGate rules (receive-only qAO, no TCPIP/NOGATE/RFONLY, third-party unwrapping, duplicate filter). LoRa-APRS with the Cap LoRa-1262: receive and gate 433.775 MHz SF12, optional fill-in digipeater (WIDE1-1) and position beacon. Tracker: fixed position or the GNSS receiver of the Cap LoRa-1262, with HamHUD SmartBeaconing (rate follows speed and turns). Scanners: RTL-SDR band sweeps with rtl_power (6 m, 2 m, 70 cm, PMR446, airband, marine, FM, ISM, 23 cm) and, with the Cap CC1101, a Sub-GHz RSSI sweep and an analyzer of the frequencies used by remotes and sensors (receive only, experimental). ADS-B: the RTL-SDR receives 1090 MHz and the app decodes aircraft (callsign, altitude, speed, position, distance, squawk and emergencies, category, country of registration); with network access it also shows registration, type, operator and route (origin and destination) from adsbdb.com. LoRa decoder with the Cap LoRa-1262 (receive only): Meshtastic (messages, nodes, positions, telemetry and more, default or custom keys), MeshCore (adverts, Public channel) and LoRaWAN headers, with a hex view of every packet. The cap is detected automatically, the RTL-SDR is shared between the APRS receiver and the scanner, and nothing transmits until you set your callsign and enable it. Pages: main menu with live status, APRS and LoRa packet logs, heard stations with distance and bearing, map, beacon/tracker, scanners, hardware, settings with an on-screen editor. direwolf and rtl-sdr are installed as dependencies.",
+  "locales": {
+    "it": {
+      "title": "RadioSwiss",
+      "summary": "Multitool radioamatore: iGate APRS e LoRa, tracker, ADS-B, decoder LoRa, scanner",
+      "description": "Un coltellino svizzero per radioamatori, costruito attorno all'hardware che colleghi. APRS VHF: una RTL-SDR sulla USB riceve i 144.800 MHz con rtl_fm e Direwolf; i pacchetti vanno su APRS-IS secondo le regole IGate (qAO di sola ricezione, niente TCPIP/NOGATE/RFONLY, pacchetti third-party, filtro duplicati). LoRa-APRS con il Cap LoRa-1262: ricezione e gating dei 433.775 MHz SF12, digipeater fill-in (WIDE1-1) e beacon di posizione opzionali. Tracker: posizione fissa o il ricevitore GNSS del Cap LoRa-1262, con SmartBeaconing HamHUD (la cadenza segue velocità e curve). Scanner: spazzolate di banda con la RTL-SDR tramite rtl_power (6 m, 2 m, 70 cm, PMR446, aeronautica, nautica, FM, ISM, 23 cm) e, con il Cap CC1101, spazzolata RSSI Sub-GHz e analizzatore delle frequenze di telecomandi e sensori (solo ricezione, sperimentale). ADS-B: la RTL-SDR riceve i 1090 MHz e l'app decodifica gli aerei (nominativo, quota, velocità, posizione, distanza, squawk ed emergenze, categoria, nazionalità); con la rete mostra anche immatricolazione, modello, operatore e tratta (partenza e destinazione) da adsbdb.com. Decoder LoRa con il Cap LoRa-1262 (solo ricezione): Meshtastic (messaggi, nodi, posizioni, telemetria e altro, chiavi predefinite o personali), MeshCore (advert, canale Public) e intestazioni LoRaWAN, con la vista esadecimale di ogni pacchetto. Il cap viene riconosciuto da solo, la RTL-SDR è condivisa tra ricevitore APRS e scanner, e nulla trasmette finché non imposti il nominativo e lo abiliti. Pagine: menu con stato in tempo reale, log APRS e LoRa, stazioni ascoltate con distanza e direzione, mappa, beacon/tracker, scanner, hardware, impostazioni con editor. direwolf e rtl-sdr vengono installati come dipendenze."
+    },
+    "en": {
+      "title": "RadioSwiss",
+      "summary": "Ham radio multitool: APRS & LoRa iGate, tracker, ADS-B, LoRa decoder, scanners"
+    },
+    "es": {
+      "title": "RadioSwiss",
+      "summary": "Multiherramienta de radio: iGate APRS y LoRa, tracker, ADS-B, decoder LoRa, SDR"
+    },
+    "de": {
+      "title": "RadioSwiss",
+      "summary": "Funk-Multitool: APRS- & LoRa-iGate, Tracker, ADS-B, LoRa-Decoder, Scanner"
+    },
+    "fr": {
+      "title": "RadioSwiss",
+      "summary": "Multioutil radioamateur : iGate APRS et LoRa, tracker, ADS-B, décodeur LoRa, SDR"
+    },
+    "ja": {
+      "title": "RadioSwiss",
+      "summary": "アマチュア無線マルチツール：APRS/LoRa iGate、トラッカー、ADS-B、LoRaデコーダ、スキャナ"
+    },
+    "zh-CN": {
+      "title": "RadioSwiss",
+      "summary": "业余无线电多功能工具：APRS/LoRa iGate、追踪器、ADS-B、LoRa 解码器、扫描器"
+    }
+  },
+  "license": "GPL-3.0-or-later",
+  "source_repo": "https://github.com/marcs7/CardputerZero-Radio-Swiss",
+  "icon": "store_icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "RSWK",
+  "author": {
+    "github": "marcs7",
+    "display_name": "MarcS7 - IS0LTD"
+  },
+  "published_at": "2026-12-03T21:16:45+00:00",
+  "updated_at": "2026-12-03T21:16:45+00:00"
+}
