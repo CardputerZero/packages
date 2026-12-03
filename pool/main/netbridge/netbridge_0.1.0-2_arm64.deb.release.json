@@ -1,0 +1,11 @@
+{
+  "filename": "netbridge_0.1.0-2_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/adversaryicu-af2b3868-880a-4648-b8ca-7fe1ccf5fc03__netbridge_0.1.0-2_arm64.deb",
+  "sha256": "8623e775240565da12968ce72a818b92b9f516884060c6319a8c26cf87af05ad",
+  "size": 109842,
+  "package": "netbridge",
+  "version": "0.1.0-2",
+  "architecture": "arm64",
+  "uploaded_by": "adversaryicu",
+  "uploader_email": "adversaryicu@users.noreply.github.com"
+}
