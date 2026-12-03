@@ -1,0 +1,36 @@
+{
+  "title": "RAD-POMO",
+  "summary": "Radioactive Pomodoro timer with tilt-reactive goo physics & a mutant pet.",
+  "description": "RAD-POMO is a Pomodoro focus timer and virtual mutant companion built specifically for CardputerZero.\r\n\r\nEvery focus session drips glowing radioactive goo into a glass vial with real-time tilt-reactive fluid physics—tilt your CardputerZero to slosh the liquid around, fill vials to seal waste barrels, and fuel your mutant's adventures.\r\n\r\nFeatures:\r\n- Real-Time Fluid Physics: Native arm64 C liquid simulation powered by the built-in motion sensor. Tilt to slosh, shake to stir, and watch every drop splash and bubble.\r\n- Flexible Focus Timer: Customizable work/break timers, streak multipliers, break-time healing, goal tracking, and a visual session log graph.\r\n- Hands-Off Wasteland Expeditions: While you focus, your mutant explores wasteland biomes, rolls D20 encounters, finds relics, and levels up.\r\n- Mutant Care & Habitat: Use harvested goo and scrap to feed, heal, and evolve your mutant, customize its enclosure, and battle pests or nearby peers.\r\n- Built for CardputerZero: Works offline out of the box with 7 neon color themes, custom sound effects, and full keyboard controls.",
+  "categories": [
+    "Games",
+    "Lifestyle"
+  ],
+  "license": "Proprietary",
+  "share_code": "RADP",
+  "source_repo": "https://github.com/snow42crash/radpomo",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": true,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "snowcrash",
+    "github": "snow42crash"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "rad-pomo_icon.png",
+  "published_at": "2026-12-03T07:08:01+00:00",
+  "updated_at": "2026-12-03T07:08:01+00:00"
+}
