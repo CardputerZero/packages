@@ -1,0 +1,11 @@
+{
+  "filename": "zerotier-cardputer_1.0.6-rev1_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zerotier-cardputer_1.0.6-rev1_arm64.deb",
+  "sha256": "24dccd111438b3f6e23c10ae7c8dc4850add833eea4b262dedd3fcf2c3d55745",
+  "size": 647780,
+  "package": "zerotier-cardputer",
+  "version": "1.0.6-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
