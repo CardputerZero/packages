@@ -1,0 +1,49 @@
+{
+  "title": "ZeroKiwix",
+  "summary": "Carry Wikipedia offline: download ZIM files and serve them over Wi-Fi",
+  "categories": [
+    "Education"
+  ],
+  "screenshots": [
+    "screenshots/home-en.png",
+    "screenshots/help-en.png",
+    "screenshots/catalog-en.png",
+    "screenshots/downloads-en.png",
+    "screenshots/library-en.png",
+    "screenshots/server-en.png"
+  ],
+  "description": "ZeroKiwix puts a pocket offline library on the CardputerZero. Browse the Kiwix catalog, download ZIM archives (Wikipedia, Wiktionary, Project Gutenberg and more), tick the ones you want and start the server: any phone or computer on the same network reads them in its browser, with no Internet connection.\n\nDownloads resume where they stopped and check the free space first. Downloads and server keep going while you use another app. On Gh0st OS they run on after Fn+K or with the screen dark, and stop when you close the app (downloads resume later); elsewhere they run as temporary user units. No service is installed and no sudoers rule is added.\n\nEverything is driven from the keyboard, with a grid of icons, a demoscene help screen and a 3D download screen, both with chiptune music (M mutes it). Interface in French, English, Japanese and Simplified Chinese.\n\nThe System screen scans Wi-Fi, can create an access point called ZeroKiwix and shuts the card down. Be aware that this access point is open (no password) and that the server has no authentication. Wi-Fi networks that need a new key are not supported yet. Your sudo password is typed on the device when needed, kept in memory only and never stored. On Gh0st OS, shutting down, the access point and protected Wi-Fi need Isolation turned off (Settings > Apps > ZeroKiwix).\n\nDownloading needs an Internet connection. Uses kiwix-serve from the kiwix-tools package. ZeroKiwix is not affiliated with the Kiwix project; downloaded content keeps its own licences.",
+  "locales": {
+    "fr": {
+      "title": "ZeroKiwix",
+      "summary": "Wikipédia hors ligne : téléchargez des ZIM et servez-les en Wi-Fi"
+    },
+    "ja": {
+      "title": "ZeroKiwix",
+      "summary": "オフラインの Wikipedia：ZIM をダウンロードして Wi-Fi で配信"
+    },
+    "zh-CN": {
+      "title": "ZeroKiwix",
+      "summary": "离线维基百科：下载 ZIM 文件并通过 Wi-Fi 提供访问"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/sukoshi1507/zerokiwix",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": true,
+    "external_display": false
+  },
+  "share_code": "ZKWX",
+  "author": {
+    "github": "sukoshi1507",
+    "display_name": "sukoshi1507"
+  },
+  "published_at": "2026-12-03T15:34:00+00:00",
+  "updated_at": "2026-12-03T15:34:00+00:00"
+}
