@@ -1,0 +1,11 @@
+{
+  "filename": "cardmesh_0.3.9_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/maxhayim-09ea7474-27bb-45cf-813e-058219189294__cardmesh_0.3.9_arm64.deb",
+  "sha256": "2f111ddf304973d17f57276804cd25030f527281ad990f4013d4ec0daea4ca12",
+  "size": 11398828,
+  "package": "cardmesh",
+  "version": "0.3.9",
+  "architecture": "arm64",
+  "uploaded_by": "maxhayim",
+  "uploader_email": "maxhayim@users.noreply.github.com"
+}
