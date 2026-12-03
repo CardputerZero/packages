@@ -1,0 +1,11 @@
+{
+  "filename": "zerotag_1.0.3-rev1_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zerotag_1.0.3-rev1_arm64.deb",
+  "sha256": "e6ea2ae45788faf00c74897bab5cdd534759bf14ef9d8b6aca6422cb3087485d",
+  "size": 14060112,
+  "package": "zerotag",
+  "version": "1.0.3-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
