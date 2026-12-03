@@ -8,7 +8,7 @@
   "screenshots": [
     "screenshots/home.png",
     "screenshots/thread.png",
-    "screenshots/dictation.png",
+    "screenshots/voice.png",
     "screenshots/pinyin.png",
     "screenshots/settings.png",
     "screenshots/configuration.png"
@@ -40,5 +40,5 @@
     "email": "gzp16@163.com"
   },
   "published_at": "2026-11-08T02:34:43+00:00",
-  "updated_at": "2026-11-29T02:42:29+00:00"
+  "updated_at": "2026-12-03T00:02:20+00:00"
 }
