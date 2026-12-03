@@ -1,0 +1,11 @@
+{
+  "filename": "zerokiwix_1.0.1-rev1_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zerokiwix_1.0.1-rev1_arm64.deb",
+  "sha256": "4497d006cd06917bbf6bef1c9368c941ac119f40b2f82096f5235a0bc981d86b",
+  "size": 1276424,
+  "package": "zerokiwix",
+  "version": "1.0.1-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
