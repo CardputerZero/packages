@@ -1,0 +1,32 @@
+{
+  "title": "蓝牙雷达",
+  "summary": "把附近蓝牙设备变成雷达扫描，BLE 与经典蓝牙一屏看清，并显示信号强度与远近。",
+  "description": "蓝牙雷达把 Cardputer Zero 变成随身蓝牙探测器：BLE 设备按平滑后的 RSSI 估算距离并投影到雷达盘上，经典蓝牙显示在固定环上。TAB 在 全部 / 有标识 / 未标识 三种过滤间循环，↑↓ 选择设备，R 重新扫描，长按 ESC 退出。扫描全部在本机完成，不上传任何数据。",
+  "categories": [
+    "System Tools",
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "RADR",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "wolforce",
+    "github": "sanklandluchen"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "bt-radar_icon.png",
+  "published_at": "2026-12-03T06:35:22+00:00",
+  "updated_at": "2026-12-03T06:35:22+00:00"
+}
