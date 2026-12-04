@@ -1,0 +1,11 @@
+{
+  "filename": "airkeys-zero_0.2.2_all.deb",
+  "url": "https://github.com/nikeon6/packages/releases/download/czdev-buffer/airkeys-zero_0.2.2_all.deb",
+  "sha256": "1e07c8f761a834aa23609b683441be0543bb4348c78f9e5948384ba07b6b898e",
+  "size": 146764,
+  "package": "airkeys-zero",
+  "version": "0.2.2",
+  "architecture": "all",
+  "uploaded_by": "nikeon6",
+  "uploader_email": "nikeon6@users.noreply.github.com"
+}
