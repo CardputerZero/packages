@@ -1,0 +1,11 @@
+{
+  "filename": "meshcore-zero_0.1.34_arm64.deb",
+  "url": "https://github.com/unagisan69/packages/releases/download/czdev-buffer/meshcore-zero_0.1.34_arm64.deb",
+  "sha256": "a582749673ba5cf2f80ab7a94ed20163f057f51a9fdee89c6deb9159d90980fc",
+  "size": 14889276,
+  "package": "meshcore-zero",
+  "version": "0.1.34",
+  "architecture": "arm64",
+  "uploaded_by": "unagisan69",
+  "uploader_email": "unagisan69@users.noreply.github.com"
+}
