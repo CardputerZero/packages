@@ -1,0 +1,11 @@
+{
+  "filename": "tinyhermes_0.1.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/pondycrane-b39c6089-bd6b-49b8-9d0e-43394b408cb2__tinyhermes_0.1.0-1_arm64.deb",
+  "sha256": "0bd455c0c589b248a5e0fa7745276dc52f142e6f5a7b8d15f45a9e3d4b160ddc",
+  "size": 1782252,
+  "package": "tinyhermes",
+  "version": "0.1.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "pondycrane",
+  "uploader_email": "pondycrane@users.noreply.github.com"
+}

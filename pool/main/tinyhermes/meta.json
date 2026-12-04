@@ -1,0 +1,31 @@
+{
+  "title": "TinyHermes",
+  "summary": "Command full Hermes from Cardputer zero",
+  "description": "TinyHermes is a native Rust client for the Hermes Remote Gateway, built for the Cardputer Zero's 320x170 panel and keyboard. It is a thin terminal for your own Hermes agent: one static binary, no Python, nothing to install.\r\n\r\n- First-run setup wizard on the panel: gateway hosts, SSH user, credential (keyless Tailscale SSH or a public key), remote hermes command, tailnet state, and a four-step live test. The defaults are neutral, so a fresh install is not pre-pointed at any particular machine.\r\n- Works under the launcher's sandbox out of the box: the client keeps its SSH key and known-hosts file in its own config directory, so a store install needs no Settings > Apps isolation switch.\r\n- Full agent sessions: streamed replies, reasoning, and tool calls kept to one row each, with failed tools shown in red\r\n- Resume: sessions are remembered on the device and reattached on launch; /resume lists the last 100 sessions with paging\r\n- /new /resume /setup /help /quit, and a status bar with the session marker, model and context usage\r\n\r\nKeys\r\n- Letters, digits and the symbol keys: edit the prompt\r\n- Shift: uppercase and the shifted symbols (!@#$%^&*()_+{}|:\"<>?~)\r\n- Enter: send\r\n- Backspace or Delete: delete\r\n- Up / Down: scroll the transcript one row\r\n- PageUp / PageDown, or fn+Up / fn+Down: scroll one screenful\r\n- Home / End, or fn+Left / fn+Right: jump to the oldest / newest row\r\n- Tab: toggle details; reasoning and tool rows are quiet by default\r\n- Esc (tap): clear the input\r\n- Esc (hold): quit\r\n- Ctrl+C: quit\r\n- 1-9 then Enter: pick an approval or clarify choice; typing text answers a clarify\r\n- Setup wizard: Enter goes on, Esc goes back, Up / Down edit the field or scroll the key, r re-checks the tailnet on the network screen\r\n- Error screen with an empty prompt: s opens setup\r\n\r\nRequires a Hermes Remote Gateway to connect to; the wizard configures the SSH tunnel and the WebSocket/JSON-RPC endpoint, then tests it end to end.\r\n\r\nTinyHermes is an independent, community-made project. It is not affiliated with, endorsed by, sponsored by or supported by Nous Research. \"Hermes\" and \"Hermes Agent\" are trademarks of Nous Research and are used here only to describe compatibility.",
+  "categories": [
+    "Development",
+    "AI"
+  ],
+  "license": "MIT",
+  "share_code": "TNHM",
+  "source_repo": "https://github.com/pondycrane/hermes-cardputer-zero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "pondycrane",
+    "github": "pondycrane"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png"
+  ],
+  "icon": "tinyhermes_icon.png",
+  "published_at": "2026-12-03T05:27:41+00:00",
+  "updated_at": "2026-12-03T05:27:41+00:00"
+}
