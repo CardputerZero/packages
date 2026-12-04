@@ -1,7 +1,7 @@
 {
   "title": "StickZero",
-  "summary": "Tinywhoop drone simulator.",
-  "description": "I ported the Lua drone simulator StickTime to Rust for the CardputerZero which runs surprisingly well! I figured I should share the experience if anyone else is wanting to practice their flying with their CardputerZero. It should also work with goggles although I haven't tried yet. \r\nMainly built around using a BetaFPV Air75 II & Meteor75 Pro II with Lava II 580mAh/680mAh batteries and a RadioMaster Pocket or EdgeTX radio controller over USB/Bluetooth. It has some realism built in like prop wash, battery sag, etc. that is all customizable to some degree. \r\nI also added sounds, an analog video filter, IMU sensor support, HDMI support and graphics settings.\r\nFeel free to let me know if any issues, do a pull request or fork it on GitHub unless I might have already updated it!",
+  "summary": "Minimal native Rust 3D FPV quadcopter simulator for CardputerZero.",
+  "description": "StickZero is a lightweight, zero-dependency 3D FPV quadcopter simulator written in pure Rust for the M5Stack CardputerZero. Inspired by StickTime-Pi, it renders at 60 FPS with a two-pass 16-bit Z-buffer and 240 Hz 6-DOF quaternion physics.\r\nMajor Features:\r\n- Dual Display Support: Renders natively to the 320x170 ST7789v3 SPI LCD and Mini-HDMI external displays or FPV goggles (Wayland, DRM/KMS, or fbdev with live hotplug).\r\n- Realistic Tinywhoop Physics: Includes BetaFPV Air75 II (75mm) and Meteor75 Pro II (1S 75mm) presets, plus a real-unit Drone Tuning menu (Weight, Thrust, Air Drag, Rotor Grip, Motor Lag, Thr Mid/Expo, Lava II 580/680mAh packs, and Prop Wash).\r\n- Flight Modes & Rates: Supports ACRO, HORIZON, and ANGLE flight modes with customizable Betaflight Actual rates.\r\n- Betaflight OSD & Themes: Features a full Betaflight-style OSD with trailing stick overlay, post-flight stats, and Monokai or StickTime UI themes.\r\n- Tracks & Audio: Includes 4 distinct tracks and real-time synthesized tinywhoop audio.\r\n- Flexible Controls: Full USB-C and Bluetooth/BLE controller support with Stick Calibration and AUX Switch Binding wizards, plus built-in IMU tilt fallback and CardputerZero keyboard controls.",
   "categories": [
     "Games"
   ],
@@ -29,5 +29,5 @@
   ],
   "icon": "stickzero_icon.png",
   "published_at": "2026-11-23T11:17:58+00:00",
-  "updated_at": "2026-11-27T16:07:52+00:00"
+  "updated_at": "2026-12-04T10:57:02+00:00"
 }
