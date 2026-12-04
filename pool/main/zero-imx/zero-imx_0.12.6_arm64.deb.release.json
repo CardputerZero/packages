@@ -1,0 +1,11 @@
+{
+  "filename": "zero-imx_0.12.6_arm64.deb",
+  "url": "https://github.com/zedward856-spec/packages/releases/download/czdev-buffer/zero-imx_0.12.6_arm64.deb",
+  "sha256": "c1c7c69dcca8119cb179053494c23c2402f75a281e9f22e2aa8bfca96772fd3b",
+  "size": 1280620,
+  "package": "zero-imx",
+  "version": "0.12.6",
+  "architecture": "arm64",
+  "uploaded_by": "zedward856-spec",
+  "uploader_email": "zedward856-spec@users.noreply.github.com"
+}
