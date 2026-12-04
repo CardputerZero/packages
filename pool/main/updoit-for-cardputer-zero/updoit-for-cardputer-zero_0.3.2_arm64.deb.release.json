@@ -1,0 +1,11 @@
+{
+  "filename": "updoit-for-cardputer-zero_0.3.2_arm64.deb",
+  "url": "https://github.com/Sudrien/packages/releases/download/czdev-buffer/updoit-for-cardputer-zero_0.3.2_arm64.deb",
+  "sha256": "d4f681793288af45c979ce8c39efe458cf90b406b0e4b1f7e79d34951b17d88d",
+  "size": 2751938,
+  "package": "updoit-for-cardputer-zero",
+  "version": "0.3.2",
+  "architecture": "arm64",
+  "uploaded_by": "Sudrien",
+  "uploader_email": "Sudrien@users.noreply.github.com"
+}
