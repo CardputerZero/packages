@@ -1,0 +1,49 @@
+{
+  "title": "ZeroAIComposer",
+  "summary": "A tiny neural network invents new melodies, right on the CardputerZero",
+  "categories": [
+    "Media",
+    "AI"
+  ],
+  "screenshots": [
+    "screenshots/studio-en.png",
+    "screenshots/player-en.png",
+    "screenshots/help-brain-en.png",
+    "screenshots/help-title-en.png",
+    "screenshots/export-en.png"
+  ],
+  "description": "A small neural network writes melodies note by note on the device, over chords: no connection, no samples. Its network (118,538 parameters, 124 KB) was trained on pieces written by our own rules, then fine-tuned on MIDI transcriptions of game music and on scores of the PDMX collection, many of which cover protected songs.\n\nSixteen styles, a second one to mix in, boldness in five steps, any key. Pieces of 8, 16 or 37 bars, solo or with a band (chords, bass, drums) that follows the sections of the piece. Seven sounds: Bontempi reed organ, chip, FM, and the emulated sound chips of the NES, Game Boy, Master System and Mega Drive. Export to MIDI, NES and Game Boy ROMs and music files, or Sega VGM. Keep the ones you like as MIDI and WAV files.\n\nThe help (H) is a small demo showing the network at work, with its own tune whose lead the network wrote. Interface in French, English, Japanese and Simplified Chinese (F2).",
+  "locales": {
+    "fr": {
+      "title": "ZeroAIComposer",
+      "summary": "Un petit réseau de neurones invente des mélodies, sur le CardputerZero"
+    },
+    "ja": {
+      "title": "ZeroAIComposer",
+      "summary": "小さなニューラルネットがCardputerZero上で新しい曲を作る"
+    },
+    "zh-CN": {
+      "title": "ZeroAIComposer",
+      "summary": "小小的神经网络在 CardputerZero 上创作全新旋律"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/sukoshi1507/zeroaicomposer",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZAIC",
+  "author": {
+    "github": "sukoshi1507",
+    "display_name": "sukoshi1507"
+  },
+  "published_at": "2026-12-04T14:21:34+00:00",
+  "updated_at": "2026-12-04T14:21:34+00:00"
+}
