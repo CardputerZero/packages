@@ -1,0 +1,11 @@
+{
+  "filename": "zerojankenpon_0.1.0-rev1_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zerojankenpon_0.1.0-rev1_arm64.deb",
+  "sha256": "a970668f1f28dcb33d3c3cc26c90bbde870754ccf594bd2b6374ff33768be41c",
+  "size": 638356,
+  "package": "zerojankenpon",
+  "version": "0.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
