@@ -1,0 +1,33 @@
+{
+  "title": "Flip Recorder",
+  "summary": "Voice recorder with a live waveform, list, playback, rename and delete",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/1-recording.png",
+    "screenshots/2-ready.png",
+    "screenshots/3-list.png",
+    "screenshots/4-player.png"
+  ],
+  "description": "Record voice memos from the built-in microphone with a live level meter and waveform, then play them back, rename or delete them.\n\nPart of a family of Flipper-style pixel-art apps sharing one UI kit: a soft-key bar on keys 4-8 under the screen, orange / inverted / glass themes, UI sounds. Fn+H shows the keys on every screen.\n\nSource: https://github.com/theuncancelable/cardputerzero/tree/main/apps/recorder",
+  "license": "MIT",
+  "source_repo": "https://github.com/theuncancelable/cardputerzero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": true,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "FREC",
+  "author": {
+    "github": "theuncancelable",
+    "display_name": "theuncancelable"
+  },
+  "published_at": "2026-12-05T01:13:45+00:00",
+  "updated_at": "2026-12-05T01:13:45+00:00"
+}
