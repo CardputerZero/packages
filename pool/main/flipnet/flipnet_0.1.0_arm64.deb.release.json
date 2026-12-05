@@ -1,0 +1,11 @@
+{
+  "filename": "flipnet_0.1.0_arm64.deb",
+  "url": "https://github.com/theuncancelable/packages/releases/download/czdev-buffer/flipnet_0.1.0_arm64.deb",
+  "sha256": "a04dd683d404257d90996260c14eb003602cdf8281855a5807ceb3bd1adfd189",
+  "size": 66560,
+  "package": "flipnet",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "theuncancelable",
+  "uploader_email": "theuncancelable@users.noreply.github.com"
+}
