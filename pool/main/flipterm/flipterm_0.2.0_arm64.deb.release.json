@@ -1,0 +1,11 @@
+{
+  "filename": "flipterm_0.2.0_arm64.deb",
+  "url": "https://github.com/theuncancelable/packages/releases/download/czdev-buffer/flipterm_0.2.0_arm64.deb",
+  "sha256": "bfbeb0c19ae3f6d80aff242eaedefe0d6c03b5e07fac81d3d1ef51d936767ac8",
+  "size": 63328,
+  "package": "flipterm",
+  "version": "0.2.0",
+  "architecture": "arm64",
+  "uploaded_by": "theuncancelable",
+  "uploader_email": "theuncancelable@users.noreply.github.com"
+}
