@@ -1,0 +1,11 @@
+{
+  "filename": "allapps_1.1.0-rev1_arm64.deb",
+  "url": "https://github.com/wearewatchingyouclosely/packages/releases/download/czdev-buffer/allapps_1.1.0-rev1_arm64.deb",
+  "sha256": "3d9ae3389878b4649d8b436884e3fbe3cb4de9ecc233b1a2497ddea0c7ecc540",
+  "size": 853814,
+  "package": "allapps",
+  "version": "1.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "wearewatchingyouclosely",
+  "uploader_email": "wearewatchingyouclosely@users.noreply.github.com"
+}
