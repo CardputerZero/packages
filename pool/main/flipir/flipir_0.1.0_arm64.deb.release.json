@@ -1,0 +1,11 @@
+{
+  "filename": "flipir_0.1.0_arm64.deb",
+  "url": "https://github.com/theuncancelable/packages/releases/download/czdev-buffer/flipir_0.1.0_arm64.deb",
+  "sha256": "8eda1933aefb4713d4c1a6f234319e27df4b39f584fe73d0b7e96cecdc2b43a9",
+  "size": 65728,
+  "package": "flipir",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "theuncancelable",
+  "uploader_email": "theuncancelable@users.noreply.github.com"
+}
