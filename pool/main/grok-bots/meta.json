@@ -1,0 +1,32 @@
+{
+  "title": "Grok Bots",
+  "summary": "Chat with your Grok bots on CardputerZero",
+  "description": "Send a message from the CardputerZero to a Grok bot webhook. The bot replies over Tailscale to this device on port 47615. Only Tailscale addresses are accepted. The bot list, optional reply URL, and bearer keys live in ~/.config/grok-bots/ on the device. The packaged list is an example with an empty webhook.",
+  "categories": [
+    "AI"
+  ],
+  "license": "MIT",
+  "share_code": "GRKC",
+  "source_repo": "https://github.com/Pickcurious/cardputerzero-grok-chat",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "pickcurious",
+    "github": "Pickcurious"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "grok-bots_icon.png",
+  "published_at": "2026-12-05T03:18:56+00:00",
+  "updated_at": "2026-12-05T03:18:56+00:00"
+}
