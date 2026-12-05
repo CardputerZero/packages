@@ -1,0 +1,31 @@
+{
+  "title": "SSTV Postcard Zero",
+  "summary": "Decode Robot 36 colour images offline with the Zero’s built-in mic.",
+  "description": "Hear the tones, then watch a colour postcard appear on your Cardputer Zero. SSTV Postcard Zero listens through the built-in microphone and builds a Robot 36 image line by line.\r\n\r\nTry the silent Cape Breton sample first. For a live decode, choose Listen and play a Robot 36 recording from the beginning near the Zero, or place it near a radio speaker receiving Robot 36 audio. Save a completed image as a 320 × 240 PNG.\r\n\r\nThis is a receive-only Robot 36 decoder, not a transmitter. No Wi-Fi, account, cap or external microphone is required. Audio is processed locally; the app saves a picture only when you ask it to.\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW.",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "PSTV",
+  "source_repo": "https://github.com/gregweir/SSTVPostcardZero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": false
+  },
+  "author": {
+    "display_name": "Greg Weir VA1GW",
+    "github": "gregweir"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png"
+  ],
+  "icon": "sstvpostcardzero_icon.png",
+  "published_at": "2026-12-05T15:59:11+00:00",
+  "updated_at": "2026-12-05T15:59:11+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "filename": "sstvpostcardzero_0.1.8-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/gregweir-f26da036-d698-4cbb-8168-5b8f603d851e__sstvpostcardzero_0.1.8-1_arm64.deb",
+  "sha256": "9c818dedde3d5d6f2d05d015b96e408b6a35ef59a619fee429defe7d3e47c63e",
+  "size": 2271138,
+  "package": "sstvpostcardzero",
+  "version": "0.1.8-1",
+  "architecture": "arm64",
+  "uploaded_by": "gregweir",
+  "uploader_email": "gregweir@users.noreply.github.com"
+}
