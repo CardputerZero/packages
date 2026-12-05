@@ -1,0 +1,42 @@
+{
+  "title": "Siaran",
+  "summary": "Internet radio: thousands of stations, live track titles, spectrum meter",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/now.png",
+    "screenshots/top.png",
+    "screenshots/search.png",
+    "screenshots/country.png",
+    "screenshots/indonesia.png",
+    "screenshots/saved.png"
+  ],
+  "description": "Siaran plays internet radio from the community Radio Browser directory. Browse the top stations, search by name, genre or country, or pick a country and see every station there. The Now screen shows the station logo, the live track title, a tuning dial and a 24-band spectrum meter. Bookmark favourites with b, jump to a random station with r, and switch screens with Tab or 1-6. Plays MP3, AAC/AAC+, Ogg, Opus, FLAC and HLS streams, including .m3u/.pls playlists, through the built-in speaker. A port of Siaran for Nintendo 3DS.",
+  "locales": {
+    "ja": {
+      "summary": "インターネットラジオ：数千の局、曲名表示、スペクトラムメーター"
+    },
+    "zh-CN": {
+      "summary": "网络电台：数千个电台、实时曲目名、频谱显示"
+    }
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "SRAN",
+  "author": {
+    "display_name": "frianto",
+    "github": "moerdowo"
+  },
+  "published_at": "2026-12-05T04:56:58+00:00",
+  "updated_at": "2026-12-05T04:56:58+00:00"
+}
