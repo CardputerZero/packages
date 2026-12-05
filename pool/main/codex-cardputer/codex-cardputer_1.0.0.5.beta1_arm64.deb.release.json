@@ -1,0 +1,11 @@
+{
+  "filename": "codex-cardputer_1.0.0.5.beta1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/DavisW9-144bf6a9-e8db-4991-a4a6-ece1d4cf4d6f__codex-cardputer_1.0.0.5.beta1_arm64.deb",
+  "sha256": "75193fa4e4039786ac790082dc22935900c8466509108fdc4473c5a585b15ab8",
+  "size": 1966456,
+  "package": "codex-cardputer",
+  "version": "1:0.0.5~beta1",
+  "architecture": "arm64",
+  "uploaded_by": "DavisW9",
+  "uploader_email": "davisw9@users.noreply.github.com"
+}
