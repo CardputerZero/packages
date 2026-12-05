@@ -1,0 +1,11 @@
+{
+  "filename": "filmbox_1.0.1_arm64.deb",
+  "url": "https://github.com/DD-HIBIKI/packages/releases/download/czdev-buffer/filmbox_1.0.1_arm64.deb",
+  "sha256": "3f5d79b4f77482f970d130fe49ac89386c858a3991a4e41d5ed79c2cac7af301",
+  "size": 883032,
+  "package": "filmbox",
+  "version": "1.0.1",
+  "architecture": "arm64",
+  "uploaded_by": "DD-HIBIKI",
+  "uploader_email": "DD-HIBIKI@users.noreply.github.com"
+}
