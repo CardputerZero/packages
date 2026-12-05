@@ -1,0 +1,11 @@
+{
+  "filename": "taskzero_1.0.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/gregweir-66d00d97-eab8-4f3e-9d44-f93818380ded__taskzero_1.0.0-1_arm64.deb",
+  "sha256": "59cbe1b94643e401a8922b18486746ad9ccf6f9ad836d7f7e7a9bb165ccf663a",
+  "size": 3156160,
+  "package": "taskzero",
+  "version": "1.0.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "gregweir",
+  "uploader_email": "gregweir@users.noreply.github.com"
+}
