@@ -1,0 +1,35 @@
+{
+  "title": "Flip Timer",
+  "summary": "Countdowns, a lap stopwatch and Pomodoro that ring even after you leave",
+  "categories": [
+    "Lifestyle"
+  ],
+  "screenshots": [
+    "screenshots/1-timers.png",
+    "screenshots/2-timer-single.png",
+    "screenshots/3-watch.png",
+    "screenshots/4-laps.png",
+    "screenshots/5-pomo-work.png",
+    "screenshots/6-alarm-banner.png"
+  ],
+  "description": "Several named countdowns with quick presets or typed times, a stopwatch with laps, and Pomodoro work/break cycles, in big pixel digits. A tiny helper keeps countdowns running when you leave the app and plays a chime when one ends; it exits when nothing is running.\n\nPart of a family of Flipper-style pixel-art apps sharing one UI kit: a soft-key bar on keys 4-8 under the screen, orange / inverted / glass themes, UI sounds. Fn+H shows the keys on every screen.\n\nSource: https://github.com/theuncancelable/cardputerzero/tree/main/apps/timer",
+  "license": "MIT",
+  "source_repo": "https://github.com/theuncancelable/cardputerzero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": true,
+    "external_display": false
+  },
+  "share_code": "FTIM",
+  "author": {
+    "github": "theuncancelable",
+    "display_name": "theuncancelable"
+  },
+  "published_at": "2026-12-05T01:04:21+00:00",
+  "updated_at": "2026-12-05T01:04:21+00:00"
+}
