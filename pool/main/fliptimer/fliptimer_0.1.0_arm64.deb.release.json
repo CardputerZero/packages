@@ -1,0 +1,11 @@
+{
+  "filename": "fliptimer_0.1.0_arm64.deb",
+  "url": "https://github.com/theuncancelable/packages/releases/download/czdev-buffer/fliptimer_0.1.0_arm64.deb",
+  "sha256": "6af01348ff82d1ce4731790e73d6d7f46bc455ae81f91a48ad4f2a8e2ecb9f79",
+  "size": 62416,
+  "package": "fliptimer",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "theuncancelable",
+  "uploader_email": "theuncancelable@users.noreply.github.com"
+}
