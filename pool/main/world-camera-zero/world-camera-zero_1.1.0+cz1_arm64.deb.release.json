@@ -1,0 +1,11 @@
+{
+  "filename": "world-camera-zero_1.1.0+cz1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/askachao2026-3ed6fe03-23f6-498d-9d8c-eb078b86668a__world-camera-zero_1.1.0%2Bcz1_arm64.deb",
+  "sha256": "d5ac7d6b1e92b1f7af9a72dde1ed3edaf91817df4ea9f8c1fbabb00127fc2259",
+  "size": 552528,
+  "package": "world-camera-zero",
+  "version": "1.1.0+cz1",
+  "architecture": "arm64",
+  "uploaded_by": "askachao2026",
+  "uploader_email": "askachao2026@users.noreply.github.com"
+}
