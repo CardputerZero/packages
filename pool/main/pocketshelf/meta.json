@@ -1,0 +1,32 @@
+{
+  "title": "PocketShelf",
+  "summary": "A vertical Japanese e-book reader for Cardputer Zero.",
+  "description": "Read Aozora Bunko books in vertical Japanese layout with ruby text and illustrations. Import TXT books and illustrated book folders from Downloads, browse the table of contents, and pick up where you left off with bookmarks and automatic progress saving.",
+  "categories": [
+    "Lifestyle"
+  ],
+  "license": "MIT",
+  "share_code": "PKSH",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "kowloon",
+    "github": "kowloonet"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "pocketshelf_icon.png",
+  "published_at": "2026-12-05T10:24:08+00:00",
+  "updated_at": "2026-12-05T10:24:08+00:00"
+}
