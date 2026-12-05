@@ -1,0 +1,11 @@
+{
+  "filename": "siaran_0.2.0-rev1_arm64.deb",
+  "url": "https://github.com/moerdowo/packages/releases/download/czdev-buffer/siaran_0.2.0-rev1_arm64.deb",
+  "sha256": "ae4425b6ff3a1556bd98a8e22263b94877ce93445638ced7783f3d4309dbede9",
+  "size": 23168,
+  "package": "siaran",
+  "version": "0.2.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "moerdowo",
+  "uploader_email": "frianto@duck.com"
+}
