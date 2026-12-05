@@ -1,0 +1,33 @@
+{
+  "title": "World Camera",
+  "summary": "44路公开MJPEG监控画面，支持全屏观看、当地时间与天气。",
+  "description": "44 路公开 MJPEG 监控画面。\r\n\r\n功能：\r\n- 44 个公开监控频道目录\r\n- 全屏连续观看，OK 切换信息栏\r\n- 上下切换频道，长按 OK 返回\r\n- 当地时间和实时天气\r\n- 2.4 GHz Wi-Fi 配置与重新配网\r\n- 屏幕亮度调节与持久化\r\n\r\n软件采用 MIT 许可证。公开监控画面由各运营方提供，可用性可能随时变化。",
+  "categories": [
+    "Media"
+  ],
+  "license": "MIT",
+  "share_code": "WCAM",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "askachao2026",
+    "github": "askachao2026"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
+  ],
+  "icon": "world-camera-zero_icon.png",
+  "published_at": "2026-12-05T02:33:39+00:00",
+  "updated_at": "2026-12-05T02:33:39+00:00"
+}
