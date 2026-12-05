@@ -1,0 +1,34 @@
+{
+  "title": "Flip Wiki",
+  "summary": "Offline Wikipedia from Kiwix .zim files: search, quick answers, links",
+  "categories": [
+    "Education"
+  ],
+  "screenshots": [
+    "screenshots/1-article.png",
+    "screenshots/2-home.png",
+    "screenshots/3-search-select.png",
+    "screenshots/4-quick-answer.png",
+    "screenshots/5-sections.png"
+  ],
+  "description": "Reads Wikipedia (or any Kiwix .zim) with no internet: search as you type, quick answers to questions, articles with sections, links, key facts and bookmarks. Put a .zim in ~/wiki; the full English Wikipedia without pictures is about 50 GB (see the README).\n\nPart of a family of Flipper-style pixel-art apps sharing one UI kit: a soft-key bar on keys 4-8 under the screen, orange / inverted / glass themes, UI sounds. Fn+H shows the keys on every screen.\n\nSource: https://github.com/theuncancelable/cardputerzero/tree/main/apps/wiki",
+  "license": "MIT",
+  "source_repo": "https://github.com/theuncancelable/cardputerzero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "FWIK",
+  "author": {
+    "github": "theuncancelable",
+    "display_name": "theuncancelable"
+  },
+  "published_at": "2026-12-05T01:20:16+00:00",
+  "updated_at": "2026-12-05T01:20:16+00:00"
+}
