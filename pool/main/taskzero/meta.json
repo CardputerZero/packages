@@ -1,0 +1,33 @@
+{
+  "title": "TaskZero",
+  "summary": "Offline tasks and notes you can keep in plain text.",
+  "description": "Keep a task list on the Cardputer Zero without another account or sync service. Use the built-in keyboard to add a task or jot down a note, set priorities, filter by project or context, and see what’s due. Complete a task and find it later in the Done archive.\r\n\r\nTaskZero saves ordinary todo.txt files on the Zero’s system microSD. You can open them in a plain-text editor or any compatible todo.txt tool on your computer. You can also copy them yourself over SSH if you choose; TaskZero itself runs offline, with no network calls, telemetry or cloud sync.\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW.",
+  "categories": [
+    "Creative & Office"
+  ],
+  "license": "MIT",
+  "share_code": "TSZ0",
+  "source_repo": "https://github.com/gregweir/TaskZero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Greg Weir VA1GW",
+    "github": "gregweir"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "taskzero_icon.png",
+  "published_at": "2026-12-05T19:18:56+00:00",
+  "updated_at": "2026-12-05T19:18:56+00:00"
+}
