@@ -1,0 +1,11 @@
+{
+  "filename": "fliprsvp_0.1.0_arm64.deb",
+  "url": "https://github.com/theuncancelable/packages/releases/download/czdev-buffer/fliprsvp_0.1.0_arm64.deb",
+  "sha256": "a16d37a8079ce08fd75ce0e1187bfe6f059692beb84f381c1dae7fc43ad1db90",
+  "size": 63184,
+  "package": "fliprsvp",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "theuncancelable",
+  "uploader_email": "theuncancelable@users.noreply.github.com"
+}
