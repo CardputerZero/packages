@@ -1,0 +1,35 @@
+{
+  "title": "Flip Reader",
+  "summary": "RSVP speed reader: books one word at a time, at 150-1000 words a minute",
+  "categories": [
+    "Education",
+    "Lifestyle"
+  ],
+  "screenshots": [
+    "screenshots/1-playing.png",
+    "screenshots/2-library.png",
+    "screenshots/3-paused-context.png",
+    "screenshots/4-chapters.png",
+    "screenshots/5-speed-changed.png"
+  ],
+  "description": "Reads .txt, .epub, .md and .html books from ~/Books one word at a time in the same spot, with the focus letter highlighted, so your eyes don't move. Speed changes live; pauses after punctuation; pause to step, rewind by sentence and see the context; chapters for epub. Remembers your place and speed per book. Includes a public-domain sample.\n\nPart of a family of Flipper-style pixel-art apps sharing one UI kit: a soft-key bar on keys 4-8 under the screen, orange / inverted / glass themes, UI sounds. Fn+H shows the keys on every screen.\n\nSource: https://github.com/theuncancelable/cardputerzero/tree/main/apps/rsvp",
+  "license": "MIT",
+  "source_repo": "https://github.com/theuncancelable/cardputerzero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "FRDR",
+  "author": {
+    "github": "theuncancelable",
+    "display_name": "theuncancelable"
+  },
+  "published_at": "2026-12-05T01:04:36+00:00",
+  "updated_at": "2026-12-05T01:04:36+00:00"
+}
