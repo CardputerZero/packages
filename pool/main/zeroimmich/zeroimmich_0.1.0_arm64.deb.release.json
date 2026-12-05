@@ -1,0 +1,11 @@
+{
+  "filename": "zeroimmich_0.1.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/J0s3f-5c56798b-2466-453c-a38e-647c2b5309f8__zeroimmich_0.1.0_arm64.deb",
+  "sha256": "6ffe18e2024f79aa0fd45411c07376ea3c812e64053a167077031376d4c80e99",
+  "size": 345124,
+  "package": "zeroimmich",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "J0s3f",
+  "uploader_email": "j0s3f@users.noreply.github.com"
+}
