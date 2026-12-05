@@ -1,0 +1,35 @@
+{
+  "title": "Flip Calculator",
+  "summary": "Exact-decimal calculator with history, unit converter, bases and tip split",
+  "categories": [
+    "Creative & Office"
+  ],
+  "screenshots": [
+    "screenshots/1-result.png",
+    "screenshots/2-big.png",
+    "screenshots/3-history.png",
+    "screenshots/4-units.png",
+    "screenshots/5-bases-hex.png",
+    "screenshots/6-tip.png"
+  ],
+  "description": "A calculator that gets decimals right (0.1 + 0.2 = 0.3), shows repeating decimals and fractions, and keeps a history you can reuse. Tools (Fn+8): a unit converter for length, mass, temperature, volume, speed, data and time; dec/hex/bin/oct bases; tip & split.\n\nPart of a family of Flipper-style pixel-art apps sharing one UI kit: a soft-key bar on keys 4-8 under the screen, orange / inverted / glass themes, UI sounds. Fn+H shows the keys on every screen.\n\nSource: https://github.com/theuncancelable/cardputerzero/tree/main/apps/calculator",
+  "license": "MIT",
+  "source_repo": "https://github.com/theuncancelable/cardputerzero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "FCAL",
+  "author": {
+    "github": "theuncancelable",
+    "display_name": "theuncancelable"
+  },
+  "published_at": "2026-12-05T01:03:27+00:00",
+  "updated_at": "2026-12-05T01:03:27+00:00"
+}

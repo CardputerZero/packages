@@ -1,0 +1,11 @@
+{
+  "filename": "flipcalc_0.1.0_arm64.deb",
+  "url": "https://github.com/theuncancelable/packages/releases/download/czdev-buffer/flipcalc_0.1.0_arm64.deb",
+  "sha256": "df999b52f1e79e7f638e512a87b61c4bc3ef36ee3d779aa21afda4085aac19b0",
+  "size": 73640,
+  "package": "flipcalc",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "theuncancelable",
+  "uploader_email": "theuncancelable@users.noreply.github.com"
+}
