@@ -1,0 +1,11 @@
+{
+  "filename": "cz-wasdf_0.2.2-1_arm64.deb",
+  "url": "https://github.com/szk/packages/releases/download/czdev-buffer/cz-wasdf_0.2.2-1_arm64.deb",
+  "sha256": "a273e4da8dcdbd327a0ab1a67a01bdb3fce81c51cc92da1c57465a32050d2e29",
+  "size": 3745872,
+  "package": "cz-wasdf",
+  "version": "0.2.2-1",
+  "architecture": "arm64",
+  "uploaded_by": "szk",
+  "uploader_email": "szk@users.noreply.github.com"
+}
