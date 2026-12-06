@@ -1,7 +1,7 @@
 {
   "title": "WorldRadio",
   "summary": "Discover and play internet radio stations around the world.",
-  "description": "Search Radio Browser by name or location, explore stations on a globe, and save favorites. Use the mini player to control playback from any screen.\r\nv1.1.0: Add Globe Roulette, and bug fixes",
+  "description": "Search Radio Browser by name or location, explore stations on a globe, and save favorites. Use the mini player to control playback from any screen.\r\nv1.1.1: Fixed an issue where searches sometimes failed.",
   "categories": [
     "Radio & Comms",
     "Media"
@@ -28,5 +28,5 @@
   ],
   "icon": "worldradioapp_icon.png",
   "published_at": "2026-11-27T16:32:00+00:00",
-  "updated_at": "2026-12-06T00:33:43+00:00"
+  "updated_at": "2026-12-06T01:08:47+00:00"
 }
