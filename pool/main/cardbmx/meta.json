@@ -1,0 +1,33 @@
+{
+  "title": "CardBMX",
+  "summary": "BMX game inspired by Elastomania: 40 levels, star times, free ride.",
+  "description": "A BMX game for the Cardputer Zero, inspired by the classic Elastomania. Ride your bike through tracks full of hills, ramps, gaps, traps and apples. Collect the apples, reach the finish, and chase the fastest time.",
+  "categories": [
+    "Games"
+  ],
+  "license": "MIT",
+  "share_code": "CBMX",
+  "source_repo": "https://github.com/Startera88/cardbmx",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "startera",
+    "github": "Startera88"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "cardbmx_icon.png",
+  "published_at": "2026-12-06T10:51:41+00:00",
+  "updated_at": "2026-12-06T10:51:41+00:00"
+}
