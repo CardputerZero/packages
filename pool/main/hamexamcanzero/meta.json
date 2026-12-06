@@ -1,0 +1,35 @@
+{
+  "title": "HamExamCanZero",
+  "summary": "Practise Canadian Basic and Advanced ham exams offline in English or French.",
+  "description": "Study for your Canadian amateur radio exam on the Cardputer Zero. Pick a topic, answer with the keyboard and see the result right away. HamExamCanZero includes the Basic and Advanced ISED question banks in English and French (984 Basic and 549 Advanced questions in each language). Try a 100-question Basic or 50-question Advanced practice exam, review your results by section, or bookmark questions to come back to later. No internet, account or add-on hardware needed. Your bookmarks and latest practice results stay on your Zero.\r\n\r\nThe question banks are Crown copyright and separate from the MIT app code. See https://github.com/gregweir/HamExamCanZero/blob/main/data/SOURCES.md . HamExamCanZero is an independent study tool and is not endorsed by ISED.\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW.",
+  "categories": [
+    "Radio & Comms",
+    "Education"
+  ],
+  "license": "MIT",
+  "share_code": "HECZ",
+  "source_repo": "https://github.com/gregweir/HamExamCanZero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Greg Weir VA1GW",
+    "github": "gregweir"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
+  ],
+  "icon": "hamexamcanzero_icon.png",
+  "published_at": "2026-12-06T07:40:07+00:00",
+  "updated_at": "2026-12-06T07:40:07+00:00"
+}
