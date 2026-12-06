@@ -1,0 +1,33 @@
+{
+  "title": "Flip Monitor",
+  "summary": "System monitor: CPU, memory, battery, Wi-Fi, processes and services",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/1-home.png",
+    "screenshots/2-procs.png",
+    "screenshots/3-services.png",
+    "screenshots/4-service-info.png"
+  ],
+  "description": "One screen with CPU and memory graphs, battery, temperature, Wi-Fi and uptime; a process list by memory or CPU where you can end one; and systemd services you can start, stop and inspect, with the system's own services protected.\n\nPart of a family of Flipper-style pixel-art apps sharing one UI kit: a soft-key bar on keys 4-8 under the screen, orange / inverted / glass themes, UI sounds. Fn+H shows the keys on every screen.\n\nSource: https://github.com/theuncancelable/cardputerzero/tree/main/apps/sysmon",
+  "license": "MIT",
+  "source_repo": "https://github.com/theuncancelable/cardputerzero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "FMON",
+  "author": {
+    "github": "theuncancelable",
+    "display_name": "theuncancelable"
+  },
+  "published_at": "2026-12-05T01:08:57+00:00",
+  "updated_at": "2026-12-05T01:08:57+00:00"
+}
