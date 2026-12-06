@@ -1,0 +1,11 @@
+{
+  "filename": "rfid_1.0.6_arm64.deb",
+  "url": "https://github.com/whywilson/packages/releases/download/czdev-buffer/rfid_1.0.6_arm64.deb",
+  "sha256": "bd07bb10a4f224f354ac403adeafac509c701ca3486baea21faf177dd079b2aa",
+  "size": 4821432,
+  "package": "rfid",
+  "version": "1.0.6",
+  "architecture": "arm64",
+  "uploaded_by": "whywilson",
+  "uploader_email": "whywilson@users.noreply.github.com"
+}
