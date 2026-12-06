@@ -1,0 +1,35 @@
+{
+  "title": "Flip IR Remote",
+  "summary": "Learn buttons from real remotes, replay them, import Flipper .ir files",
+  "categories": [
+    "Hardware & IoT",
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/1-remote.png",
+    "screenshots/2-remotes.png",
+    "screenshots/3-learn-got-nec.png",
+    "screenshots/4-scanner.png",
+    "screenshots/5-universal.png"
+  ],
+  "description": "Point a remote at the CardputerZero to learn its buttons (NEC, RC5, RC6, Sony or raw), save them as remotes and send them back. Imports Flipper Zero .ir files and has a scanner that decodes whatever it sees.\n\nPart of a family of Flipper-style pixel-art apps sharing one UI kit: a soft-key bar on keys 4-8 under the screen, orange / inverted / glass themes, UI sounds. Fn+H shows the keys on every screen.\n\nSource: https://github.com/theuncancelable/cardputerzero/tree/main/apps/irremote",
+  "license": "MIT",
+  "source_repo": "https://github.com/theuncancelable/cardputerzero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "FLIR",
+  "author": {
+    "github": "theuncancelable",
+    "display_name": "theuncancelable"
+  },
+  "published_at": "2026-12-05T01:22:44+00:00",
+  "updated_at": "2026-12-05T01:22:44+00:00"
+}
