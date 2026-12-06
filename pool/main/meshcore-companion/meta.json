@@ -1,0 +1,33 @@
+{
+  "title": "MeshCore for M5 CardputerZero",
+  "summary": "MeshCore messaging with a background Companion that starts at boot",
+  "description": "MeshCore Companion runs in the background, even when the GUI is closed. The Full package installs the Companion service and the MeshCore interface. It starts Companion after installation and enables it at boot. Open MeshCore from AppLaunch to read and send messages.\r\n\r\nUse channels and direct messages, view saved conversations, and manage contacts. In Setup, you can start or stop Companion and separately choose whether it starts at boot.\r\n\r\nRequires a Cardputer Zero with a CAP LoRa-1262. For first-time radio setup, connect the official MeshCore mobile app to Companion over Bluetooth and configure it for your local mesh.\r\n\r\nThis is an independent Linux port based on the upstream MeshCore Companion. For setup instructions and bug reports, see the project’s GitHub repository.",
+  "categories": [
+    "Hardware & IoT",
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "MCZP",
+  "source_repo": "https://github.com/narcolo/meshcore-cardputer-zero",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Aleksei Rads",
+    "github": "narcolo"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "meshcore-companion_icon.png",
+  "published_at": "2026-12-06T18:10:09+00:00",
+  "updated_at": "2026-12-06T18:10:09+00:00"
+}
