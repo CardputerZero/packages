@@ -1,0 +1,11 @@
+{
+  "filename": "hamexamuszero_1.0.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/gregweir-367b9246-d1a5-488d-97cf-141e7137e5d7__hamexamuszero_1.0.0-1_arm64.deb",
+  "sha256": "e27c009b8bbe253151f294d18c2b2dd04d02b641c97490e2ce765837f2297900",
+  "size": 979044,
+  "package": "hamexamuszero",
+  "version": "1.0.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "gregweir",
+  "uploader_email": "gregweir@users.noreply.github.com"
+}
