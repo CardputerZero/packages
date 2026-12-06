@@ -1,0 +1,11 @@
+{
+  "filename": "rakazo_0.4.0-m5stack1_arm64.deb",
+  "url": "https://github.com/zhuzhe1983/packages/releases/download/czdev-buffer/rakazo_0.4.0-m5stack1_arm64.deb",
+  "sha256": "a65170dcdd5d3e2ea6815e17b0c40810ec750e7c054ad57fd0d838ce5b719078",
+  "size": 754524,
+  "package": "rakazo",
+  "version": "0.4.0-m5stack1",
+  "architecture": "arm64",
+  "uploaded_by": "zhuzhe1983",
+  "uploader_email": "1917345+zhuzhe1983@users.noreply.github.com"
+}
