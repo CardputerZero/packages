@@ -1,0 +1,11 @@
+{
+  "filename": "godbox_0.3.3_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/olp5735-sys-bbe5c9f9-d09f-405f-a22a-50df821dc7f5__godbox_0.3.3_arm64.deb",
+  "sha256": "9aa8f0ad3b4a9144efb78058ea2a87893dd8ad29d0c872f1a4c1b31bfb1596e0",
+  "size": 386920,
+  "package": "godbox",
+  "version": "0.3.3",
+  "architecture": "arm64",
+  "uploaded_by": "olp5735-sys",
+  "uploader_email": "olp5735-sys@users.noreply.github.com"
+}
