@@ -1,0 +1,33 @@
+{
+  "title": "Cap Power",
+  "summary": "Keeps your Cap asleep until an app needs it, so it can stay fitted.",
+  "description": "Leave a Cap fitted without draining the battery. Cap Power keeps the Cap LoRa-1262 unpowered or asleep while nothing uses it, and has it ready when an app needs it. An unmanaged Cap costs about 51 mA (about a fifth of idle runtime); with Cap Power it costs nothing measurable when idle and about 4 mA in GPS warm standby.\r\n\r\nIt works with the Store apps you already have: about 40 Cap apps (Meshtastic and MeshCore clients, APRS, LoRa scanners, GPS and map apps, Sub-GHz and NFC tools) are recognised when they start, and any program that opens the Cap's devices gets it powered. Apps that switch the Cap on themselves keep working; Cap Power switches it off again once nothing uses it.\r\n\r\nThe app shows which Cap is fitted, whether it is powered, what each part is doing and which app uses it. Settings: Mode (Auto / always On / Off), GPS when idle (Warm standby or Off) and Warm time.\r\n\r\nFor developers: one line in your launcher entry, X-Cap-Resources=lora;gnss, and the Cap is powered when your app starts. Terminal: cap-power status, cap-power apps, cap-power log.\r\n\r\nCap CC1101 support is experimental: owners, please run cap-power report and open an issue. Runs as an unprivileged background service. Source, docs and issues: https://github.com/swares/cap-power",
+  "categories": [
+    "System Tools",
+    "Hardware & IoT"
+  ],
+  "license": "MIT",
+  "share_code": "CAPP",
+  "source_repo": "https://github.com/swares/cap-power",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Scott Wares",
+    "github": "swares"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "cap-power_icon.png",
+  "published_at": "2026-12-07T01:03:45+00:00",
+  "updated_at": "2026-12-07T01:03:45+00:00"
+}
