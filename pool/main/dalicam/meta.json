@@ -1,7 +1,7 @@
 {
   "title": "DaliCam",
   "summary": "Gemini/OpenAI powered capture, gallery, edit/generate with preset artist",
-  "description": "DaliCam is a device-first CardputerZero app for capturing photos, uploading test \r\n images, browsing galleries, and generating new images with Gemini and OpenAI     \r\n image models. It includes an on-device prompt workflow, a browser-based WebUI on \r\n port 8080, remote capture, day-grouped galleries, per-image management tools,    \r\n and a custom preset workflow for testing and everyday use. To access the WebUI   \r\n from a PC or phone on the same network, open a browser and go to                 \r\n http://<device-ip>:8080, replacing <device-ip> with the CardputerZero’s local IP \r\n address. Found in IP PANEL.",
+  "description": "This is an AI Art Generator based on a few specific artist presets. It started with Salvador Dali and new artist preset have been and may be added in the future. \r\nUPDATE: Camera now works correctly and should share photo galleries with the stock gallery.\r\n\r\nNOTE: This app Requires Gemini or OpenAI API KEY Paid tier. \r\n\r\nDaliCam is a device-first CardputerZero app for capturing photos, uploading test \r\n images, browsing galleries, and generating new images with Gemini and OpenAI     \r\n image models.\r\n\r\n It includes an on-device prompt workflow, a browser-based WebUI on \r\n port 8080, remote capture, day-grouped galleries, per-image management tools,    \r\n and a custom preset workflow for testing and everyday use. \r\n\r\nTo access the WebUI   \r\n from a PC or phone on the same network, open a browser and go to                 \r\n http://<device-ip>:8080, replacing <device-ip> with the CardputerZero’s local IP \r\n address. Found in IP PANEL.\r\n\r\nTo use: Use capture to take photo and press Y to generate using preset artist prompts. Or you can select an image from any gallery, type what you would like to edit, it will use the preset prompt with your additional edit. You can alternatively use your browser on your phone or PC to upload and edit photos from either the PC or the CardputerZero.",
   "categories": [
     "AI",
     "Creative & Office"
@@ -23,9 +23,11 @@
     "github": "Coreymillia"
   },
   "screenshots": [
-    "screenshots/screenshot-0.png"
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
   ],
   "icon": "dalicam_icon.png",
   "published_at": "2026-11-23T08:44:38+00:00",
-  "updated_at": "2026-11-23T08:44:38+00:00"
+  "updated_at": "2026-12-07T20:37:54+00:00"
 }
