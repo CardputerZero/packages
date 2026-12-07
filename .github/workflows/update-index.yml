@@ -175,12 +175,30 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
-      # Upload early, so artifact metadata can propagate during the OSS sync.
+      # Publish the package index before requesting the canonical store registry.
       - name: Upload Pages artifact
         id: pages-upload
         uses: actions/upload-pages-artifact@v3
         with:
           path: public
+
+      - name: Wait for the Pages artifact to become visible
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PAGES_ARTIFACT_ID: ${{ steps.pages-upload.outputs.artifact_id }}
+        run: python3 .github/scripts/wait_pages_artifact.py
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Trigger registry update on cardputerzero.github.io
+        uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.DISPATCH_TOKEN }}
+          repository: CardputerZero/cardputerzero.github.io
+          event-type: packages-updated
+          client-payload: '{"packages_sha":"${{ steps.snapshot.outputs.sha }}","index_sha256":"${{ steps.package-index.outputs.sha256 }}","deployment_id":"${{ github.run_id }}-${{ github.run_attempt }}"}'
 
       - name: Stage OSS tree (China mirror serves .deb locally with relative paths)
         if: ${{ vars.PACKAGES_OSS_SYNC_ENABLED == 'true' || inputs.sync_oss == true || steps.snapshot.outputs.withdrawals == 'true' }}
@@ -246,6 +264,20 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-oss-verified-v1-
 
+      - name: Wait for canonical registry from the exact package snapshot
+        if: ${{ vars.PACKAGES_OSS_SYNC_ENABLED == 'true' || inputs.sync_oss == true || steps.snapshot.outputs.withdrawals == 'true' }}
+        timeout-minutes: 8
+        env:
+          PACKAGES_SHA: ${{ steps.snapshot.outputs.sha }}
+          INDEX_SHA256: ${{ steps.package-index.outputs.sha256 }}
+          DEPLOYMENT_ID: ${{ github.run_id }}-${{ github.run_attempt }}
+        run: |
+          python3 oss/wait-canonical-registry.py \
+            --packages-sha "$PACKAGES_SHA" \
+            --index-sha256 "$INDEX_SHA256" \
+            --deployment-id "$DEPLOYMENT_ID" \
+            --out /tmp/canonical-registry.json
+
       - name: Sync APT repository to Aliyun OSS
         if: ${{ vars.PACKAGES_OSS_SYNC_ENABLED == 'true' || inputs.sync_oss == true || steps.snapshot.outputs.withdrawals == 'true' }}
         timeout-minutes: 6
@@ -257,6 +289,7 @@ jobs:
           OSS_PREFIX: ${{ inputs.oss_prefix || vars.PACKAGES_OSS_PREFIX || 'packages' }}
           OSS_PUBLIC_BASE_URL: ${{ vars.PACKAGES_OSS_PUBLIC_BASE_URL }}
           OSS_SYNC_STATE: .cache/oss-verified/state.json
+          OSS_CANONICAL_REGISTRY: /tmp/canonical-registry.json
         run: oss/sync-apt-repo.sh
 
       - name: Save verified OSS object identities
@@ -267,30 +300,8 @@ jobs:
           path: .cache/oss-verified
           key: ${{ runner.os }}-oss-verified-v1-${{ github.run_id }}-${{ github.run_attempt }}
 
-      - name: Wait for the Pages artifact to become visible
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PAGES_ARTIFACT_ID: ${{ steps.pages-upload.outputs.artifact_id }}
-        run: python3 .github/scripts/wait_pages_artifact.py
-
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
-
-  notify-registry:
-    needs: build-and-deploy
-    runs-on: ubuntu-latest
-    steps:
-      - name: Trigger registry update on cardputerzero.github.io
-        uses: peter-evans/repository-dispatch@v3
-        with:
-          token: ${{ secrets.DISPATCH_TOKEN }}
-          repository: CardputerZero/cardputerzero.github.io
-          event-type: packages-updated
-          client-payload: '{"packages_sha":"${{ needs.build-and-deploy.outputs.sha }}","index_sha256":"${{ needs.build-and-deploy.outputs.index_sha256 }}"}'
-
   complete-withdrawals:
-    needs: [build-and-deploy, notify-registry]
+    needs: build-and-deploy
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
