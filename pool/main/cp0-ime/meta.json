@@ -1,0 +1,38 @@
+{
+  "title": "JP Terminal",
+  "summary": "Japanese input (Romaji + Anthy) for CardputerZero LCD terminal",
+  "categories": [
+    "System Tools",
+    "Development"
+  ],
+  "screenshots": [
+    "screenshots/01_japanese_input.png",
+    "screenshots/02_conversion.png"
+  ],
+  "description": "JP Terminal (cp0-ime) is a lightweight, zero-dependency Rust PTY front-end processor that brings Romaji-to-Kana/Kanji Japanese input directly to CardputerZero's built-in 1.9-inch LCD terminal without needing HDMI or a desktop session.\n\nIt renders compact inline mode badges ([あ] / [ア]), preedit text, and Anthy conversion candidates right at the cursor, leaving all 10 visible rows usable.\n\nCONTROLS\nCtrl+J - Toggle Japanese input ON/OFF\nCtrl+K - Switch Hiragana / Katakana\nSpace - Start conversion / Next candidate\nUp / Down (Ctrl+P / Ctrl+N) - Previous / Next candidate\nLeft / Right (Fn+Z / Fn+C or Ctrl+B / Ctrl+F) - Move segment\nTab / > / < - Expand / Shrink active segment\nEnter - Commit text\nEsc / Ctrl+G - Cancel",
+  "locales": {
+    "ja": {
+      "title": "日本語ターミナル (cp0-ime)",
+      "summary": "内蔵LCDターミナルで使える軽量Rust製日本語入力(Anthy対応)"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/lafine1211/cp0-ime",
+  "icon": "cp0-ime_256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "JPIM",
+  "author": {
+    "github": "lafine1211",
+    "display_name": "lafine1211"
+  },
+  "published_at": "2026-12-07T03:09:28+00:00",
+  "updated_at": "2026-12-07T03:09:28+00:00"
+}

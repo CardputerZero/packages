@@ -1,0 +1,11 @@
+{
+  "filename": "cp0-ime_0.1.0_arm64.deb",
+  "url": "https://github.com/lafine1211/packages/releases/download/czdev-buffer/cp0-ime_0.1.0_arm64.deb",
+  "sha256": "3a5df8e80d30ba645bb942e7acae740a4dba1972bc947dcb19aff93b52227338",
+  "size": 128888,
+  "package": "cp0-ime",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "lafine1211",
+  "uploader_email": "lafine1211@users.noreply.github.com"
+}
