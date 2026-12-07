@@ -1,0 +1,32 @@
+{
+  "title": "AdvancePainterCZ",
+  "summary": "A lightweight image painter for Cardputer Zero",
+  "description": "# AdvancePainter\r\n\r\n**A lightweight  bitmap editor for Cardputer Zero.**\r\n\r\nAdvancePainter is a simple yet powerful drawing application designed for the M5Stack Cardputer Zero. It provides an easy way to create pixel art, edit images, and draw directly on your device.\r\n\r\nThe application features a collection of drawing tools, a color palette, customizable canvas sizes, and image loading capabilities.\r\n\r\n## Features\r\n\r\n- **Image Support** – Open PNG and BMP images.\r\n- **Drawing Tools** – Pencil, eraser, line, rectangle, circle, triangle, and fill bucket.\r\n- **Outline Tool** – Create borders around connected areas.\r\n- **Color Palette** – Choose from 16 built-in colors.\r\n- **Custom Canvas** – Create canvases with predefined or custom dimensions.\r\n- **Zoom Controls** – Multiple zoom levels for precise pixel editing.\r\n- **Adjustable Brush** – Change brush size while drawing.\r\n- **Undo System** – Undo previous drawing operations.\r\n- **Shape Filling** – Draw filled or outlined shapes.\r\n- **File Management** – Open and save your artwork.\r\n\r\n\r\n\r\n| Key | Action |\r\n|---|---|\r\n| F / X | Move Up / Down |\r\n| Z / C | Move Left / Right |\r\n| SPACE / ENTER | Draw / Select |\r\n| TAB | Switch between canvas, colors and tools |\r\n| ESC | Open menus |\r\n| P | Toggle pen mode |\r\n| B | Change brush size |\r\n| G | Toggle shape filling |\r\n| S | Save |\r\n| U | Undo |\r\n| H | Help |\r\n\r\n\r\n## Built With\r\n\r\n- C++\r\n- raylib\r\n- Cardputer Zero SDK\r\n\r\n## License\r\nMIT\r\n\r\nSee the repository license for usage and distribution terms.",
+  "categories": [
+    "System Tools",
+    "Media"
+  ],
+  "license": "MIT",
+  "share_code": "ADPA",
+  "source_repo": "https://github.com/bomberman30/AdvancePainter-For-Cardpuer-Zero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Bomberman30",
+    "github": "bomberman30"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png"
+  ],
+  "icon": "advancepaintercz_icon.png",
+  "published_at": "2026-12-04T09:08:26+00:00",
+  "updated_at": "2026-12-04T09:08:26+00:00"
+}
