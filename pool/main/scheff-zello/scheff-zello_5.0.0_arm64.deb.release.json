@@ -1,0 +1,11 @@
+{
+  "filename": "scheff-zello_5.0.0_arm64.deb",
+  "url": "https://github.com/oumike/packages/releases/download/czdev-buffer/scheff-zello_5.0.0_arm64.deb",
+  "sha256": "95046fe1af744e23d5d22d3988854422c38a31c1743ce0ddcea0016d8f861f47",
+  "size": 658450,
+  "package": "scheff-zello",
+  "version": "5.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "oumike",
+  "uploader_email": "michael.cojocari@gmail.com"
+}
