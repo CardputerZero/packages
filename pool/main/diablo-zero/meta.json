@@ -1,32 +1,32 @@
 {
-  "title": "Diablo Zero",
-  "summary": "Diablo on the Cardputer Zero panel, at exactly half scale",
-  "categories": [
-    "Games"
-  ],
-  "screenshots": [
-    "screenshots/town.png",
-    "screenshots/inventory.png",
-    "screenshots/menu.png"
-  ],
-  "description": "DevilutionX on the Cardputer Zero's 320x170 panel. The game draws 640x340, exactly half the panel, so the pixels are sharp and the text reads. The bottom bar is one row: health, the belt and mana.\n\n**Game data is not included.** Copy DIABDAT.MPQ from a retail, GOG or Steam Diablo to ~/Games/Diablo, or the free shareware spawn.mpq. Over SSH: `scp DIABDAT.MPQ <user>@<device>:Games/Diablo/`. The app shows a notice and stops if the file is missing.\n\nA mouse is needed: plug one into the USB-A port, or pair it in Settings > Bluetooth. On the first start allow Direct keyboard, so the game reads the keys and the mouse.\n\nSource: https://github.com/jmas/diablo-zero",
-  "license": "LicenseRef-Sustainable-Use-1.0",
-  "source_repo": "https://github.com/jmas/diablo-zero",
-  "icon": "diablo-256.png",
-  "permissions": {
-    "camera": false,
-    "microphone": false,
-    "imu": false,
-    "network": false,
-    "additional_hardware": false,
-    "background_service": false,
-    "external_display": false
-  },
-  "share_code": "D1Z0",
-  "author": {
-    "display_name": "jmas",
-    "github": "jmas"
-  },
-  "published_at": "2026-12-07T15:35:08+00:00",
-  "updated_at": "2026-12-07T15:35:08+00:00"
+ "title": "Diablo Zero",
+ "summary": "Diablo on the Cardputer Zero panel, at exactly half scale",
+ "categories": [
+  "Games"
+ ],
+ "screenshots": [
+  "screenshots/town.png",
+  "screenshots/inventory.png",
+  "screenshots/menu.png"
+ ],
+ "description": "DevilutionX on the Cardputer Zero's 320x170 panel, drawn at exactly half scale so the text reads. Health, the belt and mana sit in one row at the bottom; the keys open every panel.\n\n**Game data is not included.** Put DIABDAT.MPQ (retail, GOG or Steam) or the free shareware spawn.mpq in ~/Games/Diablo. Over SSH: `scp DIABDAT.MPQ <user>@<device>:Games/Diablo/`.\n\nA mouse is needed: USB-A, or Bluetooth in Settings. On the first start allow Direct keyboard.\n\nSource: https://github.com/jmas/diablo-zero",
+ "license": "LicenseRef-Sustainable-Use-1.0",
+ "source_repo": "https://github.com/jmas/diablo-zero",
+ "icon": "diablo-256.png",
+ "permissions": {
+  "camera": false,
+  "microphone": false,
+  "imu": false,
+  "network": false,
+  "additional_hardware": false,
+  "background_service": false,
+  "external_display": false
+ },
+ "share_code": "D1Z0",
+ "author": {
+  "display_name": "jmas",
+  "github": "jmas"
+ },
+ "published_at": "2026-12-07T15:35:08+00:00",
+ "updated_at": "2026-12-07T15:35:08+00:00"
 }
