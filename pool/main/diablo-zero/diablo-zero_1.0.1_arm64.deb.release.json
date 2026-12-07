@@ -1,0 +1,11 @@
+{
+  "filename": "diablo-zero_1.0.1_arm64.deb",
+  "url": "https://github.com/jmas/packages/releases/download/czdev-buffer/diablo-zero_1.0.1_arm64.deb",
+  "sha256": "f31a234fd1491704d5df969ee2b785c9dbfc1f75d39abcdcf8cf68c097bf8de9",
+  "size": 6381180,
+  "package": "diablo-zero",
+  "version": "1.0.1",
+  "architecture": "arm64",
+  "uploaded_by": "jmas",
+  "uploader_email": "jmas@users.noreply.github.com"
+}
