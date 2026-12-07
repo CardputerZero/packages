@@ -1,0 +1,11 @@
+{
+  "filename": "hl-zero_1.0.5_arm64.deb",
+  "url": "https://github.com/jmas/packages/releases/download/czdev-buffer/hl-zero_1.0.5_arm64.deb",
+  "sha256": "1511b805600df8d690ce13a750081a2bed728459df285c8577bbefa3ff3a273f",
+  "size": 11622844,
+  "package": "hl-zero",
+  "version": "1.0.5",
+  "architecture": "arm64",
+  "uploaded_by": "jmas",
+  "uploader_email": "jmas@users.noreply.github.com"
+}
