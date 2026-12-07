@@ -1,0 +1,49 @@
+{
+  "title": "ZeroFlipper",
+  "summary": "A pinball with six tables, from synthwave to a rock concert",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/multiball.png",
+    "screenshots/odyssey.png",
+    "screenshots/arcade.png",
+    "screenshots/club.png",
+    "screenshots/legends.png",
+    "screenshots/stage.png"
+  ],
+  "description": "A pinball for the CardputerZero with six tables. Zero Stage, a concert: two loudspeakers that thump on the beat, a roaming follow spot and a crowd to work up until it calls for an encore. Zero Legends, a forest at night: light the standing stones to wake the dragon, dodge its fire and win its hoard. Zero Club, an Art Deco jazz room: a turning record that drags the ball, a piano keyboard and a jam session at the bar. Zero Arcade, in big pixels: a wall of bricks to break level after level, warp pipes and a mystery slot. Zero Odyssey, an original space opera in three acts: a squadron to shoot down, hyperspace jumps, a fortress with turning shields and a multiball finale. Neon, in synthwave dress: a 320x600 table followed by the camera, three flippers, a plunger, three pop bumpers, slingshots, a spinner, a saucer and its three ball multiball, Z-E-R-O lamps with a skill shot, drop targets, a kickback, combos, nudge and tilt. On the Cardputers that have a motion sensor, a knock on the device nudges the table; the others use the keys. Music written on the device by the engine of ZeroAIComposer, synthesised effects. French, English, Japanese and Simplified Chinese (F2).",
+  "locales": {
+    "fr": {
+      "title": "ZeroFlipper",
+      "summary": "Un flipper à six tables, du synthwave au concert"
+    },
+    "ja": {
+      "title": "ZeroFlipper",
+      "summary": "シンセウェーブからライブまで、六台のピンボール"
+    },
+    "zh": {
+      "title": "ZeroFlipper",
+      "summary": "从合成器浪潮到摇滚现场，六张弹珠台"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/sukoshi1507/zeroflipper",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": true,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZFLP",
+  "author": {
+    "github": "sukoshi1507",
+    "display_name": "sukoshi1507"
+  },
+  "published_at": "2026-12-07T20:20:33+00:00",
+  "updated_at": "2026-12-07T20:20:33+00:00"
+}
