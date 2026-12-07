@@ -424,6 +424,28 @@ class SyncTests(unittest.TestCase):
                            check=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
             self.write(f"pool/main/{package}/meta.json",
                        json.dumps({"title": package, "region": {"CN": allowed}}).encode())
+        apps = []
+        for package in ("example", "blocked"):
+            data = (self.source / f"pool/main/{package}/{package}_1.0_arm64.deb").read_bytes()
+            apps.append({
+                "uuid": f"stable-{package}",
+                "version": "1.0",
+                "published_at": "2026-01-01T00:00:00Z",
+                "updated_at": "2026-01-02T00:00:00Z",
+                "risk_flags": [],
+                "download": {
+                    "package": package, "url": "https://global.test/example.deb",
+                    "md5": hashlib.md5(data).hexdigest(),
+                    "sha256": hashlib.sha256(data).hexdigest(), "size": len(data),
+                },
+                "icon": "", "screenshots": [],
+                "assets": {"icon": "", "screenshots": []},
+            })
+        canonical = self.root / "canonical.json"
+        canonical.write_text(json.dumps({
+            "schema_version": 2, "registry_id": "cardputerzero-appstore", "apps": apps,
+        }))
+        self.env["OSS_CANONICAL_REGISTRY"] = str(canonical)
         self.run_sync()
         self.assertTrue((self.source / "pool/main/blocked/meta.json").is_file())
         self.assertFalse(any("/blocked/" in key for key in self.server.objects))
@@ -432,6 +454,8 @@ class SyncTests(unittest.TestCase):
         self.assertNotIn(b"Package: blocked", packages)
         registry = json.loads(self.server.objects["packages/cn/registry.json"])
         self.assertEqual([app["download"]["package"] for app in registry["apps"]], ["example"])
+        self.assertEqual(registry["apps"][0]["uuid"], "stable-example")
+        self.assertEqual(registry["apps"][0]["published_at"], apps[0]["published_at"])
 
 
 if __name__ == "__main__":

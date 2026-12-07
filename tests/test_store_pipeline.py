@@ -365,6 +365,23 @@ class WithdrawalTests(unittest.TestCase):
             cleanup.verify_registries(data, ['https://global.test', 'https://cn.test'], attempts=1)
 
 
+    def test_registry_verification_rejects_metadata_drift_but_allows_urls(self):
+        data = {'withdrawn': [], 'active': [{'package': 'sample', 'version': '1.0'}]}
+        sample = {'uuid': 'stable', 'version': '1.0', 'published_at': 'date',
+                  'risk_flags': [], 'download': {'package': 'sample', 'url': 'https://global.test/deb'}}
+        mirror = {**sample, 'download': {'package': 'sample', 'url': 'https://cn.test/deb'}}
+        def response(app):
+            return Response(json.dumps({'apps': [app]}).encode())
+        with patch.object(cleanup.urllib.request, 'urlopen',
+                          side_effect=[response(sample), response(mirror)]):
+            cleanup.verify_registries(data, ['https://global.test', 'https://cn.test'], attempts=1)
+        mirror['published_at'] = 'incorrect'
+        with patch.object(cleanup.urllib.request, 'urlopen',
+                          side_effect=[response(sample), response(mirror)]), \
+             self.assertRaisesRegex(ValueError, 'did not complete'):
+            cleanup.verify_registries(data, ['https://global.test', 'https://cn.test'], attempts=1)
+
+
 class ManifestDiffTests(unittest.TestCase):
     workflow = (ROOT / '.github/scripts/validate-package-pr.sh').read_text()
 
@@ -558,7 +575,12 @@ class OssSyncTests(unittest.TestCase):
             state.write_text(json.dumps(objects))
         '''))
         executable.chmod(0o755)
+        canonical = root / 'canonical.json'
+        canonical.write_text(json.dumps({
+            'schema_version': 2, 'registry_id': 'cardputerzero-appstore', 'apps': [],
+        }))
         env = {**os.environ, 'PATH': str(root) + os.pathsep + os.environ['PATH'],
+               'OSS_CANONICAL_REGISTRY': str(canonical),
                'OSS_SYNC_ENABLED': 'true', 'OSS_BUCKET': 'bucket', 'OSS_PREFIX': 'packages',
                'OSS_PUBLIC_DIR': str(public), 'OSS_ENDPOINT': 'oss-cn-shenzhen.aliyuncs.com',
                'FAKE_LOG': str(root / 'commands.jsonl'), 'FAKE_STATE': str(state),

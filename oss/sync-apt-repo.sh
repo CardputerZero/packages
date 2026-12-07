@@ -133,13 +133,13 @@ PY
   if [[ -n "$prefix" ]]; then
     registry_base_url="${registry_base_url}/${prefix}"
   fi
+  canonical_registry="${OSS_CANONICAL_REGISTRY:?OSS_CANONICAL_REGISTRY is required for China sync}"
   python3 "$script_dir/generate-registry.py" \
+    --canonical "$canonical_registry" \
+    --excluded "$blocked_file" \
     --packages "$sync_dir/dists/stable/main/binary-arm64/Packages" \
-    --pool-root "$sync_dir/pool/main" \
     --base-url "$registry_base_url" \
-    --out "$sync_dir/cn" \
-    --region CN \
-    --registry-id cardputerzero-appstore-cn
+    --out "$sync_dir/cn"
   echo "Generated CN registry: ${registry_base_url}/cn/registry.json"
 fi
 
