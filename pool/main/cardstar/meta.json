@@ -9,7 +9,7 @@
     "screenshots/setup.png",
     "screenshots/connection-failed.png"
   ],
-  "description": "Connect to your own AllStar node over IAX2. Needs an IAX2 login on a server you are allowed to use. The secret is stored as plain text in a private file. Stop transmitting and quit with q: holding Esc/Home force-quits and can leave the node transmitting until the server times out. A valid amateur radio license is required to transmit. Not affiliated with AllStarLink.",
+  "description": "Connect to your own AllStar node over IAX2. Needs an IAX2 login on a server you are allowed to use, or a private node on an Ampersand hub (logs in by node number, no secret; off by default). Optional 16 kHz audio (slin16, off by default) with ulaw as fallback; the main screen shows your link's codec. Existing setups keep working unchanged. The secret is stored as plain text in a private file. Stop transmitting and quit with q: holding Esc/Home force-quits and can leave the node transmitting until the server times out. A valid amateur radio license is required to transmit. Not affiliated with AllStarLink.",
   "license": "GPL-2.0-only",
   "source_repo": "https://github.com/hammwl55-creator/cardstar",
   "icon": "icon_256.png",
@@ -28,5 +28,5 @@
     "github": "hammwl55-creator"
   },
   "published_at": "2026-11-26T04:35:24+00:00",
-  "updated_at": "2026-11-27T23:56:19+00:00"
+  "updated_at": "2026-12-07T04:40:04+00:00"
 }
