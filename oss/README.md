@@ -28,12 +28,20 @@ AppStore registry for the China region at:
 https://cardputer-zero-repo.oss-cn-shenzhen.aliyuncs.com/packages/cn/registry.json
 ```
 
-The CN registry is generated from the OSS sync tree, so it can differ from the
-default registry published at:
+The CN registry is projected from the exact worldwide registry published at:
 
 ```text
 https://cardputerzero.github.io/generated/registry.json
 ```
+
+The deployment publishes the package index, triggers the worldwide registry sync,
+and waits for the matching source marker (package commit, index checksum and
+deployment ID). Only then does it mirror the canonical registry, replacing
+resource URLs and removing packages excluded from CN. All other app metadata,
+including UUIDs, timestamps and risk flags, is preserved. A mismatched or missing
+canonical registry stops the CN sync before publishing any new catalog.
+When running the sync script directly for CN, set `OSS_CANONICAL_REGISTRY` to
+the verified canonical registry file corresponding to the local package index.
 
 ## Incremental Uploads
 
