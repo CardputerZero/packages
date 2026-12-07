@@ -204,6 +204,24 @@ def release_cleanup(data, dry_run=False):
                 subprocess.run(["gh", "api", "--method", "DELETE", f"repos/{repo}/releases/assets/{asset['id']}"], check=True)
 
 
+def registry_app_metadata(app):
+    """Exclude only distribution URLs from the cross-region comparison."""
+    normalized = dict(app)
+    for key in ("icon", "screenshots"):
+        if key in normalized:
+            normalized[key] = len(normalized[key]) if key == "screenshots" else bool(normalized[key])
+    if isinstance(normalized.get("assets"), dict):
+        assets = dict(normalized["assets"])
+        if "icon" in assets:
+            assets["icon"] = bool(assets["icon"])
+        if "screenshots" in assets:
+            assets["screenshots"] = len(assets["screenshots"])
+        normalized["assets"] = assets
+    if isinstance(normalized.get("download"), dict):
+        normalized["download"] = {k: v for k, v in normalized["download"].items() if k != "url"}
+    return normalized
+
+
 def verify_registries(data, urls, attempts=20, max_wait=180, interval=10):
     withdrawn = {(m["package"], m["version"]) for m in data["withdrawn"]}
     active = {(m["package"], m["version"]) for m in data["active"]}
@@ -212,6 +230,7 @@ def verify_registries(data, urls, attempts=20, max_wait=180, interval=10):
     deadline = time.monotonic() + max_wait
     for attempt in range(attempts):
         errors = []
+        global_apps = {}
         for position, url in enumerate(urls):
             try:
                 remaining_time = deadline - time.monotonic()
@@ -224,7 +243,19 @@ def verify_registries(data, urls, attempts=20, max_wait=180, interval=10):
                     registry = json.load(response)
                 if not isinstance(registry.get("apps"), list):
                     raise ValueError("invalid registry schema")
-                versions = {(a.get("download", {}).get("package"), a.get("version")) for a in registry["apps"]}
+                apps = {a["download"]["package"]: a for a in registry["apps"]}
+                if len(apps) != len(registry["apps"]):
+                    raise ValueError("duplicate package in registry")
+                versions = {(p, a.get("version")) for p, a in apps.items()}
+                if position == 0:
+                    global_apps = apps
+                else:
+                    mismatched = [
+                        p for p in sorted(apps.keys() & global_apps.keys())
+                        if registry_app_metadata(apps[p]) != registry_app_metadata(global_apps[p])
+                    ]
+                    if mismatched:
+                        errors.append(f"{url}: canonical application metadata mismatch: {mismatched}")
                 remaining = versions & withdrawn
                 if remaining:
                     errors.append(f"{url}: withdrawn versions still listed: {sorted(remaining)}")
@@ -235,10 +266,10 @@ def verify_registries(data, urls, attempts=20, max_wait=180, interval=10):
                 unexpected = versions - expected
                 if unexpected:
                     errors.append(f"{url}: unexpected versions: {sorted(unexpected)}")
-            except (OSError, ValueError, AttributeError, TypeError) as exc:
+            except (OSError, ValueError, AttributeError, TypeError, KeyError) as exc:
                 errors.append(f"{url}: {exc}")
         if not errors:
-            print("Both store registries exclude withdrawn versions and contain replacements")
+            print("Both store registries contain expected versions and matching application metadata")
             return
         print(f"Registry verification attempt {attempt + 1}: " + "; ".join(errors), flush=True)
         remaining_time = deadline - time.monotonic()
