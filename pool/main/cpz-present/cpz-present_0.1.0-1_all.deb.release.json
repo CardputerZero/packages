@@ -1,0 +1,11 @@
+{
+  "filename": "cpz-present_0.1.0-1_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/ShuichiOnishi-c6f38c47-edd0-4f25-a06c-e6148860b5c0__cpz-present_0.1.0-1_all.deb",
+  "sha256": "92fdd4c3c698592d0ebd1c78947986e5891a09ab22be529fe5a2e440e57be869",
+  "size": 24704,
+  "package": "cpz-present",
+  "version": "0.1.0-1",
+  "architecture": "all",
+  "uploaded_by": "ShuichiOnishi",
+  "uploader_email": "shuichionishi@users.noreply.github.com"
+}

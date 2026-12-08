@@ -1,0 +1,34 @@
+{
+  "title": "HDMI Presenter",
+  "summary": "Present PDF/PPTX slides on HDMI, with presenter view, notes and zoom.",
+  "description": "Turn your CardputerZero into a pocket presentation remote. Put PDF or PowerPoint (PPTX) files in ~/Documents, pick one, and the slides go full screen on an HDMI display while the built-in LCD shows a presenter view.\r\n\r\nFEATURES\r\n- Full-screen slides on HDMI (up to 1920x1080), hot-plug aware\r\n- Presenter view on the LCD: current and next slide, elapsed time, clock, speaker notes\r\n- PPTX support via LibreOffice (converted once, then cached); speaker notes are read from the PPTX\r\n- Zoom up to 4x and pan around the slide\r\n- Black / white screen, jump to any page by number\r\n- Mouse support (USB/Bluetooth): red laser pointer, click to advance, wheel to zoom, drag to pan\r\n- USB presentation clickers (PageUp/PageDown) work out of the box\r\n\r\nCONTROLS\r\nLeft/Right, Space, Enter - previous / next slide\r\nnumber + Enter - go to page\r\nI / O - zoom in / out (arrows pan while zoomed)\r\nB / W - black / white screen\r\nTab - speaker notes on the LCD (J/K scroll)\r\nT - reset timer\r\nEsc - back to actual size / file list / quit\r\nfn+H - help\r\n\r\nPPTX files need LibreOffice (sudo apt install libreoffice-impress). PDF works out of the box.",
+  "categories": [
+    "Creative & Office",
+    "Media"
+  ],
+  "license": "MIT",
+  "share_code": "PRES",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Shuichi ONISHI",
+    "github": "ShuichiOnishi"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
+  ],
+  "icon": "cpz-present_icon.png",
+  "published_at": "2026-12-08T02:34:37+00:00",
+  "updated_at": "2026-12-08T02:34:37+00:00"
+}
