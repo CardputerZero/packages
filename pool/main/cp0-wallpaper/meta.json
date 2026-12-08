@@ -7,7 +7,7 @@
   ],
   "license": "MIT",
   "share_code": "LKWP",
-  "source_repo": "https://github.com/Geekxboy/cp0-backgrounds",
+  "source_repo": "https://github.com/Geekxboy/cp0-wallpaper",
   "permissions": {
     "additional_hardware": false,
     "background_service": false,
@@ -28,5 +28,5 @@
   ],
   "icon": "cp0-wallpaper_icon.png",
   "published_at": "2026-11-29T07:11:58+00:00",
-  "updated_at": "2026-11-29T07:11:58+00:00"
+  "updated_at": "2026-12-08T07:48:21+00:00"
 }
