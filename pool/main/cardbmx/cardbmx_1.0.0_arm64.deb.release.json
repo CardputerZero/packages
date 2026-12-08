@@ -1,0 +1,11 @@
+{
+  "filename": "cardbmx_1.0.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Startera88-c3eabfe4-9c7d-48e2-a4c4-d0b8621c55b7__cardbmx_1.0.0_arm64.deb",
+  "sha256": "dc481d9ef1c6091cacf8f8200322fca54285bcef49b9b8c18bb4a695943b8a63",
+  "size": 97992,
+  "package": "cardbmx",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "Startera88",
+  "uploader_email": "startera88@users.noreply.github.com"
+}
