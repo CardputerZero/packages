@@ -23,9 +23,11 @@
     "github": "pondycrane"
   },
   "screenshots": [
-    "screenshots/screenshot-0.png"
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
   ],
   "icon": "tinyhermes_icon.png",
   "published_at": "2026-12-03T05:27:41+00:00",
-  "updated_at": "2026-12-03T05:27:41+00:00"
+  "updated_at": "2026-12-08T16:42:59+00:00"
 }
