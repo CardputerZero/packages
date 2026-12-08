@@ -1,0 +1,11 @@
+{
+  "filename": "pocketshelf_1.0.1-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/kowloonet-e5efa903-f9dc-48cd-a926-b632287f9f76__pocketshelf_1.0.1-rev1_arm64.deb",
+  "sha256": "8ec0a09e3190c02e6289d5d787731b8b080005f015f84dfa2e9f79209935d772",
+  "size": 1571450,
+  "package": "pocketshelf",
+  "version": "1.0.1-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "kowloonet",
+  "uploader_email": "kowloonet@users.noreply.github.com"
+}

@@ -1,7 +1,7 @@
 {
   "title": "PocketShelf",
   "summary": "A vertical Japanese e-book reader for Cardputer Zero.",
-  "description": "Read Aozora Bunko books in vertical Japanese layout with ruby text and illustrations. Import TXT books and illustrated book folders from Downloads, browse the table of contents, and pick up where you left off with bookmarks and automatic progress saving.",
+  "description": "Read Aozora Bunko books in vertical Japanese layout with ruby text and illustrations. Import TXT books and illustrated book folders from Downloads, browse the table of contents, and pick up where you left off with bookmarks and automatic progress saving.\r\nv1.0.1: Fixed an issue where the table of contents jumped to the wrong page.",
   "categories": [
     "Lifestyle"
   ],
@@ -28,5 +28,5 @@
   ],
   "icon": "pocketshelf_icon.png",
   "published_at": "2026-12-05T10:24:08+00:00",
-  "updated_at": "2026-12-05T10:24:08+00:00"
+  "updated_at": "2026-12-08T11:53:21+00:00"
 }
