@@ -1,0 +1,11 @@
+{
+  "filename": "meshterm_1.0.4-1_arm64.deb",
+  "url": "https://github.com/jpmartineau/packages/releases/download/czdev-buffer/meshterm_1.0.4-1_arm64.deb",
+  "sha256": "b1091ea7e17157e3f3a4b59c178142035432598660cc587e0b3abe00149eda57",
+  "size": 16111288,
+  "package": "meshterm",
+  "version": "1.0.4-1",
+  "architecture": "arm64",
+  "uploaded_by": "jpmartineau",
+  "uploader_email": "johnputer@meshterm.net"
+}
