@@ -1,0 +1,30 @@
+{
+  "title": "Power Off",
+  "summary": "Instant, zero-GUI software shutdown for the M5Stack Cardputer Zero.",
+  "description": "Power off safely from APPLaunch without terminal commands to prevent SD card corruption.",
+  "categories": [
+    "System Tools"
+  ],
+  "license": "MIT",
+  "share_code": "0OFF",
+  "source_repo": "https://github.com/Hyp0t3nu53/CP0-off",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Hyp0t3nu53",
+    "github": "Hyp0t3nu53"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png"
+  ],
+  "icon": "cp0-off_icon.png",
+  "published_at": "2026-12-08T04:00:22+00:00",
+  "updated_at": "2026-12-08T04:00:22+00:00"
+}
