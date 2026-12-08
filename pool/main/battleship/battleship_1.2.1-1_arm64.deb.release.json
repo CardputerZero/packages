@@ -1,0 +1,11 @@
+{
+  "filename": "battleship_1.2.1-1_arm64.deb",
+  "url": "https://github.com/yutacar/packages/releases/download/czdev-buffer/battleship_1.2.1-1_arm64.deb",
+  "sha256": "0a6a2b8fe8c659a51f1e135be810f63c8d72cc54105267606514144b7b15e82d",
+  "size": 1032634,
+  "package": "battleship",
+  "version": "1.2.1-1",
+  "architecture": "arm64",
+  "uploaded_by": "yutacar",
+  "uploader_email": "yutacar@users.noreply.github.com"
+}
