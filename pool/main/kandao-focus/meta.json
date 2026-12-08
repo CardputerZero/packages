@@ -1,0 +1,44 @@
+{
+  "title": "Kandao Focus",
+  "summary": "Kandao Focus PTZ gimbal camera controller for USB direct and LAN Focus Bridge.",
+  "description": "Native 320x170 LVGL 9.5 controller for Kandao Focus (USB 3283:1110) motorized gimbal cameras on CardputerZero. Supports both direct USB UVC Extension Unit (XU ID 2, GUID 2c49d16a-32b8-4485-3ea8-643a152362f2) + V4L2 video capture and LAN ESP32 Focus Bridge (WS-Discovery, REST API, MJPEG live preview, snapshots, video mode selection, UVC controls, USB software recovery, and bridge Wi-Fi setup). Safety-first PTZ movement enforces bounded speed (1-20), bounded duration (1-1000 ms), host deadline STOP cleanup, AI tracking protection, and emergency 4-way STOP. Controls: F/X/Z/C or arrows to pan/tilt, Space or 6 for emergency STOP, Enter/S or 5 to capture JPEG snapshots, T or 7 to toggle AI tracking, Q/E for speed, A/D for step duration, 4 Target to switch USB/LAN bridges, 8 More for camera settings and diagnostics, short Esc to go back, and hold Esc to exit. Localized in English, Simplified Chinese, and Japanese.",
+  "categories": [
+    "Hardware & IoT",
+    "Media"
+  ],
+  "license": "MIT",
+  "icon": "kandao-focus.png",
+  "screenshots": [
+    "screenshots/kandao-live-320x170.png",
+    "screenshots/kandao-targets-320x170.png",
+    "screenshots/kandao-settings-320x170.png",
+    "screenshots/kandao-video-320x170.png"
+  ],
+  "permissions": {
+    "camera": true,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "author": {
+    "display_name": "Zhu Zhe",
+    "github": "zhuzhe1983"
+  },
+  "source_repo": "https://github.com/zhuzhe1983/cp0-KandaoFocus",
+  "share_code": "KDFC",
+  "locales": {
+    "zh-CN": {
+      "title": "Kandao Focus",
+      "summary": "Kandao Focus 云台摄像头控制器，支持 USB 直连与局域网桥接实时预览和云台控制。",
+      "description": "面向 CardputerZero（320x170）的原生 LVGL 9.5 Kandao Focus（3283:1110）电动云台摄像头控制应用。同时支持 USB 直连（UVC 扩展单元 EP0 私有协议 + V4L2 实时视频）和 ESP32 Focus 网络桥接（WS-Discovery 局域网发现、REST API、MJPEG 实时预览、JPEG 拍照、分辨率/编码切换、UVC 画面参数、软件 USB 恢复和桥接 Wi-Fi 配网）。严格遵循安全云台协议：速度 1–20、时长 1–1000ms、主机定时显式 STOP、AI 跟踪保护及一键四向急停。按键：F/X/Z/C 或方向键移动云台，空格或 6 急停，Enter/S 或 5 拍照，T 或 7 切换 AI 跟踪，Q/E 调速，A/D 调步长，4 连接目标，8 更多设置，短按 Esc 返回，长按 Esc 退出。支持中/英/日三语。"
+    },
+    "ja": {
+      "title": "Kandao Focus",
+      "summary": "USB直結・LANブリッジ対応の Kandao Focus PTZ ジンバルカメラコントローラ。",
+      "description": "CardputerZero (320x170) 向けネイティブ LVGL 9.5 Kandao Focus (3283:1110) 電動ジンバルカメラ操作アプリ。USB直結（UVC XU制御＋V4L2映像）と ESP32 Focus LANブリッジ（WS-Discovery探索、MJPEGライブ表示、スナップショット、映像モード切替、画質調整、USB復帰、Wi-Fi設定）の両方に対応。安全な境界付きPTZ移動、AI追尾保護、緊急4方向STOPを備えます。"
+    }
+  }
+}
