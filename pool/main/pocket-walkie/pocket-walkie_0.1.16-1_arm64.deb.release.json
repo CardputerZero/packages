@@ -1,0 +1,11 @@
+{
+  "filename": "pocket-walkie_0.1.16-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/matbar87-c007a1fd-6ebf-4517-914c-ea309610ba81__pocket-walkie_0.1.16-1_arm64.deb",
+  "sha256": "d0d7f0b6ef6e44669ba39f9240a27df2f47b4d8ec48e69588f8c5bc41524a6d2",
+  "size": 20194606,
+  "package": "pocket-walkie",
+  "version": "0.1.16-1",
+  "architecture": "arm64",
+  "uploaded_by": "matbar87",
+  "uploader_email": "matbar87@users.noreply.github.com"
+}

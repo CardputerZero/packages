@@ -1,0 +1,33 @@
+{
+  "title": "Pocket Walkie by SpeakMic",
+  "summary": "Walkie-talkie for SpeakMic rooms: hold Space to talk, chat, make rooms",
+  "description": "Turn your CardputerZero into a pocket walkie-talkie.\r\n\r\nJoin a SpeakMic room by typing its code (or pick one of your recent rooms), hold Space to talk and release to listen. Only one person speaks at a time; you can queue for your turn, adjust the volume and see who is in the room.\r\n\r\n- Create your own room in a few keys and share its code or QR\r\n- Text chat in every room\r\n- Works with rooms made in the SpeakMic web app and on Android\r\n- English, Polish and Spanish\r\n- Arrows: F up, X down, Z left, C right. Hold Esc for 3 seconds to exit\r\n\r\nNeeds Wi-Fi. The app sends no account or device identifier.",
+  "categories": [
+    "Radio & Comms",
+    "Lifestyle"
+  ],
+  "license": "All Rights Reserved",
+  "share_code": "SMPW",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": true
+  },
+  "author": {
+    "display_name": "SpeakMic",
+    "github": "matbar87"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "pocket-walkie_icon.png",
+  "published_at": "2026-12-05T00:02:39+00:00",
+  "updated_at": "2026-12-05T00:02:39+00:00"
+}
