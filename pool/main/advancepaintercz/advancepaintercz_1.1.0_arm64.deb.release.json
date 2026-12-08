@@ -1,0 +1,11 @@
+{
+  "filename": "advancepaintercz_1.1.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/bomberman30-71a2c184-7ce3-44d3-8b31-cfe04ddb0b4d__advancepaintercz_1.1.0_arm64.deb",
+  "sha256": "07ecedc9f2bad1e5f207c8b5679d90adfec8663b0d0a619ae62d51af24fc0feb",
+  "size": 396516,
+  "package": "advancepaintercz",
+  "version": "1.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "bomberman30",
+  "uploader_email": "bomberman30@users.noreply.github.com"
+}
