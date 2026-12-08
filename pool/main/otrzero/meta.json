@@ -1,0 +1,34 @@
+{
+  "title": "OTRZero Radio",
+  "summary": "Old Time Radio Streamer with the ability to add your own direct stream URLs.",
+  "description": "Old-time radio streaming app for CardputerZero with station    \r\n browsing, playback controls, custom stream URLs, and a         \r\n vintage-style radio view.                                      \r\n                                                                \r\n Full description                                               \r\n                                                                \r\n OTRZero is a CardputerZero old-time radio streamer built as a  \r\n normal AppLaunch foreground app. It is designed to run         \r\n alongside other launcher apps and provide a simple, on-device  \r\n way to browse and play live old-time radio streams.            \r\n                                                                \r\n The app includes:                                              \r\n - a station list with built-in OTR stations                    \r\n - play / stop controls                                         \r\n - next / previous station navigation                           \r\n - volume control with on-screen feedback                       \r\n - mute support                                                 \r\n - a vintage-style alternate radio view                         \r\n - a settings menu for view and theme selection                 \r\n - several simple color themes                                  \r\n - a custom stream URL entry field for adding your own direct   \r\n   audio stream links                                           \r\n - a screensaver setting with timeout options                   \r\n - a manual screen-blank hotkey                                 \r\n                                                                \r\n OTRZero currently uses direct audio stream URLs and plays them \r\n through the device’s normal audio output.    \r\n                                                                \r\n The built-in station library focuses on old-time radio and     \r\n related spoken-word content, including comedy, mystery, drama, \r\n suspense, science fiction, horror, noir, police procedurals,   \r\n and classic radio selections. The app also supports adding     \r\n custom stations so users can extend the list as needed.        \r\n                                                                \r\n OTRZero is intentionally kept simple and practical for V1,     \r\n with the core goal of making classic radio streaming easy to   \r\n use directly from the CardputerZero launcher. Future ideas may \r\n include additional skins, Bluetooth-related features, more     \r\n station categories, better station management, and a WebUI,    \r\n but the current release is a complete and usable V1 app.",
+  "categories": [
+    "Radio & Comms",
+    "Media"
+  ],
+  "license": "MIT",
+  "share_code": "OTRZ",
+  "source_repo": "https://github.com/Coreymillia/OTRZero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "coreymillia",
+    "github": "Coreymillia"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "otrzero_icon.png",
+  "published_at": "2026-12-08T20:52:31+00:00",
+  "updated_at": "2026-12-08T20:52:31+00:00"
+}
