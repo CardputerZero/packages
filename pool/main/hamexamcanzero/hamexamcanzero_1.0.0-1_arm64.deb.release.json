@@ -1,0 +1,11 @@
+{
+  "filename": "hamexamcanzero_1.0.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/gregweir-ebc3834d-e983-41ec-a493-c8e3a6e7d81b__hamexamcanzero_1.0.0-1_arm64.deb",
+  "sha256": "355b7b863f104ed8eae5c08cc5b33ffa34550ef771c9bd7ebece6b90a8ebf24b",
+  "size": 962104,
+  "package": "hamexamcanzero",
+  "version": "1.0.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "gregweir",
+  "uploader_email": "gregweir@users.noreply.github.com"
+}
