@@ -1,0 +1,11 @@
+{
+  "filename": "kali-cyberdeck-installer_0.1.14-1_arm64.deb",
+  "url": "https://github.com/Lwrless/packages/releases/download/czdev-buffer/kali-cyberdeck-installer_0.1.14-1_arm64.deb",
+  "sha256": "da7fd52b5c50e2c9457e257761521da32a6edca1c8574b6825bd3ed232706de4",
+  "size": 62720,
+  "package": "kali-cyberdeck-installer",
+  "version": "0.1.14-1",
+  "architecture": "arm64",
+  "uploaded_by": "Lwrless",
+  "uploader_email": "Lwrless@users.noreply.github.com"
+}
