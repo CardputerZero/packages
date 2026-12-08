@@ -1,0 +1,35 @@
+{
+  "title": "HamExamUSZero",
+  "summary": "Practise U.S. Technician, General and Amateur Extra exams offline.",
+  "description": "Study for your U.S. amateur radio exam on the Cardputer Zero. Pick a topic, answer with the keyboard and see the result right away. HamExamUSZero includes the Technician, General and Amateur Extra NCVEC pools (1,431 questions and 14 figures). Practise with 35-question Technician or General exams, or a 50-question Extra exam, then see how you did by section. Bookmark questions to revisit and zoom into diagrams when you need a closer look. No internet, account or add-on hardware needed. Your bookmarks and latest practice results stay on your Zero.\r\n\r\nQuestion text and figures come from the public-domain NCVEC pools distributed by ARRL VEC and packaged by HamExamTrainer. Separate upstream attribution and licenses: https://github.com/gregweir/HamExamUSZero/blob/main/data/SOURCES.md .\r\n\r\nDeveloped for Tartanleaf.com by Greg Weir VA1GW.",
+  "categories": [
+    "Radio & Comms",
+    "Education"
+  ],
+  "license": "MIT",
+  "share_code": "HEUZ",
+  "source_repo": "https://github.com/gregweir/HamExamUSZero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Greg Weir VA1GW",
+    "github": "gregweir"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
+  ],
+  "icon": "hamexamuszero_icon.png",
+  "published_at": "2026-12-06T07:44:30+00:00",
+  "updated_at": "2026-12-06T07:44:30+00:00"
+}
