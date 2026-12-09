@@ -1,0 +1,42 @@
+{
+  "title": "SP-Scanner",
+  "summary": "SP-Scanner for Android: scan a USB-connected phone with ClamAV",
+  "categories": [
+    "Security",
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/1-menu.png",
+    "screenshots/2-how-to-connect.png",
+    "screenshots/3-scanning.png",
+    "screenshots/4-result.png",
+    "screenshots/5-device-info.png",
+    "screenshots/6-signatures.png"
+  ],
+  "description": "SP-Scanner for Android checks an Android phone connected by USB before you take it online. Some low-cost phones ship with malware preinstalled. Over adb (no root) it reads the apps and the core system files of the phone and scans them with the Android signatures of ClamAV, then lists firmware signed with test keys, special permissions (accessibility, notification access, device admin, installing other apps), apps installed outside the Play Store, and system apps with unfamiliar names.\n\nNothing is copied to the SD card: small files are streamed into ClamAV and large files are checked by hashes computed on the phone. Nothing is sent anywhere.\n\nMODES\nQuick - settings and permissions only\nUser apps only\nOne app - one app and its permissions\nDefault - user apps, unfamiliar system apps, core files\nDeep - everything in the system\n\nCONNECT\nSet the USB Switch on the left to Host, connect the phone to the left USB-A port, and allow USB debugging on the phone.\n\nA match means a known Android malware signature; no match does not prove the phone is safe.\n\nAndroid is a trademark of Google LLC.",
+  "locales": {
+    "ja": {
+      "title": "SP-Scanner",
+      "summary": "USB でつないだ Android を、ネットに出す前に ClamAV で調べる"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/lafine1211/sp-scanner",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "SPSC",
+  "author": {
+    "github": "lafine1211",
+    "display_name": "lafine1211"
+  },
+  "published_at": "2026-12-08T14:12:24+00:00",
+  "updated_at": "2026-12-08T14:12:24+00:00"
+}
