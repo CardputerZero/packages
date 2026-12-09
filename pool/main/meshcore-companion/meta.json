@@ -1,7 +1,7 @@
 {
   "title": "MeshCore for M5 CardputerZero",
   "summary": "MeshCore messaging with a background Companion that starts at boot",
-  "description": "MeshCore Companion runs in the background, even when the GUI is closed. The Full package installs the Companion service and the MeshCore interface. It starts Companion after installation and enables it at boot. Open MeshCore from AppLaunch to read and send messages.\r\n\r\nUse channels and direct messages, view saved conversations, and manage contacts. In Setup, you can start or stop Companion and separately choose whether it starts at boot.\r\n\r\nRequires a Cardputer Zero with a CAP LoRa-1262. For first-time radio setup, connect the official MeshCore mobile app to Companion over Bluetooth and configure it for your local mesh.\r\n\r\nThis is an independent Linux port based on the upstream MeshCore Companion. For setup instructions and bug reports, see the project’s GitHub repository.",
+  "description": "On a fresh install, the package starts MeshCore Companion immediately and enables it at boot. Upgrades preserve the existing service and autostart settings. Companion runs in the background while the interface is closed. Open MeshCore from AppLaunch to read and send messages.\r\n\r\nWhat’s new in .7 (GUI 0.2.0)\r\n- Set up your radio on the Cardputer Zero with the new guided wizard.\r\n- Edit frequency, bandwidth, spreading factor, and coding rate directly in Manual setup.\r\n- Set the path hash length and Flood scope separately. Discover scopes from nearby repeaters or enter one manually.\r\n- Check GNSS status, share your position with a channel or contact, or include coordinates in a Flood or Zero-hop Advert. Location sharing requires confirmation.",
   "categories": [
     "Hardware & IoT",
     "Radio & Comms"
@@ -25,9 +25,11 @@
   "screenshots": [
     "screenshots/screenshot-0.png",
     "screenshots/screenshot-1.png",
-    "screenshots/screenshot-2.png"
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
   ],
   "icon": "meshcore-companion_icon.png",
   "published_at": "2026-12-06T18:10:09+00:00",
-  "updated_at": "2026-12-06T18:10:09+00:00"
+  "updated_at": "2026-12-09T19:07:53+00:00"
 }
