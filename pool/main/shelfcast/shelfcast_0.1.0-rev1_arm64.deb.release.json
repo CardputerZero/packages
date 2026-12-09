@@ -1,0 +1,11 @@
+{
+  "filename": "shelfcast_0.1.0-rev1_arm64.deb",
+  "url": "https://github.com/NaustudentX18/packages/releases/download/czdev-buffer/shelfcast_0.1.0-rev1_arm64.deb",
+  "sha256": "a4ef9ab597c5f4c6c5a84b44bcacebf67e018aa8d41f54a6832eb48b51e2723e",
+  "size": 2440672,
+  "package": "shelfcast",
+  "version": "0.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "NaustudentX18",
+  "uploader_email": "NaustudentX18@users.noreply.github.com"
+}
