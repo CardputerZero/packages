@@ -7,7 +7,7 @@
   "screenshots": [
     "screenshots/channels.png"
   ],
-  "description": "Streams live over-the-air TV and your recordings from a Tablo 4th Gen DVR (or a legacy Tablo on firmware 2.2.58 or newer) on your home network. Finds the Tablo automatically, needs no Tablo account login, and plays full-screen with sound. Not affiliated with or endorsed by Tablo/Nuvyyo. Settings (frame rate, decode size, audio/video sync) live in ~/.local/share/tablo-zero/tablo.conf.",
+  "description": "Streams live over-the-air TV and your recordings from a Tablo 4th Gen DVR (or a legacy Tablo on firmware 2.2.58 or newer) on your home network. Finds the Tablo automatically, needs no Tablo account to watch, and plays full-screen with sound. Live TV shows what's on now under each channel. With newer Tablo firmware the guide lives in Tablo's cloud: sign in once by running 'tablo-zero --signin' in the Terminal (your password is not saved). Not affiliated with or endorsed by Tablo/Nuvyyo. Settings (frame rate, decode size, audio/video sync) live in ~/.local/share/tablo-zero/tablo.conf.",
   "locales": {
     "zh-CN": {
       "title": "Tablo Zero",
@@ -36,5 +36,5 @@
     "display_name": "robmac21"
   },
   "published_at": "2026-11-29T03:51:31+00:00",
-  "updated_at": "2026-12-01T14:32:55+00:00"
+  "updated_at": "2026-12-09T21:14:39+00:00"
 }
