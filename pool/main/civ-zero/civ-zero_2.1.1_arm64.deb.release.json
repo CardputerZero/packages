@@ -1,0 +1,11 @@
+{
+  "filename": "civ-zero_2.1.1_arm64.deb",
+  "url": "https://github.com/ChiefFowks/packages/releases/download/czdev-buffer/civ-zero_2.1.1_arm64.deb",
+  "sha256": "d32a2212de036c8bfc8d8ec54239acad0fb5d7828fd03d41cc284c22e336523e",
+  "size": 279984,
+  "package": "civ-zero",
+  "version": "2.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "ChiefFowks",
+  "uploader_email": "ChiefFowks@users.noreply.github.com"
+}
