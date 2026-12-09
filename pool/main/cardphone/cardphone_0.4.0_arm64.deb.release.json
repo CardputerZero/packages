@@ -1,0 +1,11 @@
+{
+  "filename": "cardphone_0.4.0_arm64.deb",
+  "url": "https://github.com/marc-antoineduc/packages/releases/download/czdev-buffer/cardphone_0.4.0_arm64.deb",
+  "sha256": "79e4184432bc974a6a8e8417c2b7b2f933c42e1fcdcd3edb1fc86bd4efa5ce6a",
+  "size": 163664,
+  "package": "cardphone",
+  "version": "0.4.0",
+  "architecture": "arm64",
+  "uploaded_by": "marc-antoineduc",
+  "uploader_email": "marc-antoineduc@users.noreply.github.com"
+}
