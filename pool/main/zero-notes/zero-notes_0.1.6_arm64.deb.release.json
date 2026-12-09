@@ -1,0 +1,11 @@
+{
+  "filename": "zero-notes_0.1.6_arm64.deb",
+  "url": "https://github.com/zedward856-spec/packages/releases/download/czdev-buffer/zero-notes_0.1.6_arm64.deb",
+  "sha256": "c114cee8e57dd9aeb4e796e6104dcc350fa804a671d3828f0f7964e07ed7332a",
+  "size": 29129040,
+  "package": "zero-notes",
+  "version": "0.1.6",
+  "architecture": "arm64",
+  "uploaded_by": "zedward856-spec",
+  "uploader_email": "zedward856-spec@users.noreply.github.com"
+}
