@@ -1,0 +1,11 @@
+{
+  "filename": "cnrw_1.0.1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/nimadoji-ef39e07f-3c62-468a-a769-08a507dbda75__cnrw_1.0.1_arm64.deb",
+  "sha256": "d3a9fd27e3f65e09b3d11eeff31671ddf6c2cf6ac07c11e668b6bc22c406e644",
+  "size": 356972,
+  "package": "cnrw",
+  "version": "1.0.1",
+  "architecture": "arm64",
+  "uploaded_by": "nimadoji",
+  "uploader_email": "nimadoji@hotmail.com"
+}

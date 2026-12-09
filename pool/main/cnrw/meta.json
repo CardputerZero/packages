@@ -1,0 +1,31 @@
+{
+  "title": "cnrw 中文读写",
+  "summary": "点阵中文阅读与笔记，支持 TXT、EPUB、PDF",
+  "description": "读写（cnrw）是 Cardputer Zero 上的点阵阅读器和笔记，按TAB切换两种功能。\r\n书放在 ~/Books，笔记在 ~/Notes。\\n\\nTXT 与文字版 PDF 按屏幕重排；扫描版 PDF 和 EPUB 插图按页看图，可放大平移。文字版 PDF 会去掉排版硬回车。EPUB 可跳目录。支持书签、全文搜索、进度百分比和最近阅读。\r\n中文输入依赖软件商店里的拼音输入法（cardputer-pinyin / Pinyin Input），请先在商店安装后再使用 Ctrl+Space 切换中英文。\r\n组字时 Fn+Z/C 选字，Fn+F/X 翻候选。光标用 Fn+方向移动，Fn+L/M 翻页。PDF 依赖 poppler-utils（pdftotext / pdftoppm），安装包已声明该依赖。",
+  "categories": [
+    "Creative & Office"
+  ],
+  "license": "MIT",
+  "share_code": "CNRW",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "nimadoji",
+    "github": "nimadoji"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "cnrw_icon.png",
+  "published_at": "2026-12-07T09:57:07+00:00",
+  "updated_at": "2026-12-07T09:57:07+00:00"
+}
