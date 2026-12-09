@@ -1,0 +1,34 @@
+{
+  "title": "LeekSearch",
+  "summary": "Search breach data for leaked credentials, on the device.",
+  "categories": [
+    "Security"
+  ],
+  "screenshots": [
+    "screenshots/results.png",
+    "screenshots/prompt.png",
+    "screenshots/pinned.png",
+    "screenshots/masked.png",
+    "screenshots/offline.png"
+  ],
+  "description": "Search the ProxyNova COMB corpus over HTTPS, or a local .txt combo file fully offline, for a user, domain or email. Email on top, password beneath; hide passwords with one key. Pin hits so they stay on the home screen, copy a line, or export the whole set to a file.\n\nFor authorised testing and checking your own exposure.",
+  "license": "MIT",
+  "source_repo": "https://github.com/therezor/LeekSearchZero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "LEEK",
+  "author": {
+    "github": "therezor",
+    "display_name": "therezor"
+  },
+  "published_at": "2026-12-09T14:31:40+00:00",
+  "updated_at": "2026-12-09T14:31:40+00:00"
+}
