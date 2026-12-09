@@ -1,0 +1,11 @@
+{
+  "filename": "wake-zero_0.6.2_arm64.deb",
+  "url": "https://github.com/b8z-io/packages/releases/download/czdev-buffer/wake-zero_0.6.2_arm64.deb",
+  "sha256": "488b9d4e7e7f0435723fbb8998032594ed46b2ec3f7a713edae1c67b2d6d7d2a",
+  "size": 70406,
+  "package": "wake-zero",
+  "version": "0.6.2",
+  "architecture": "arm64",
+  "uploaded_by": "b8z-io",
+  "uploader_email": "b8z-io@users.noreply.github.com"
+}
