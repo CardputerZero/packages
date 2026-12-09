@@ -1,0 +1,11 @@
+{
+  "filename": "optic-retro_0.1.8_arm64.deb",
+  "url": "https://github.com/zedward856-spec/packages/releases/download/czdev-buffer/optic-retro_0.1.8_arm64.deb",
+  "sha256": "dd6417df802e4a7ed055d414a287775e51acadaa30fafad12f4f9a971c04671e",
+  "size": 359568,
+  "package": "optic-retro",
+  "version": "0.1.8",
+  "architecture": "arm64",
+  "uploaded_by": "zedward856-spec",
+  "uploader_email": "zedward856-spec@users.noreply.github.com"
+}
