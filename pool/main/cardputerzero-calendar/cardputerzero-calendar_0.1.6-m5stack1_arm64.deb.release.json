@@ -1,0 +1,11 @@
+{
+  "filename": "cardputerzero-calendar_0.1.6-m5stack1_arm64.deb",
+  "url": "https://github.com/zhuzhe1983/packages/releases/download/czdev-buffer/cardputerzero-calendar_0.1.6-m5stack1_arm64.deb",
+  "sha256": "bdd8894baebb87be21e0f441a29f7de25c40c3a1c618b50630e972ec25c56529",
+  "size": 721452,
+  "package": "cardputerzero-calendar",
+  "version": "0.1.6-m5stack1",
+  "architecture": "arm64",
+  "uploaded_by": "zhuzhe1983",
+  "uploader_email": "1917345+zhuzhe1983@users.noreply.github.com"
+}
