@@ -1,0 +1,59 @@
+{
+  "title": "Errant Map",
+  "summary": "Offline Protomaps tiles on your card, your position from the Cap LoRa-1262.",
+  "categories": [
+    "Hardware & IoT",
+    "Lifestyle"
+  ],
+  "screenshots": [
+    "screenshots/errant-map-light.png",
+    "screenshots/errant-map-dark.png",
+    "screenshots/errant-map-download.png"
+  ],
+  "description": "Vector maps from Protomaps PMTiles archives in ~/maps, drawn on the device -- downloaded on the device itself: a country or state, or the four map pieces around you -- with your position from the Cap LoRa-1262's GNSS receiver. Labels, a day and night palette that follows the sun, panning, full screen, and the receiver's detail. The last good fix is kept and shown before the next one. In seven languages, by LANG: English, Chinese, Japanese, Spanish, Portuguese, French and Italian. The map code is Errant Moving Map for M5Tab5's, built unchanged.",
+  "locales": {
+    "zh-CN": {
+      "title": "Errant Map",
+      "summary": "卡上的离线 Protomaps 地图，位置来自 Cap LoRa-1262。"
+    },
+    "ja": {
+      "title": "Errant Map",
+      "summary": "カード上のオフライン Protomaps 地図。位置は Cap LoRa-1262 から。"
+    },
+    "es": {
+      "title": "Errant Map",
+      "summary": "Mapas Protomaps sin conexión en tu tarjeta; tu posición, del Cap LoRa-1262."
+    },
+    "pt": {
+      "title": "Errant Map",
+      "summary": "Mapas Protomaps offline no seu cartão; sua posição, do Cap LoRa-1262."
+    },
+    "fr": {
+      "title": "Errant Map",
+      "summary": "Cartes Protomaps hors ligne sur ta carte ; ta position, du Cap LoRa-1262."
+    },
+    "it": {
+      "title": "Errant Map",
+      "summary": "Mappe Protomaps offline sulla scheda; la tua posizione, dal Cap LoRa-1262."
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Sudrien/errant-moving-map",
+  "icon": "errant.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ERRA",
+  "author": {
+    "github": "Sudrien",
+    "display_name": "Sudrien"
+  },
+  "published_at": "2026-12-09T17:56:19+00:00",
+  "updated_at": "2026-12-09T17:56:19+00:00"
+}
