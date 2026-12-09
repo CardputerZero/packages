@@ -110,13 +110,16 @@ class ExactSourceTests(unittest.TestCase):
             "deployment_id": "123-1",
             "registry_sha256": hashlib.sha256(body).hexdigest(),
         }
-        with patch.object(wait, "fetch", side_effect=[json.dumps(marker).encode(), body]):
+        with patch.object(wait, "fetch_head", return_value="a" * 40), \
+             patch.object(wait, "fetch", side_effect=[json.dumps(marker).encode(), body]):
             self.assertEqual(wait.get_registry("commit", "index", "123-1", time.monotonic() + 5), body)
-        with patch.object(wait, "fetch", return_value=json.dumps(marker).encode()) as mocked:
+        with patch.object(wait, "fetch_head", return_value="a" * 40), \
+             patch.object(wait, "fetch", return_value=json.dumps(marker).encode()) as mocked:
             with self.assertRaisesRegex(ValueError, "not yet"):
                 wait.get_registry("commit", "index", "123-2", time.monotonic() + 5)
             self.assertEqual(mocked.call_count, 1)
-        with patch.object(wait, "fetch", side_effect=[json.dumps(marker).encode(), b"wrong"]):
+        with patch.object(wait, "fetch_head", return_value="a" * 40), \
+             patch.object(wait, "fetch", side_effect=[json.dumps(marker).encode(), b"wrong"]):
             with self.assertRaisesRegex(ValueError, "do not match"):
                 wait.get_registry("commit", "index", "123-1", time.monotonic() + 5)
 
