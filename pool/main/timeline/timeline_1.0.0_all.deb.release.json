@@ -1,0 +1,11 @@
+{
+  "filename": "timeline_1.0.0_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/nimadoji-3fe39ceb-b852-4137-971e-18d4c74506be__timeline_1.0.0_all.deb",
+  "sha256": "aec50c66ef0cc7e1f955f7b3b8f38863f0a58d60ad15fe482f31a10ed4aeaccf",
+  "size": 1228022,
+  "package": "timeline",
+  "version": "1.0.0",
+  "architecture": "all",
+  "uploaded_by": "nimadoji",
+  "uploader_email": "nimadoji@users.noreply.github.com"
+}
