@@ -1,0 +1,11 @@
+{
+  "filename": "famidash-zero_1.0.0_arm64.deb",
+  "url": "https://github.com/jmas/packages/releases/download/czdev-buffer/famidash-zero_1.0.0_arm64.deb",
+  "sha256": "8f168303ddfdac017fe0cdbc72b1a0cae50c64b2b05f2d5ecbf8628edbc7958f",
+  "size": 801176,
+  "package": "famidash-zero",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "jmas",
+  "uploader_email": "jmas@users.noreply.github.com"
+}
