@@ -1,0 +1,11 @@
+{
+  "filename": "gainsec-gitm_0.2.2-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/J-GainSec-4524c3b5-9b02-4fd0-be9a-1c1031d7a57d__gainsec-gitm_0.2.2-1_arm64.deb",
+  "sha256": "631bae7405dcf444ec76f70c3af65ea2a7c365c99878f13a6bac27b3ec4060a5",
+  "size": 255036,
+  "package": "gainsec-gitm",
+  "version": "0.2.2-1",
+  "architecture": "arm64",
+  "uploaded_by": "J-GainSec",
+  "uploader_email": "j-gainsec@users.noreply.github.com"
+}
