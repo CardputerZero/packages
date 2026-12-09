@@ -1,0 +1,36 @@
+{
+  "title": "GainSec in the Middle",
+  "summary": "Implementation of Man-in-the-Middle (MiTM) Router / Access Point (AP).",
+  "description": "GITM operates an authorized WPA2 research AP with DHCP, DNS, physical Ethernet WAN and NAT. It provides selectable full-packet capture, live traffic metadata, SSLsplit interception with local or validated custom CAs, all twelve recovered eMudhra lab profiles, timestamped lease events, Android certificate preparation and Burp exports. All six native GUI pages and the CLI operate these implemented features.",
+  "categories": [
+    "Hardware & IoT",
+    "Security"
+  ],
+  "license": "MIT",
+  "share_code": "GITM",
+  "source_repo": "https://github.com/GainSec/GITM-CardputorZero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Jon \"GainSec\" Gaines",
+    "github": "J-GainSec"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "gainsec-gitm_icon.png",
+  "published_at": "2026-12-09T07:08:21+00:00",
+  "updated_at": "2026-12-09T07:08:21+00:00"
+}
