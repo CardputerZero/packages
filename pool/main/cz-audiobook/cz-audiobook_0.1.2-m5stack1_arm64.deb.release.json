@@ -1,0 +1,11 @@
+{
+  "filename": "cz-audiobook_0.1.2-m5stack1_arm64.deb",
+  "url": "https://github.com/FelixATR/packages/releases/download/czdev-buffer/cz-audiobook_0.1.2-m5stack1_arm64.deb",
+  "sha256": "6ea2a984e76cef77b7e4afaa93a2f343e781061e302a8e3115ea99818eaf0dbf",
+  "size": 37136,
+  "package": "cz-audiobook",
+  "version": "0.1.2-m5stack1",
+  "architecture": "arm64",
+  "uploaded_by": "FelixATR",
+  "uploader_email": "FelixATR@users.noreply.github.com"
+}
