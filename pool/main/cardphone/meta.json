@@ -1,0 +1,41 @@
+{
+  "title": "CardPhone",
+  "summary": "Phone calls and text messages over SIP (voip.ms) with baresip",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/1_phone.png",
+    "screenshots/9_call_incoming.png",
+    "screenshots/7d_conversation.png",
+    "screenshots/7_history.png",
+    "screenshots/8l_settings_caller_name.png",
+    "screenshots/8g_account_typing.png"
+  ],
+  "description": "CardPhone turns your CardputerZero into a pocket phone with its own number.\n\n- Add your SIP account right on the Cardputer: server, username, password (Settings > SIP account), and see at once if the server accepts it\n- A background service keeps baresip registered to your SIP provider (tested with voip.ms) and restarts it when the network changes\n- Incoming call screen pops up over the home screen: caller number (North American format) or name, Enter to answer, Esc to decline\n- In call: timer, M to mute the microphone, up/down for volume, Esc to hang up\n- Dial any number from the keyboard, or call back from the history\n- Text messages (SMS) with voip.ms: conversations and replies; a new text opens over the home screen\n- Contacts, and the caller's region (city, province or state, country), offline\n- Call history with missed, declined and outgoing calls, and a missed-call counter\n- Choose the caller name people see when you call\n- Do not disturb mode\n\nYou need a SIP account with a phone number (for example a voip.ms sub-account and DID). The password stays on the Cardputer, readable by your user only. A headset is recommended: there is no echo cancellation yet. Not for emergency calls.\n\nEnglish and French (Settings page).",
+  "locales": {
+    "fr": {
+      "title": "CardPhone",
+      "summary": "Appels et textos par SIP (voip.ms) avec baresip"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/marc-antoineduc/cardphone",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": true,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": true,
+    "external_display": false
+  },
+  "share_code": "CPHN",
+  "author": {
+    "github": "marc-antoineduc",
+    "display_name": "McFLIR1"
+  },
+  "published_at": "2026-12-09T17:31:14+00:00",
+  "updated_at": "2026-12-09T17:31:14+00:00"
+}
