@@ -1,0 +1,11 @@
+{
+  "filename": "zeroprobe_0.5.6-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/J-GainSec-97271794-6d70-4da2-ac9d-540772289602__zeroprobe_0.5.6-1_arm64.deb",
+  "sha256": "f50a7400c68f3eb786e6bc03effdfe127a8c4883c67ee73f9c899fd1c799e97a",
+  "size": 78040,
+  "package": "zeroprobe",
+  "version": "0.5.6-1",
+  "architecture": "arm64",
+  "uploaded_by": "J-GainSec",
+  "uploader_email": "j-gainsec@users.noreply.github.com"
+}
