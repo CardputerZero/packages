@@ -1,6 +1,6 @@
 {
   "title": "AirKeys Zero",
-  "summary": "Keyboard, mouse and dictation for Windows, Linux and Android",
+  "summary": "Bluetooth keyboard, mouse and offline voice dictation for PC",
   "categories": [
     "System Tools",
     "Media"
@@ -17,7 +17,7 @@
   "locales": {
     "es": {
       "title": "AirKeys Zero",
-      "summary": "Teclado, ratón y dictado para Windows, Linux y Android",
+      "summary": "Teclado y ratón Bluetooth para PC, con dictado sin internet",
       "description": "AirKeys Zero convierte tu CardputerZero en un teclado, ratón y mando multimedia Bluetooth para Windows, Linux y Android, con dictado por voz sin internet. No hay que instalar nada en el PC o móvil, ni ajustar nada. En español e inglés.\n\nCómo se usa\n• Emparejar: elige Windows, Linux o Android en AirKeys y luego «AirKeys Zero» en el Bluetooth del PC o del móvil.\n• Escribir: funcionan todas las teclas. Elige la distribución de tu PC o móvil: España o EE. UU.\n• Ratón: Ctrl+Alt+M. Apunta girando o inclinando el dispositivo, o con las flechas.\n• Menú: Ctrl+Alt+Esc (ahí cambias de dispositivo). Salir: Ctrl+Alt+Q.\n\nDictado por voz\n• Viene desactivado: actívalo en Menú > Dictado por voz. Después, pulsa Ctrl+Alt+V para empezar y otra vez para terminar.\n• Tu voz se reconoce en el propio CardputerZero, en español o en inglés. También puedes dictar la puntuación.\n• Dos motores: Preciso (Moonshine) se equivoca menos; Ligero (Vosk) usa menos procesador. Cada modelo de voz (de 27 a 41 MB) se descarga una vez, solo si lo aceptas.\n• Para seguir el ritmo de tu voz, al dictar pausa el escritorio HDMI del CardputerZero hasta que cierres AirKeys. Las apps abiertas en él se cierran: guarda antes tu trabajo. También puede pausar servicios de otras apps; te lo pregunta antes. Se cambia en el menú.\n\nPrivacidad\n• El micrófono solo está abierto mientras ves su icono rojo. El audio y el texto nunca se guardan.\n• Internet solo se usa para las actualizaciones (la búsqueda automática se puede desactivar) y para descargar los modelos de voz. No se envía nada de lo que escribes o dices.\n• Código abierto (MIT).\n\nA tener en cuenta\n• También funciona en Gh0st OS (allí se actualiza desde la Store).\n• Al instalarla se reinicia el Bluetooth. Algunos teclados, ratones y mandos Bluetooth clásicos pueden dejar de conectarse al CardputerZero. Si usas uno, AirKeys puede pedirte un ajuste y la contraseña.\n• Un pequeño servicio hace que el WiFi y el Bluetooth se turnen la radio, también con la app cerrada. Se quita en Menú > Dispositivos.\n• Una vez emparejado, el PC o móvil puede usar el CardputerZero como altavoz Bluetooth. Es una función del propio CardputerZero; la salida de sonido se elige en ellos."
     }
   },
@@ -39,5 +39,5 @@
     "display_name": "nikeon6"
   },
   "published_at": "2026-12-01T12:50:55+00:00",
-  "updated_at": "2026-12-09T17:23:29+00:00"
+  "updated_at": "2026-12-09T17:33:12+00:00"
 }
