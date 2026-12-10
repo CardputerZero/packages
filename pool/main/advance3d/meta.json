@@ -1,0 +1,32 @@
+{
+  "title": "Advance3D",
+  "summary": "Advance3D – 3D Model Viewer for Cardputer Zero",
+  "description": "A lightweight 3D model viewer for Cardputer Zero, built with raylib. Supports GLTF, GLB, OBJ and FBX models, dynamic directional lighting, adjustable ambient lighting, Cel Shading with outlines, multiple rendering modes, camera controls, and model animations.",
+  "categories": [
+    "Creative & Office",
+    "Media"
+  ],
+  "license": "MIT",
+  "share_code": "AD3D",
+  "source_repo": "https://github.com/bomberman30/Advance3D-for-Cardputer-Zero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Bomberman30",
+    "github": "bomberman30"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png"
+  ],
+  "icon": "advance3d_icon.png",
+  "published_at": "2026-12-09T21:50:16+00:00",
+  "updated_at": "2026-12-09T21:50:16+00:00"
+}
