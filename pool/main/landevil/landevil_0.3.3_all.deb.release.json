@@ -1,0 +1,11 @@
+{
+  "filename": "landevil_0.3.3_all.deb",
+  "url": "https://github.com/x22j/packages/releases/download/czdev-buffer/landevil_0.3.3_all.deb",
+  "sha256": "f4c165120f7235a9b2259613a662b6abffe2cd131a3a5080db97d18e78206334",
+  "size": 77740,
+  "package": "landevil",
+  "version": "0.3.3",
+  "architecture": "all",
+  "uploaded_by": "x22j",
+  "uploader_email": "x22j@users.noreply.github.com"
+}
