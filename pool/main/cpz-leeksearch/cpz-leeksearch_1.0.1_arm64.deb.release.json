@@ -1,0 +1,11 @@
+{
+  "filename": "cpz-leeksearch_1.0.1_arm64.deb",
+  "url": "https://github.com/therezor/packages/releases/download/czdev-buffer/cpz-leeksearch_1.0.1_arm64.deb",
+  "sha256": "77aac921bc6a80efb940da7d63208dbeeff7de0122c52b5e3cd638bd49392279",
+  "size": 578248,
+  "package": "cpz-leeksearch",
+  "version": "1.0.1",
+  "architecture": "arm64",
+  "uploaded_by": "therezor",
+  "uploader_email": "therezor@users.noreply.github.com"
+}
