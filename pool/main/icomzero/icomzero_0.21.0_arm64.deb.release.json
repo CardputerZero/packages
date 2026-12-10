@@ -1,0 +1,11 @@
+{
+  "filename": "icomzero_0.21.0_arm64.deb",
+  "url": "https://github.com/unagisan69/packages/releases/download/czdev-buffer/icomzero_0.21.0_arm64.deb",
+  "sha256": "9f1eda55b89667f4e20111b0661cfa3e5fbde74608c386fde6bc32f55212111d",
+  "size": 1791404,
+  "package": "icomzero",
+  "version": "0.21.0",
+  "architecture": "arm64",
+  "uploaded_by": "unagisan69",
+  "uploader_email": "unagisan69@users.noreply.github.com"
+}
