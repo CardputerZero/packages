@@ -1,0 +1,11 @@
+{
+  "filename": "cpzdb_0.2.2-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/MinoruInachi-f9c229b6-c950-4ffa-a55f-614df34bb98d__cpzdb_0.2.2-1_arm64.deb",
+  "sha256": "168cb1b076513e2f6b679ae50dec8cc760961b8dc8fb7dd4f244d5466012c0e0",
+  "size": 711808,
+  "package": "cpzdb",
+  "version": "0.2.2-1",
+  "architecture": "arm64",
+  "uploaded_by": "MinoruInachi",
+  "uploader_email": "minoruinachi@users.noreply.github.com"
+}
