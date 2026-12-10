@@ -1,0 +1,40 @@
+{
+  "title": "KyoteiMania",
+  "summary": "Boat race trifecta picks from the day-before program: 4 boats, 6 combos, stars",
+  "categories": [
+    "Lifestyle"
+  ],
+  "screenshots": [
+    "screenshots/01_venues.png",
+    "screenshots/02_races.png",
+    "screenshots/03_detail.png",
+    "screenshots/04_box.png",
+    "screenshots/05_help.png"
+  ],
+  "description": "KyoteiMania predicts every boat race trifecta in Japan using only information published the day before: the official race program and the racers' period statistics. Exhibition times, weather and odds are not used.\n\nFor each race it shows the four boats most likely to finish in the top three, a six-combination main line chosen from those four boats, and a confidence level from 1 to 5 stars with the hit rate observed for that level.\n\nEach device downloads the official files itself and computes the prediction locally. There is no betting function. On a year of races not used for training, the main line hit 36.1% of races with a 79.5% return; no way of betting returned more than 100%.\n\nCONTROLS\nUp / Down - Select\nEnter - Open\nEsc - Back (quit on the venue list)\nLeft / Right - Previous / next race\nB - Main line / 4-boat box\n1-6 - Mark a scratched boat and predict again\nS - Deadline alert (5 and 3 minutes before)\nT - Today / tomorrow\nM / V - Mute / volume\nH - Help\nQ - Quit",
+  "locales": {
+    "ja": {
+      "title": "KyoteiMania(ボートレース3連単予想)",
+      "summary": "前日の番組表から全レースの3連単を予想。4艇・本線6点・自信度★"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/lafine1211/KyoteiMania",
+  "icon": "kyoteimania_256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "KYMA",
+  "author": {
+    "github": "lafine1211",
+    "display_name": "lafine1211"
+  },
+  "published_at": "2026-12-10T20:25:56+00:00",
+  "updated_at": "2026-12-10T20:25:56+00:00"
+}
