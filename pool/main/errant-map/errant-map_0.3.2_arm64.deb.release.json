@@ -1,0 +1,11 @@
+{
+  "filename": "errant-map_0.3.2_arm64.deb",
+  "url": "https://github.com/Sudrien/packages/releases/download/czdev-buffer/errant-map_0.3.2_arm64.deb",
+  "sha256": "59c6ae883a9990d73fdeb2bfc7ac71595a1b527f1524f54a0441a77041e3d2dd",
+  "size": 2368586,
+  "package": "errant-map",
+  "version": "0.3.2",
+  "architecture": "arm64",
+  "uploaded_by": "Sudrien",
+  "uploader_email": "Sudrien@users.noreply.github.com"
+}
