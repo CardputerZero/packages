@@ -8,9 +8,12 @@
   "screenshots": [
     "screenshots/errant-map-light.png",
     "screenshots/errant-map-dark.png",
-    "screenshots/errant-map-download.png"
+    "screenshots/errant-map-guiding.png",
+    "screenshots/errant-map-points.png",
+    "screenshots/errant-map-download-search.png",
+    "screenshots/errant-map-settings.png"
   ],
-  "description": "Vector maps from Protomaps PMTiles archives in ~/maps, drawn on the device -- downloaded on the device itself: a country or state, or the four map pieces around you -- with your position from the Cap LoRa-1262's GNSS receiver. Labels, a day and night palette that follows the sun, panning, full screen, and the receiver's detail. The last good fix is kept and shown before the next one. In seven languages, by LANG: English, Chinese, Japanese, Spanish, Portuguese, French and Italian. The map code is Errant Moving Map for M5Tab5's, built unchanged.",
+  "description": "Vector maps from Protomaps PMTiles archives in ~/maps, drawn on the device -- downloaded on the device itself: a country or state, or the four map pieces around you -- with your position from the Cap LoRa-1262's GNSS receiver. Labels, a day and night palette that follows the sun, panning, full screen, and the receiver's detail. Saved points, named as you like, with a pin and an arrow to the one you are going to. The last good fix is kept and shown before the next one. In the background: after the map ends, a small process keeps the Cap powered for a few minutes (5 by default; off, 1, 5 or 15 in settings), so starting the map again fixes in seconds instead of half a minute, then switches it off. In seven languages, by LANG: English, Chinese, Japanese, Spanish, Portuguese, French and Italian. The map code is Errant Moving Map for M5Tab5's, built unchanged.",
   "locales": {
     "zh-CN": {
       "title": "Errant Map",
@@ -46,7 +49,7 @@
     "imu": false,
     "network": true,
     "additional_hardware": true,
-    "background_service": false,
+    "background_service": true,
     "external_display": false
   },
   "share_code": "ERRA",
@@ -55,5 +58,5 @@
     "display_name": "Sudrien"
   },
   "published_at": "2026-12-09T17:56:19+00:00",
-  "updated_at": "2026-12-09T17:56:19+00:00"
+  "updated_at": "2026-12-10T21:36:59+00:00"
 }
