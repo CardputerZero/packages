@@ -1,0 +1,30 @@
+{
+  "title": "Theremin",
+  "summary": "Uses Zero's built-in 6-axis IMU to play like a theremin 用 Zero 内置六轴传感器，体感模仿特雷门琴",
+  "description": "Spatial theremin for CardputerZero using onboard BMI270: pitch controls frequency, roll controls volume, twist adds vibrato, shake opens delay/harmonics. Stereo out via ES8389 with live Lissajous scope.\r\n\r\nVoices: SINE / PIANO / EP / VIOLIN / TRUMPET / VOX / BELL / PAD / GLASS / SAW / HAUNT.\r\n\r\nRequires standard / crowdfunding CardputerZero (BMI270). Lite has no IMU.\r\n\r\nKeys: H help, M tuning, G FREE/HYST/HARD, V voice, A 432/440, Sym+/- octave, Fn+S/D gain, Enter pause, C pose zero, Q quit.",
+  "categories": [
+    "Creative & Office",
+    "Media"
+  ],
+  "license": "MIT",
+  "share_code": "THRM",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": true,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "nimadoji",
+    "github": "nimadoji"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png"
+  ],
+  "icon": "zero-theremin_icon.png",
+  "published_at": "2026-12-10T03:18:24+00:00",
+  "updated_at": "2026-12-10T03:18:24+00:00"
+}
