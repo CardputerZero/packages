@@ -1,7 +1,7 @@
 {
   "title": "Advance3D",
-  "summary": "Advance3D – 3D Model Viewer for Cardputer Zero",
-  "description": "A lightweight 3D model viewer for Cardputer Zero, built with raylib. Supports GLTF, GLB, OBJ and FBX models, dynamic directional lighting, adjustable ambient lighting, Cel Shading with outlines, multiple rendering modes, camera controls, and model animations.",
+  "summary": "Advance3D – 3D Model Viewer and Editor for Cardputer Zero",
+  "description": "A lightweight 3D model viewer and editor built with C++ and Raylib for Cardputer Zero. Supports GLTF, GLB, and OBJ models,\r\n\r\nFull feature list:\r\n\r\nViewer\r\n\r\nOpens glTF, GLB and OBJ models with textures Plays skeletal animations and switches between them Four render modes: material, clay, cel shading with outlines, and wireframe Adjustable directional light and ambient level Auto-orbit or manual camera, zoom, and background presets\r\n\r\nScene editor\r\n\r\nStart from an empty scene or an existing file Combine multiple models in one scene Move, rotate and scale each model, with uniform or per-axis scaling Duplicate, delete, frame and select models from a list\r\n\r\nMaterials\r\n\r\nMaterial library that collects every material in the scene Create custom materials with an RGB color editor and quick presets Assign any material to any model, and edit or delete custom materials A model's original materials are always kept, so you can switch back\r\n\r\nSaving\r\n\r\nSaves scenes as standard GLB files with embedded textures Models stay separate when you reopen a saved scene Name your files, with overwrite confirmation\r\n\r\nBuilt for the Cardputer Zero\r\n\r\nFully keyboard-controlled UI designed for a 240×135 display Also runs on desktop, with mouse-wheel zoom",
   "categories": [
     "Creative & Office",
     "Media"
@@ -24,9 +24,10 @@
   },
   "screenshots": [
     "screenshots/screenshot-0.png",
-    "screenshots/screenshot-1.png"
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
   ],
   "icon": "advance3d_icon.png",
   "published_at": "2026-12-09T21:50:16+00:00",
-  "updated_at": "2026-12-09T21:50:16+00:00"
+  "updated_at": "2026-12-10T21:35:00+00:00"
 }
