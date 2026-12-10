@@ -1,0 +1,11 @@
+{
+  "filename": "zero-theremin_1.2.9_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/nimadoji-b40069b3-7024-4d39-83dc-f9578801e89a__zero-theremin_1.2.9_arm64.deb",
+  "sha256": "0d066072acaa19d0f7628daa8aa8eff22b12709bf0e880534c28c4d90f31f985",
+  "size": 385108,
+  "package": "zero-theremin",
+  "version": "1.2.9",
+  "architecture": "arm64",
+  "uploaded_by": "nimadoji",
+  "uploader_email": "nimadoji@users.noreply.github.com"
+}
