@@ -1,0 +1,11 @@
+{
+  "filename": "quartermaster_1.5.2_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/valleytechsolutions-6b53360e-f3a0-4e78-9c1c-1648d85a7f62__quartermaster_1.5.2_all.deb",
+  "sha256": "59c4059802ed1b200f742d4d2ca4df0d32a0f0e5e9c96d2f6ec5210fbc744d9a",
+  "size": 3424696,
+  "package": "quartermaster",
+  "version": "1.5.2",
+  "architecture": "all",
+  "uploaded_by": "valleytechsolutions",
+  "uploader_email": "valleytechsolutions@users.noreply.github.com"
+}
