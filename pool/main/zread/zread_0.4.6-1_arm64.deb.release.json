@@ -1,0 +1,11 @@
+{
+  "filename": "zread_0.4.6-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/JazzplayerL9-b658d20d-d014-43c2-af26-a63cc0876380__zread_0.4.6-1_arm64.deb",
+  "sha256": "6c0f6c6c1fb283b65449bd95bacc7c7516b315dfea88f38554788fabc7c836dc",
+  "size": 827480,
+  "package": "zread",
+  "version": "0.4.6-1",
+  "architecture": "arm64",
+  "uploaded_by": "JazzplayerL9",
+  "uploader_email": "jazzplayerl9@users.noreply.github.com"
+}
