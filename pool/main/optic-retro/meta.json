@@ -1,0 +1,47 @@
+{
+  "title": "Optic Retro",
+  "summary": "Retro consoles, handhelds and old computers: 85 systems, free homebrew.",
+  "categories": [
+    "Emulators",
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/1-home.png",
+    "screenshots/2-games.png",
+    "screenshots/3-play.png",
+    "screenshots/4-keys.png"
+  ],
+  "description": "Optic Retro plays old consoles, handhelds and home computers on the CardputerZero. Pick a folder, pick a console, pick a game, play. Black and white, three big icons at a time, made for the 320x170 screen.\n\nCONSOLES (85 in 6 folders)\n- Consoles: NES and Famicom Disk System, SNES, Mega Drive / Genesis, Master System, SG-1000, PC Engine / CD, SuperGrafx, Mega-CD, 32X, Atari 2600 / 5200 / 7800, ColecoVision, Intellivision, Vectrex, Channel F, Odyssey², PlayStation, Nintendo 64, Jaguar, Neo Geo CD and more.\n- Handhelds: Game Boy, Game Boy Color, Game Boy Advance, Game Gear, Lynx, Neo Geo Pocket (Color), WonderSwan (Color), Virtual Boy, Pokémon Mini, Game & Watch, Supervision, Mega Duck, Nintendo DS, PSP.\n- Arcade and Neo Geo.\n- Computers: MSX, ZX Spectrum, ZX81, Amstrad CPC, Commodore 64, VIC-20, Atari 8-bit / ST, Amiga, DOS, ScummVM, PC-88 / PC-98, X68000 and more.\n- Fantasy consoles: TIC-80, WASM-4, LowRes NX, Arduboy, CHIP-8, Uzebox, Lutro.\n- Game ports that need no ROM or come with free data: 2048, Gong, Mr. Boom, Dinothawr, Cave Story, plus DOOM, Quake, Wolfenstein 3D and others with your own game files.\nSpeed: Game Boy, Game Boy Color, Game Boy Advance and NES are tested at a full 60 fps. 8- and 16-bit systems in general run well; heavy ones (Nintendo 64, PSP, DS, Jaguar, some PlayStation games) may be slow on the CardputerZero's 1 GHz CPU.\n\nGAMES\n- No games are included. \"Get games\" at the top of each console lists free, legal homebrew (Homebrew Hub and similar) to download with one press.\n- Your own games: copy them into ~/roms/<console>/ (the app shows each folder's name). Covers are fetched from libretro-thumbnails; your own go in ~/roms/<console>/covers/.\n- Recently played, delete a game (Y), and Continue: every game resumes where you left it.\n\nSMALL APP, EMULATORS ON DEMAND\n- The package is under 0.4 MB. The first time you open a console, the app downloads RetroArch (about 5 MB, once) and that console's emulator (most are under 2 MB), checks each file's sha256 and installs it in ~/.local/share/optic-retro/. Needs internet for that first download only; after that, everything plays offline.\n- Files come from github.com/zedward856-spec/optic-retro-engine: an unmodified RetroArch 1.22.2 build and the unmodified libretro emulators, with their licences and sources listed. Settings has Update emulators and Delete emulators.\n\nCONTROLS\n- Xbox controller (USB or Bluetooth): A open / play, B back, Y delete. Hold the Xbox button to quit a game.\n- Keyboard: F Z X C (or Fn + ; , . /) to move, Enter / Space / J = A, Esc / K = B. In a game the keyboard becomes a gamepad (W A S D, J K I U and more); H shows each console's key map with its own button names. Hold Esc to quit a game.\n\nSETTINGS\n- White or Dark theme, game folder, update or delete emulators, credits.\n\nLicences: the app is MIT. RetroArch is GPL-3.0. Each emulator keeps its own licence; a few (Snes9x, Genesis Plus GX, FinalBurn Neo, PicoDrive and others) are free for non-commercial use only. Console icons: RetroArch Monochrome theme, CC BY 4.0.",
+  "locales": {
+    "zh-CN": {
+      "title": "Optic Retro 复古游戏机",
+      "summary": "复古主机、掌机和老电脑：85 种系统，内置免费自制游戏。"
+    },
+    "zh-TW": {
+      "title": "Optic Retro 復古遊戲機",
+      "summary": "復古主機、掌機和老電腦：85 種系統，內建免費自製遊戲。"
+    },
+    "ja": {
+      "title": "Optic Retro レトロゲーム機",
+      "summary": "レトロ機・携帯機・昔のパソコン、85 機種。無料の自作ゲーム付き。"
+    }
+  },
+  "license": "MIT",
+  "icon": "icon-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "ORTR",
+  "author": {
+    "github": "zedward856-spec",
+    "display_name": "sl01220"
+  },
+  "published_at": "2026-12-11T07:13:49+00:00",
+  "updated_at": "2026-12-11T07:13:49+00:00"
+}
