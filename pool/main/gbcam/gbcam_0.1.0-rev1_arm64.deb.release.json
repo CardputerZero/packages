@@ -1,0 +1,11 @@
+{
+  "filename": "gbcam_0.1.0-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/juliomauro-e5085950-5112-435a-b775-3a3ab3d8ba25__gbcam_0.1.0-rev1_arm64.deb",
+  "sha256": "05d389262b62698007c7a72d3c2c250c0c39d9983175b2db4db6341ad48b5fb6",
+  "size": 1327216,
+  "package": "gbcam",
+  "version": "0.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "juliomauro",
+  "uploader_email": "juliomauro@users.noreply.github.com"
+}
