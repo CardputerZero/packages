@@ -1,0 +1,11 @@
+{
+  "filename": "nethack-cz_1.4.2_arm64.deb",
+  "url": "https://raw.githubusercontent.com/T0-M/packages/czdev-files/nethack-cz_1.4.2_arm64.deb",
+  "sha256": "23c570177698aabda6203df6c6c989f8df2e73d1626c084aae58c67a63ed3db6",
+  "size": 69086,
+  "package": "nethack-cz",
+  "version": "1.4.2",
+  "architecture": "arm64",
+  "uploaded_by": "T0-M",
+  "uploader_email": "T0-M@users.noreply.github.com"
+}
