@@ -1,0 +1,32 @@
+{
+  "summary": "Use a Sony XQZ-IV01 as your CardputerZero system display",
+  "description": "Control the Sony XQZ-IV01 external monitor from CardputerZero's built-in screen. Enable or disable the display, select an advertised HDMI mode, adjust desktop scaling, rotate or mirror the picture, and choose whether the USB heartbeat starts with the user session. Saved settings are restored when the Wayland desktop becomes available. Supports Sway and Labwc through wlr-randr. Requires a Sony XQZ-IV01, a working HDMI-to-USB-C video connection, separate USB data/power as required by the adapter, and a compatible running desktop. USB carries the heartbeat and FLIP button events; video uses the existing display connection. The control panel and background services run as the device user. Requires glibc 2.38 or newer. No camera, microphone, IMU or network access is needed.",
+  "categories": [
+    "System Tools",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/control-panel.png",
+    "screenshots/desktop-controls.png"
+  ],
+  "icon": "xqz-display.png",
+  "license": "MIT",
+  "source_repo": "https://github.com/whywilson/CardputerZero-XQZ-IV01",
+  "author": {
+    "github": "whywilson",
+    "display_name": "Wilson"
+  },
+  "share_code": "XQZ1",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": true,
+    "external_display": true
+  },
+  "title": "XQZ-IV01",
+  "published_at": "2026-12-11T13:51:37+00:00",
+  "updated_at": "2026-12-11T13:51:37+00:00"
+}
