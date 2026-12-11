@@ -1,0 +1,11 @@
+{
+  "filename": "bt-radar_1.0.0_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/nimadoji-77ab63a6-358b-42fb-8ed4-e9c017c69cdd__bt-radar_1.0.0_all.deb",
+  "sha256": "0d7938cb3e92a1bfe74dc4909dad354f9fc03c34bc539be1d466dfe6d4b7b201",
+  "size": 51056,
+  "package": "bt-radar",
+  "version": "1.0.0",
+  "architecture": "all",
+  "uploaded_by": "nimadoji",
+  "uploader_email": "nimadoji@users.noreply.github.com"
+}

@@ -1,0 +1,35 @@
+{
+  "title": "BT Radar",
+  "summary": "Passive BLE and classic Bluetooth radar for nearby devices.",
+  "description": "BT Radar turns the Cardputer Zero into a passive Bluetooth radar. It listens to nearby BLE advertisements and classic (BR/EDR) inquiry results through BlueZ and plots them on a phosphor-green terminal radar: closer targets appear nearer the centre, each with signal bars, a distance estimate, its address and, when broadcast, its name.\r\n\r\nThe radar keeps every target it has heard for a while, so devices that stop advertising fade out instead of vanishing. The target list on the right is sorted by signal strength; unnamed devices are shown by address and classic devices appear as amber blips on a fixed ring, since inquiry results usually carry no RSSI.\r\n\r\nEnter opens a four-page detail screen: identity (address type, vendor, device class, first and last seen), radio history (RSSI sparkline with min / average / max, trend and battery when exposed), advertised data (flags, TxPower, appearance, manufacturer and service data, plus the raw AD stream) and advertised service UUIDs with the GATT cache state.\r\n\r\nEverything comes from passive BlueZ discovery. The app never connects, pairs or reads a GATT characteristic; if Bluetooth is off it turns the radio on, keeps the Zero undiscoverable and unpairable, and restores the previous state when you quit.\r\n\r\nCONTROLS\r\nUp / Down - select a target\r\nTAB or F - cycle all / named / unnamed targets\r\nR - restart the scan\r\nEnter or Space - open target details\r\n1 to 4 or Left / Right - switch detail pages\r\nESC - back; hold ESC to quit\r\n\r\nThe UI is English only and drawn directly to the 320x170 LCD, with no desktop session involved.",
+  "categories": [
+    "System Tools",
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "BTRD",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "nimadoji",
+    "github": "nimadoji"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "bt-radar_icon.png",
+  "published_at": "2026-12-11T03:50:27+00:00",
+  "updated_at": "2026-12-11T03:50:27+00:00"
+}
