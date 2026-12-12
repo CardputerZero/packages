@@ -1,0 +1,36 @@
+{
+  "title": "Marauder",
+  "summary": "Wi-Fi, Bluetooth, GPS, and wardriving tools for Cardputer Zero",
+  "categories": [
+    "Security",
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/marauder-dashboard.png",
+    "screenshots/access-points.png",
+    "screenshots/ap-security.png",
+    "screenshots/channel-analyzer.png",
+    "screenshots/bluetooth-activity.png",
+    "screenshots/wardrive-channels.png"
+  ],
+  "description": "Marauder brings Wi-Fi and Bluetooth discovery, raw frame monitoring, GPS wardriving, and Remote ID detection to Cardputer Zero. Explore access points, stations, probe requests, and Bluetooth devices with information and signal views. Save Wi-Fi PCAP captures and geotagged wardrive logs. Wardrive with local adapters or as a C5 Wardriver cluster core, with channel controls, geofences, offline maps, and optional WiGLE and WDGWars uploads. Active radio tools require review and use bounded sessions. Some functions require a compatible monitor-mode Wi-Fi adapter, Bluetooth controller, GPS receiver, or network connection.",
+  "license": "AGPL-3.0-only",
+  "source_repo": "https://github.com/justcallmekoko/Marauder-CardputerZero",
+  "icon": "jcmk-marauder-icon-v2.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "MARA",
+  "author": {
+    "github": "justcallmekoko",
+    "display_name": "JustCallMeKoko LLC"
+  },
+  "published_at": "2026-12-12T07:33:39+00:00",
+  "updated_at": "2026-12-12T07:33:39+00:00"
+}
