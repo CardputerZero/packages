@@ -1,0 +1,11 @@
+{
+  "filename": "oneapp_1.1.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/dbrhspyjkf-code-7d350629-b0a9-465f-b14f-7607bf033f9b__oneapp_1.1.0_arm64.deb",
+  "sha256": "0baa4e72c433dd1f32fb792c1df51c4c5b1ccc7ae6229153800b9faf39524af4",
+  "size": 635296,
+  "package": "oneapp",
+  "version": "1.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "dbrhspyjkf-code",
+  "uploader_email": "dbrhspyjkf-code@users.noreply.github.com"
+}
