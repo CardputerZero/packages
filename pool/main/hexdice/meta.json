@@ -1,0 +1,34 @@
+{
+  "title": "Hexdice",
+  "summary": "A pocket poker-dice roguelike with rule-bending charms and cursed dice.",
+  "description": "Roll the bones. Curse the odds.\r\n\r\nHexdice is a pocket dice roguelike made for the CardputerZero. Roll five dice, pick the ones you want, and score them as poker-style hands, from a humble Pair to Five of a Kind. Reroll to chase something better, but your hands and rerolls are limited, and every round sets a target you have to beat.\r\n\r\nSurvive eight Antes of three rounds each, with targets that keep climbing. Every third round is a boss that bends the rules against you: it might cut your rerolls, make your sixes worth no chips, or charge you for every reroll.\r\n\r\nBetween rounds, spend your winnings in the shop. Charms give you lasting bonuses, Tomes level up your favourite hands, and special dice replace your plain ones. Stack the right combination and a modest hand can turn into a monster score.\r\n\r\nFeatures\r\n\r\n35 charms to collect, with five slots to fill\r\n10 special dice, including the wild Prism Die, the fragile Glass Die and the cursed Hex Die\r\n9 poker-style hands to score and level up\r\n5 bosses, each with its own twist\r\nEndless mode once you've beaten all eight Antes\r\nRetro sound effects, screen shake and sparks\r\nWorks with gh0st OS.",
+  "categories": [
+    "Games"
+  ],
+  "license": "MIT",
+  "share_code": "HEXD",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Solace3xo",
+    "github": "Solace3xo"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "hexdice_icon.png",
+  "published_at": "2026-12-11T09:57:23+00:00",
+  "updated_at": "2026-12-11T09:57:23+00:00"
+}

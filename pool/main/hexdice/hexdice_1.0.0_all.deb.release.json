@@ -1,0 +1,11 @@
+{
+  "filename": "hexdice_1.0.0_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Solace3xo-2b705656-00f2-4130-a5f0-2405d91cd712__hexdice_1.0.0_all.deb",
+  "sha256": "d41251f5afbfa2e3c5a169ac4a4e95bbd5371946dd5196d934999f9b527c916d",
+  "size": 26434,
+  "package": "hexdice",
+  "version": "1.0.0",
+  "architecture": "all",
+  "uploaded_by": "Solace3xo",
+  "uploader_email": "solace3xo@users.noreply.github.com"
+}
