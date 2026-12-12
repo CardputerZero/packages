@@ -1,0 +1,36 @@
+{
+  "title": "AirDriver",
+  "summary": "Plug in a USB Wi-Fi adapter: see if it works, and make it work",
+  "categories": [
+    "System Tools",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/adapters-light.png",
+    "screenshots/adapters-pair-dark.png",
+    "screenshots/detail-light.png",
+    "screenshots/review-build-dark.png",
+    "screenshots/lookup-light.png",
+    "screenshots/device-dark.png"
+  ],
+  "description": "Plug a USB Wi-Fi adapter into the Cardputer Zero and AirDriver says what it is, whether the running kernel already has a driver for it, and what installing one involves. Every adapter gets a verdict and a six-stage readiness chain (seen, known, driver, interface, monitor, injection), with each stage marked proven on this board or only claimed by the database.\n\nInstall loads the kernel's own driver when there is one; building an out-of-tree driver is a separate choice, with the memory, disk and network risks shown first. A radio test proves monitor mode and tries injection, then always hands the adapter back. Lookup answers for any vid:pid or name before you plug it in. Every change shows its plan and asks for your sudo password on the keyboard.\n\nThe board's own Wi-Fi is never offered, unloaded or blacklisted. AirDriver cannot measure whether the board's sockets can power a given adapter; it warns for adapters known to draw a lot.",
+  "license": "MIT",
+  "source_repo": "https://github.com/at0m-b0mb/AirDriver-CardputerZero",
+  "icon": "store-icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "AIRD",
+  "author": {
+    "github": "at0m-b0mb",
+    "display_name": "at0m-b0mb"
+  },
+  "published_at": "2026-12-12T17:09:49+00:00",
+  "updated_at": "2026-12-12T17:09:49+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "filename": "airdriver-cz_0.1.0-1_arm64.deb",
+  "url": "https://github.com/at0m-b0mb/packages/releases/download/czdev-buffer/airdriver-cz_0.1.0-1_arm64.deb",
+  "sha256": "af51abfecaeb01476ccbbbe00c8e2af9572eb2cd452620e3e0a1166cc728f451",
+  "size": 1254958,
+  "package": "airdriver-cz",
+  "version": "0.1.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "at0m-b0mb",
+  "uploader_email": "at0m-b0mb@users.noreply.github.com"
+}
