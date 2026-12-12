@@ -1,0 +1,11 @@
+{
+  "filename": "cp0-ir-master_1.0.1_arm64.deb",
+  "url": "https://github.com/wl4s5n/packages/releases/download/czdev-buffer/cp0-ir-master_1.0.1_arm64.deb",
+  "sha256": "e631eaf3a4635cb49efa840ba76535f68bda314822e77b3ee78a1e3b0ffa7c8a",
+  "size": 106580,
+  "package": "cp0-ir-master",
+  "version": "1.0.1",
+  "architecture": "arm64",
+  "uploaded_by": "wl4s5n",
+  "uploader_email": "wl4s5n@users.noreply.github.com"
+}
