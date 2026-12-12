@@ -1,0 +1,11 @@
+{
+  "filename": "flint_0.0.76_arm64.deb",
+  "url": "https://github.com/marivaaldo/packages/releases/download/czdev-buffer/flint_0.0.76_arm64.deb",
+  "sha256": "9502e01f567c94e91ebd22620dabcc31aae453979565e6668e51f22730592884",
+  "size": 6366180,
+  "package": "flint",
+  "version": "0.0.76",
+  "architecture": "arm64",
+  "uploaded_by": "marivaaldo",
+  "uploader_email": "marivaldoeng@gmail.com"
+}
