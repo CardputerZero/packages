@@ -1,0 +1,11 @@
+{
+  "filename": "marauder_0.6.116-rev1_arm64.deb",
+  "url": "https://github.com/justcallmekoko/packages/releases/download/czdev-buffer/marauder_0.6.116-rev1_arm64.deb",
+  "sha256": "c21a92e77c68f20096d1d1262d414254b6f5fe48cdded8c7ad54226c730a2822",
+  "size": 3188272,
+  "package": "marauder",
+  "version": "0.6.116-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "justcallmekoko",
+  "uploader_email": "justcallmekoko@users.noreply.github.com"
+}
