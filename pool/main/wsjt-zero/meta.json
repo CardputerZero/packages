@@ -1,0 +1,29 @@
+{
+  "title": "WSJT_Zero",
+  "summary": "把WSJT-X搬上Cardputer Zero了",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "WSJT",
+  "source_repo": "https://github.com/RiviaRammer/CardputerZeroApps",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "RiviaRammer",
+    "github": "RiviaRammer"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png"
+  ],
+  "icon": "wsjt-zero_icon.png",
+  "published_at": "2026-12-12T15:50:55+00:00",
+  "updated_at": "2026-12-12T15:50:55+00:00"
+}
