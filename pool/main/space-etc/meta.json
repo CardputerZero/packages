@@ -1,0 +1,34 @@
+{
+  "title": "Space, Etc.",
+  "summary": "Trade, fight and explore eight galaxies of stars, planets and pirates. Etc.",
+  "description": "A small ship, a big galaxy, and a lot of space and such.\r\n\r\nStart with a few credits and a battered ship, then make your own way. Buy low and sell high across thousands of star systems, take missions, hunt pirates for bounties, smuggle, mine asteroids and planetary rings, or turn pirate yourself and keep one eye on the police. Chart new worlds for first-discovery credit, scan exotic stars from black holes to Wolf-Rayet giants, and land at surface ports beside cities that light up the night side.\r\n\r\nEarn your way up the shipyard from light fighters to capital-class warships, fit better lasers, shields and utilities, hire wingmen, and rise through combat, trade and exploration ranks. Pirates learn as you do, so the fights get sharper the further you go.\r\n\r\nEight procedurally generated galaxies, all in software-rendered 3D, made for the CardputerZero screen and keyboard, with support for an external HDMI display.",
+  "categories": [
+    "Games"
+  ],
+  "license": "MIT",
+  "share_code": "SETC",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": true,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "m1sT",
+    "github": "slavicronenko"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "space-etc_icon.png",
+  "published_at": "2026-12-12T09:08:02+00:00",
+  "updated_at": "2026-12-12T09:08:02+00:00"
+}
