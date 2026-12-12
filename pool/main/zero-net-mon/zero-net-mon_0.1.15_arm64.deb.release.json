@@ -1,0 +1,11 @@
+{
+  "filename": "zero-net-mon_0.1.15_arm64.deb",
+  "url": "https://github.com/zedward856-spec/packages/releases/download/czdev-buffer/zero-net-mon_0.1.15_arm64.deb",
+  "sha256": "9f8db2aa259366f8e5ecc0b02187bc664aaa3e105bbf0d30ca11f438381d5875",
+  "size": 1487232,
+  "package": "zero-net-mon",
+  "version": "0.1.15",
+  "architecture": "arm64",
+  "uploaded_by": "zedward856-spec",
+  "uploader_email": "zedward856-spec@users.noreply.github.com"
+}
