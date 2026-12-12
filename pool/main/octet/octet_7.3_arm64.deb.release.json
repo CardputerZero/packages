@@ -1,0 +1,11 @@
+{
+  "filename": "octet_7.3_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/FuzzyDweeb-1526910c-0c46-47cf-ba98-8a561f1582ea__octet_7.3_arm64.deb",
+  "sha256": "bf181d81ef900c9652074f1554d421a2f2c803c81285c2e71e27b8f65134cb72",
+  "size": 2802862,
+  "package": "octet",
+  "version": "7.3",
+  "architecture": "arm64",
+  "uploaded_by": "FuzzyDweeb",
+  "uploader_email": "fuzzydweeb@users.noreply.github.com"
+}
