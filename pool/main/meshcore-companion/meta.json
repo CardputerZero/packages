@@ -1,7 +1,7 @@
 {
   "title": "MeshCore Companion",
-  "summary": "MeshCore messaging with a background Companion that starts at boot",
-  "description": "MeshCore Companion runs in the background, even when the GUI is closed. This independent Linux port based on upstream MeshCore Companion installs a systemd system service under the selected non-root account and a keyboard-driven LVGL app in AppLaunch. On fresh install the package starts Companion immediately and enables it at boot. On upgrade it preserves whether Companion was running and enabled at boot. Autostart starts Companion, not the GUI; open MeshCore from AppLaunch to use it. Setup → Radio setup → Wizard configures node name, a matching preset or custom frequency/bandwidth/SF/CR, path-hash length, and Flood scope, then offers Review and apply. Manual setup edits frequency, bandwidth, SF, or CR; Network (path, scope) edits routing settings. Tools → GPS contains GNSS Status and Share my position. Tools → Flood Advert and Tools → Zero-hop Advert can include one GPS fix after explicit confirmation. Requires M5 CardputerZero, CAP LoRa-1262, and a suitable antenna. Coordinates are never added automatically. See the README for first-time setup, support, and license details.\r\n\r\nWhat's new in GUI 0.2.1\r\n- Fixed an issue that prevented some repeaters from displaying their full Neighbours lists.\r\n- Fixed outdated repeater Status information when login is required.\r\n- Introduced independent GUI and Companion version numbering.\r\n- Corrected Share my position destination labels, including the built-in Public channel.",
+  "summary": "MeshCore messaging with a background Bluetooth LE Companion that starts at boot",
+  "description": "MeshCore Companion runs in the background and starts at boot by default. Connect from the official MeshCore mobile app over Bluetooth Low Energy (BLE), even while the on-device GUI is closed. Open MeshCore from AppLaunch to use the keyboard-driven GUI directly.\r\n\r\nA fresh install starts Companion immediately and enables it at boot. Upgrades preserve the existing service and autostart settings.\r\n\r\nThe Radio setup wizard guides you through the node name, radio profile, path hash length, and region settings. You can also edit these settings separately.\r\n\r\nOpen Setup → Radio setup → Region Scope to discover regions from nearby repeaters or add them by name. Discovered regions are saved automatically. You can remove saved regions and set or clear the default region for outgoing messages. Clearing the default keeps the saved regions available for identifying incoming messages.\r\n\r\nCheck GNSS status, share your position with a channel or contact, or include coordinates in a Flood or Zero-hop Advert after confirming.\r\n\r\nRequires an M5 Cardputer Zero, a CAP LoRa-1262, and a suitable antenna.\r\n\r\nWhat's new in GUI 0.3.0\r\n- Added a dedicated Region Scope screen for discovering, adding, and removing saved regions and choosing an optional default for sending.\r\n- Separated Radio profile, Path hash length, and Region Scope into their own settings screens. The wizard uses the same saved region list.\r\n- Opened channel messages now show a compact timestamp and, when available, the hop count, path hash width, and detected region.\r\n- Fixed Sym keyboard input for punctuation, including -, +, and ?.",
   "categories": [
     "Hardware & IoT",
     "Radio & Comms"
@@ -26,10 +26,9 @@
     "screenshots/screenshot-0.png",
     "screenshots/screenshot-1.png",
     "screenshots/screenshot-2.png",
-    "screenshots/screenshot-3.png",
-    "screenshots/screenshot-4.png"
+    "screenshots/screenshot-3.png"
   ],
   "icon": "meshcore-companion_icon.png",
   "published_at": "2026-12-06T18:10:09+00:00",
-  "updated_at": "2026-12-11T23:31:14+00:00"
+  "updated_at": "2026-12-13T18:33:34+00:00"
 }
