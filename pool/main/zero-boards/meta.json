@@ -1,0 +1,34 @@
+{
+  "title": "Zero Boards",
+  "summary": "22 board, tile and card games with a tunable AI: chess, mahjong, go and more.",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/1-chess.png",
+    "screenshots/2-mahjong.png",
+    "screenshots/3-xiangqi.png",
+    "screenshots/4-four-in-a-row.png",
+    "screenshots/5-checkers.png",
+    "screenshots/6-backgammon.png"
+  ],
+  "description": "Zero Boards is a table of classic games for the CardputerZero, made for its screen and keyboard.\n\nGames: Chess, Checkers, Go, Backgammon, Mahjong, Xiangqi, Shogi, Dominoes, Mancala, Reversi, Gomoku, Four in a Row, Nine Men's Morris, Chinese Checkers, Property Tycoon, Word Grid, Hex Traders, Mansion Mystery, World Conquest, Crazy Eights+, Short Fuse, Hex Push.\n\n- Play the AI, friends on the same device (pass and play, with hidden hands kept hidden), or a mix.\n- One difficulty slider for every game, set as a percentile of human players and shown as an Elo or kyu/dan rating. The AI thinks about as long as you do.\n- Every game has a short How to play, shown the first time you open it.\n- The home screen shows each game playing itself, so you can see what it looks like before you start.\n- Real pieces where it matters: Chinese characters on xiangqi, kanji on shogi, proper mahjong tiles, pixel chess pieces.\n- Light and dark themes, sound effects, and your setup is remembered per game.\n\nNo network, no accounts, no ads. Arrows: F X Z C (no Fn needed).",
+  "license": "MIT",
+  "icon": "icon-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZBRD",
+  "author": {
+    "github": "zedward856-spec",
+    "display_name": "sl01220"
+  },
+  "published_at": "2026-12-13T10:52:03+00:00",
+  "updated_at": "2026-12-13T10:52:03+00:00"
+}
