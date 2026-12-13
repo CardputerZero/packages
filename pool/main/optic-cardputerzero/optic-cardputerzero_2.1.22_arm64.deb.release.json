@@ -1,0 +1,11 @@
+{
+  "filename": "optic-cardputerzero_2.1.22_arm64.deb",
+  "url": "https://github.com/zedward856-spec/packages/releases/download/czdev-buffer/optic-cardputerzero_2.1.22_arm64.deb",
+  "sha256": "e1417a9dcc65e6e7aae19d4ecffa009c01256775b01e2facb76b67985d1190d2",
+  "size": 1780596,
+  "package": "optic-cardputerzero",
+  "version": "2.1.22",
+  "architecture": "arm64",
+  "uploaded_by": "zedward856-spec",
+  "uploader_email": "zedward856-spec@users.noreply.github.com"
+}
