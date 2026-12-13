@@ -1,0 +1,11 @@
+{
+  "filename": "pulse-clash_0.1.0-m5stack1_arm64.deb",
+  "url": "https://github.com/zhuzhe1983/packages/releases/download/czdev-buffer/pulse-clash_0.1.0-m5stack1_arm64.deb",
+  "sha256": "94e64031e39b11181cb09f8f4332ea603ba90e593cb73951143530412fcf20e9",
+  "size": 8384500,
+  "package": "pulse-clash",
+  "version": "0.1.0-m5stack1",
+  "architecture": "arm64",
+  "uploaded_by": "zhuzhe1983",
+  "uploader_email": "1917345+zhuzhe1983@users.noreply.github.com"
+}
