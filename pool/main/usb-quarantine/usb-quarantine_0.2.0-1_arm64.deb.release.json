@@ -1,0 +1,11 @@
+{
+  "filename": "usb-quarantine_0.2.0-1_arm64.deb",
+  "url": "https://github.com/at0m-b0mb/packages/releases/download/czdev-buffer/usb-quarantine_0.2.0-1_arm64.deb",
+  "sha256": "bad02ac0f9c4585784e8ea225b59fdaeaced76e017683ed6e849879ed446197d",
+  "size": 1183396,
+  "package": "usb-quarantine",
+  "version": "0.2.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "at0m-b0mb",
+  "uploader_email": "at0m-b0mb@users.noreply.github.com"
+}

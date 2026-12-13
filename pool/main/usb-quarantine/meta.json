@@ -1,0 +1,36 @@
+{
+  "title": "USB Quarantine",
+  "summary": "Plug in an unknown USB stick: see what it is, and what it tries to do",
+  "categories": [
+    "Security",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/watch-typing-light.png",
+    "screenshots/watch-read-light.png",
+    "screenshots/verdict-typed-light.png",
+    "screenshots/look-taught-dark.png",
+    "screenshots/verdict-changed-dark.png",
+    "screenshots/picker-dark.png"
+  ],
+  "description": "Plug a USB stick, a cable or a gadget someone handed you into the Cardputer Zero and USB Quarantine reads what it says it is: a drive, a keyboard, a network adapter, or several at once. A flash drive that is also a keyboard is the classic keystroke-injection stick; a cable that answers at all is not only a cable.\n\nIf the thing can type, the app takes its keys the moment it is plugged in, before it can type anything into this Cardputer. What it types lands in a box on the screen and reaches nothing else. You see it live - how many keys, how fast, and the gaps between them drawn as a strip, because a hand is ragged and a machine is a comb - and when it stops, the app reads the payload back as the steps it took, in order, with the address it reached for and which system it was written for.\n\nThe camera can look at the thing in your hand and say what it appears to be. The model starts out knowing nothing and learns from your own gear: hold a drive up, press a key, and it has an example. Until you teach it, it says so and asks you instead.\n\nEvery reading gets a grade from A to F, the reasons in plain words, the parts inside the plug, and what the check cannot see. It notices a device that changes after it is plugged in, and takes its keys at that moment too. It runs without root, changes nothing on the system, keeps no picture and sends nothing anywhere, and has a demo with eight made-up devices so all of it can be tried with nothing plugged in.\n\nIt is a reading, not a clearance. A device writes its own description and can lie in it, so no screen in this app calls anything safe.",
+  "license": "MIT",
+  "source_repo": "https://github.com/at0m-b0mb/USB-Quarantine-CardputerZero",
+  "icon": "store-icon.png",
+  "permissions": {
+    "camera": true,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "USBQ",
+  "author": {
+    "github": "at0m-b0mb",
+    "display_name": "at0m-b0mb"
+  },
+  "published_at": "2026-12-13T16:53:35+00:00",
+  "updated_at": "2026-12-13T16:53:35+00:00"
+}
