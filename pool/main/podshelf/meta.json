@@ -1,0 +1,45 @@
+{
+  "title": "PodShelf",
+  "summary": "Podcasts and Audiobookshelf, with offline downloads, resume and sleep timer",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/1-home.png",
+    "screenshots/3-episodes.png",
+    "screenshots/10-downloads.png",
+    "screenshots/4-player.png",
+    "screenshots/5-audiobookshelf.png",
+    "screenshots/2-search.png"
+  ],
+  "description": "PodShelf is a podcast player and Audiobookshelf client made for the 320x170 screen and the keyboard.\n\nEASY TO FIND YOUR WAY\n- Four tabs (Listen, Podcasts, Books, Settings), switched with Z and C\n- Listen shows what you were playing and the newest episodes of your shows\n- Every screen shows its keys at the bottom; Tab opens a menu of what you can do with the selected row\n- Space opens the player from anywhere\n\nPODCASTS\n- Search the Apple Podcasts directory, or paste any RSS feed address\n- Subscribe, browse episodes with dates and lengths, read the show notes\n- Resumes every episode where you stopped; marks finished episodes as played\n- Episode lists are saved on the card, so they open at once and work offline\n- Find language-learning shows by language; paste an Apple Podcasts link or a feed address\n\nDOWNLOADS\n- Download one episode (D) or a whole show (A): all, unplayed or the newest five\n- See the progress, the space used and the space left; downloads carry on after a restart\n- Downloaded episodes play without Wi-Fi\n- Auto-download new episodes of the shows you choose, checked every hour\n- Delete one, a whole show, or everything you have played (or delete after playing)\n\nAUDIOBOOKSHELF\n- Sign in to your own Audiobookshelf server with a password or an API key\n- Continue listening, browse and search your libraries, audiobooks and podcasts\n- Books made of many files play as one, with chapters\n- Your position syncs back to the server, so you can carry on in the phone app\n\nPLAYER\n- Skip back and forward, speed 0.8x to 2x, sleep timer (minutes or end of chapter)\n- fn+Q play/pause, fn+W/fn+E skip and fn+S/fn+D volume work on every screen\n\nPlays through mpv, which installs with the app. Needs Wi-Fi to stream; downloaded episodes play offline. YouTube links are not supported. Audiobookshelf needs your own server; PodShelf only talks to the address you type. Not affiliated with Apple or with the Audiobookshelf project.",
+  "locales": {
+    "zh-CN": {
+      "title": "PodShelf",
+      "summary": "播客与 Audiobookshelf 播放器：离线下载、断点续听、睡眠定时"
+    },
+    "ar": {
+      "title": "PodShelf",
+      "summary": "مشغّل بودكاست وAudiobookshelf مع التنزيل دون اتصال والاستئناف ومؤقت النوم"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+  "icon": "podshelf-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "PDSH",
+  "author": {
+    "github": "Moo93egy",
+    "display_name": "Osama"
+  },
+  "published_at": "2026-12-14T11:06:35+00:00",
+  "updated_at": "2026-12-14T11:06:35+00:00"
+}
