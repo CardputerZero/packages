@@ -1,0 +1,11 @@
+{
+  "filename": "zeronetcdp_0.6.0_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zeronetcdp_0.6.0_arm64.deb",
+  "sha256": "6de10044185d59a2f0c1ba730685c7ffc4e4dd2797f6357e0c129eb3be99d9ea",
+  "size": 821540,
+  "package": "zeronetcdp",
+  "version": "0.6.0",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
