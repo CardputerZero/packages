@@ -1,0 +1,11 @@
+{
+  "filename": "zrterm_1.1.1_arm64.deb",
+  "url": "https://github.com/nyasu3w2022-auto/packages/releases/download/czdev-buffer/zrterm_1.1.1_arm64.deb",
+  "sha256": "44139156f6974c8ff2bbcc3105dee3be13b49e145d888cf09483b899c69ddf58",
+  "size": 1913670,
+  "package": "zrterm",
+  "version": "1.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "nyasu3w2022-auto",
+  "uploader_email": "nyasu3w2022-auto@users.noreply.github.com"
+}
