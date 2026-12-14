@@ -1,0 +1,35 @@
+{
+  "title": "Beaker",
+  "summary": "Falling-sand chemistry lab: pour, heat, stir, tilt and watch real reactions.",
+  "categories": [
+    "Education",
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/1-vortex.png",
+    "screenshots/2-potassium.png",
+    "screenshots/3-indicator.png",
+    "screenshots/4-add.png",
+    "screenshots/5-stats.png",
+    "screenshots/6-electrolysis.png"
+  ],
+  "description": "Beaker turns the CardputerZero into a pocket chemistry lab. Hold it sideways and the whole screen is a tall glass beaker full of falling-sand physics: every grain of powder, drop of liquid and wisp of gas moves on its own.\n\n- 60+ substances on 7 shelves (metals, non-metals, acids, bases, salts, liquids, household), added in moles as solid, liquid or gas\n- Real school chemistry: neutralisation with universal indicator and phenolphthalein, metals in acid, sodium and potassium in water, displacement (copper from copper sulfate), precipitates, limewater, catalysts, burning, electrolysis\n- Balanced equations with state symbols in the reaction log; temperature, pH, pressure and contents in Stats\n- Tools: hot plate (up to 500 °C), ice bath, condenser, lid, magnetic stir bar with a 3D whirlpool, match for gas tests, electrodes\n- Tilt the device to slosh and pour (IMU); shake to mix\n- Dark and White themes, Tab shows the keys on every screen",
+  "license": "MIT",
+  "icon": "icon-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": true,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "BEAK",
+  "author": {
+    "github": "zedward856-spec",
+    "display_name": "sl01220"
+  },
+  "published_at": "2026-12-14T09:32:33+00:00",
+  "updated_at": "2026-12-14T09:32:33+00:00"
+}
