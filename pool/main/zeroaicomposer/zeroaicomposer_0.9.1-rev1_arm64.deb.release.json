@@ -1,0 +1,11 @@
+{
+  "filename": "zeroaicomposer_0.9.1-rev1_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zeroaicomposer_0.9.1-rev1_arm64.deb",
+  "sha256": "e91c038e50996740bb5727d51443df3fd52bcfca287fb85bd293765e3fb6e73d",
+  "size": 960348,
+  "package": "zeroaicomposer",
+  "version": "0.9.1-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}

@@ -12,7 +12,7 @@
     "screenshots/help-title-en.png",
     "screenshots/export-en.png"
   ],
-  "description": "A small neural network writes melodies note by note on the device, over chords: no connection, no samples. Its network (118,538 parameters, 124 KB) was trained on pieces written by our own rules, then fine-tuned on MIDI transcriptions of game music and on scores of the PDMX collection, many of which cover protected songs.\n\nSixteen styles, a second one to mix in, boldness in five steps, any key. Pieces of 8, 16 or 37 bars, solo or with a band (chords, bass, drums) that follows the sections of the piece. Seven sounds: Bontempi reed organ, chip, FM, and the emulated sound chips of the NES, Game Boy, Master System and Mega Drive. Export to MIDI, NES and Game Boy ROMs and music files, or Sega VGM. Keep the ones you like as MIDI and WAV files.\n\nThe help (H) is a small demo showing the network at work, with its own tune whose lead the network wrote. Interface in French, English, Japanese and Simplified Chinese (F2).",
+  "description": "A small neural network writes melodies note by note on the device, over chords: no connection, no samples. Its network (118,538 parameters, 124 KB) was trained on pieces written by our own rules, then fine-tuned on MIDI transcriptions of game music and on scores of the PDMX collection, many of which cover protected songs.\n\nSixteen styles, a second one to mix in, boldness in five steps, any key. Pieces of 8 to 101 bars, solo or with a band (chords, bass, drums) that follows the sections of the piece, each style with its own drums, pads and echoes. Seven sounds: Bontempi reed organ, chip, FM, and the emulated sound chips of the NES, Game Boy, Master System and Mega Drive. Export to MIDI, NES and Game Boy ROMs and music files, or Sega VGM. Keep the ones you like as MIDI and WAV files.\n\nSurf your melody (G): a 3D track of three lanes that climbs and plunges with the music, notes to pick up and blocks to avoid, four worlds, each with its own road, a tunnel and a great jump in long pieces, a gesture for each world (gates, ravines, ribbons, corkscrews), three levels and your best scores.\n\nThe help (H) is a small demo showing the network at work, with its own tune whose lead the network wrote. Interface in French, English, Japanese and Simplified Chinese (F2).",
   "locales": {
     "fr": {
       "title": "ZeroAIComposer",
@@ -45,5 +45,5 @@
     "display_name": "sukoshi1507"
   },
   "published_at": "2026-12-04T14:21:34+00:00",
-  "updated_at": "2026-12-04T14:21:34+00:00"
+  "updated_at": "2026-12-14T23:06:44+00:00"
 }
