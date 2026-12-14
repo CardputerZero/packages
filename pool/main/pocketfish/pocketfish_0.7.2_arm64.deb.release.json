@@ -1,0 +1,11 @@
+{
+  "filename": "pocketfish_0.7.2_arm64.deb",
+  "url": "https://github.com/momo20261121/packages/releases/download/czdev-buffer/pocketfish_0.7.2_arm64.deb",
+  "sha256": "26e97489bb2ac2b6174a94fcb7bf4837c7e291fc20f8b496b19927d8bf230c4a",
+  "size": 659728,
+  "package": "pocketfish",
+  "version": "0.7.2",
+  "architecture": "arm64",
+  "uploaded_by": "momo20261121",
+  "uploader_email": "momo20261121@users.noreply.github.com"
+}
