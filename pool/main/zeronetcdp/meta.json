@@ -10,9 +10,9 @@
     "screenshots/segment.png",
     "screenshots/network.png",
     "screenshots/ping.png",
-    "screenshots/help.png"
+    "screenshots/radar.png"
   ],
-  "description": "ZeroNetCDP shows the switch, port, VLAN and link at the other end of the Ethernet cable, from CDP and LLDP, and keeps a history.\n\nIt also shows what a port or Wi-Fi network lets through (mask, hosts heard by ARP, DHCP answers), the adapters with their addresses, and runs ping, DNS lookup, TCP port and subnet scan. These tests send packets: use them only on a network you may test.\n\nA small system service captures CDP, LLDP, ARP and DHCP only and sends nothing but a DHCP Discover when asked; the app itself runs without privileges. Slide the slider above the USB-A port to HUB, then reboot once after installing.\n\nTiled menu and 3D help screen. Interface in English and French.",
+  "description": "ZeroNetCDP shows the switch, port, VLAN and link at the other end of the Ethernet cable, from CDP and LLDP, and keeps a history.\n\nIt also shows what a port or Wi-Fi network lets through (mask, hosts heard by ARP, DHCP answers), the adapters with their addresses, and runs ping, DNS lookup, TCP port and subnet scan. These tests send packets: use them only on a network you may test.\n\nA small system service captures CDP, LLDP, ARP and DHCP only and sends nothing but a DHCP Discover when asked; the app itself runs without privileges. Slide the slider above the USB-A port to HUB, then reboot once after installing.\n\nA radar (menu, key w) follows the level of one Wi-Fi access point or Bluetooth device: HOTTER, COLDER, STEADY, a rough distance and optional clicks. Wi-Fi is passive unless you ask for scans; Bluetooth scanning transmits and is asked for each time. The target name and BSSID stay hidden until shown.\n\nTiled menu and 3D help screen. Interface in English and French.",
   "locales": {
     "fr": {
       "title": "ZeroNetCDP",
@@ -37,5 +37,5 @@
     "display_name": "sukoshi1507"
   },
   "published_at": "2026-12-10T22:33:35+00:00",
-  "updated_at": "2026-12-10T22:33:35+00:00"
+  "updated_at": "2026-12-14T23:44:39+00:00"
 }
