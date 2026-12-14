@@ -1,0 +1,11 @@
+{
+  "filename": "cz-peers_1.4.0_all.deb",
+  "url": "https://github.com/InstantComet/packages/releases/download/czdev-buffer/cz-peers_1.4.0_all.deb",
+  "sha256": "773c24223c88c908a646896a743539e33ed100b5c10e674a4392ab95e1f4f4f4",
+  "size": 36372,
+  "package": "cz-peers",
+  "version": "1.4.0",
+  "architecture": "all",
+  "uploaded_by": "InstantComet",
+  "uploader_email": "InstantComet@users.noreply.github.com"
+}
