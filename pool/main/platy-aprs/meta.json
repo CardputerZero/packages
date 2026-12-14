@@ -1,0 +1,45 @@
+{
+  "title": "Platy APRS",
+  "summary": "APRS messaging, station tracking, map and iGate for licensed hams",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/home.png",
+    "screenshots/stations.png",
+    "screenshots/station.png",
+    "screenshots/map.png",
+    "screenshots/monitor.png",
+    "screenshots/settings.png"
+  ],
+  "description": "Send and receive APRS messages, track nearby stations on a map, watch the packet monitor and beacon your position, all from the CardputerZero's keyboard. Works over the Cap LoRa-1262 (LoRa APRS), a Bluetooth or network KISS TNC, or APRS-IS over Wi-Fi, with an iGate and digipeater. Includes a desktop app for HDMI or VNC sessions and a web config page. Transmitting requires an amateur radio licence.",
+  "locales": {
+    "zh-CN": {
+      "title": "Platy APRS",
+      "summary": "业余无线电 APRS 消息、电台追踪、地图与 iGate"
+    },
+    "ja": {
+      "title": "Platy APRS",
+      "summary": "アマチュア無線の APRS メッセージ、局の追跡、地図、iGate"
+    }
+  },
+  "license": "GPL-3.0-or-later",
+  "source_repo": "https://github.com/oumike/platy-aprs",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "PLTY",
+  "author": {
+    "github": "oumike",
+    "display_name": "oumike"
+  },
+  "published_at": "2026-12-14T05:04:46+00:00",
+  "updated_at": "2026-12-14T05:04:46+00:00"
+}
