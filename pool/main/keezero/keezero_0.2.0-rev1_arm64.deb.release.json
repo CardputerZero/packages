@@ -1,0 +1,11 @@
+{
+  "filename": "keezero_0.2.0-rev1_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/keezero_0.2.0-rev1_arm64.deb",
+  "sha256": "d55a572f23804497e91d3948bff6a97de7587bfd8e66861ef074310925a0a897",
+  "size": 1996370,
+  "package": "keezero",
+  "version": "0.2.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "m9osama@gmail.com"
+}

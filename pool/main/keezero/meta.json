@@ -1,0 +1,45 @@
+{
+  "title": "KeeZero",
+  "summary": "KeePass password manager: edit entries, 2FA codes, web console, USB copy",
+  "categories": [
+    "Security"
+  ],
+  "screenshots": [
+    "screenshots/groups.png",
+    "screenshots/entry.png",
+    "screenshots/editor.png",
+    "screenshots/generator.png",
+    "screenshots/web.png",
+    "screenshots/unlock.png"
+  ],
+  "description": "KeeZero is a KeePass password manager for the Cardputer Zero. It opens and edits your KeePass database (.kdbx), so the same vault works on the device, your phone and your PC.\n\nOn the device: add, edit, move and delete entries and groups, generate strong passwords, add 2FA keys and see live TOTP codes, search everything, empty the recycle bin, change the master password, or create a new database.\n\nWeb console (off until you turn it on): open the vault in a browser on your phone or PC on the same Wi-Fi, over HTTPS with a one-time access code shown on the device screen. Browse, copy, add and edit entries with a full keyboard and download the .kdbx file. It stops when the vault locks, after 10 minutes without use, or after 5 wrong codes.\n\nCopy to phone or PC: copy the vault to a USB stick or SD card from the menu, download it from the web console, or keep it in sync with Syncthing. Open it with KeePassXC, KeePassDX or Strongbox.\n\nSafe saving: every change is saved at once, checked by decrypting it again before the old file is replaced, and the previous file is kept as a backup (last 10). If the file was changed elsewhere meanwhile (Syncthing, a PC), KeeZero writes a separate conflict copy instead of overwriting it.\n\nSupports KDBX 3.1 and KDBX 4 from KeePass, KeePassXC, KeePassDX and Strongbox: AES-256 and ChaCha20, Argon2d, Argon2id and AES-KDF, passwords, key files (.key/.keyx) or both. New databases use KDBX 4 with Argon2id. The vault locks itself after 2 minutes idle (or press L), and secrets are wiped from memory on lock.",
+  "locales": {
+    "zh-CN": {
+      "title": "KeeZero",
+      "summary": "KeePass 密码管理器：编辑条目、两步验证码、网页控制台、复制到 U 盘"
+    },
+    "ar": {
+      "title": "KeeZero",
+      "summary": "مدير كلمات مرور KeePass: تعديل الإدخالات ورموز التحقق وواجهة ويب ونسخ إلى USB"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+  "icon": "keezero_256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "KEEZ",
+  "author": {
+    "github": "Moo93egy",
+    "display_name": "Osama"
+  },
+  "published_at": "2026-12-14T12:53:30+00:00",
+  "updated_at": "2026-12-14T12:53:30+00:00"
+}
