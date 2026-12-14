@@ -1,0 +1,11 @@
+{
+  "filename": "quish_0.3.2-rev1_arm64.deb",
+  "url": "https://github.com/at0m-b0mb/packages/releases/download/czdev-buffer/quish_0.3.2-rev1_arm64.deb",
+  "sha256": "32b2d1a69cb1aa917c57226efb87390a79fc2d1c003fbb4415532bcbd5944c72",
+  "size": 1500840,
+  "package": "quish",
+  "version": "0.3.2-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "at0m-b0mb",
+  "uploader_email": "at0m-b0mb@users.noreply.github.com"
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Quish",
+  "summary": "Read a QR code before your phone does: see where it goes, graded A to F",
+  "categories": [
+    "Security",
+    "Education"
+  ],
+  "screenshots": [
+    "screenshots/02-sticker-over-meter.png",
+    "screenshots/03-why.png",
+    "screenshots/18-online-result.png",
+    "screenshots/19-online-found.png",
+    "screenshots/11-parcel-dark.png",
+    "screenshots/16-online-ask.png"
+  ],
+  "description": "Point the camera at a QR code and Quish shows you what it says before anything opens it: the domain a link really lands on, the network a Wi-Fi code would join, the account a payment code would pay. Then it grades it, A to F, and says why, finding by finding.\n\nIt catches what QR phishing relies on: a sticker over the meter's real code (two codes in view on something that takes money), lookalike domains such as paypa1, a brand worn as a subdomain, link shorteners and dynamic-QR redirects that hide the destination, cheap domain endings, open or WEP Wi-Fi, a payee name that claims a bank its account does not, and crypto requests nobody can reverse. A link from a text or an email can be typed in by hand and checked the same way.\n\nBy default Quish reads the code, never the website: nothing is opened or sent. When you want more, press O on a verdict for the online check. Only after you confirm, it follows the link's redirects to where it really ends, reads that page without running it, and looks up how old the domain is; a brand-new domain or a login page imitating a brand lowers the grade. The online check can only lower a grade, never raise it, and the word safe never appears. Press D for ten built-in demo codes.",
+  "locales": {
+    "zh-CN": {
+      "title": "Quish",
+      "summary": "在手机打开之前先读懂二维码：看清它通向哪里，并给出 A 到 F 的评级"
+    },
+    "ja": {
+      "title": "Quish",
+      "summary": "スマホより先にQRコードを読む：行き先を表示し、AからFで評価"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/at0m-b0mb/Quish-CardputerZero",
+  "icon": "store-icon.png",
+  "permissions": {
+    "camera": true,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "QISH",
+  "author": {
+    "github": "at0m-b0mb",
+    "display_name": "at0m-b0mb"
+  },
+  "published_at": "2026-12-11T02:58:22+00:00",
+  "updated_at": "2026-12-11T02:58:22+00:00"
+}
