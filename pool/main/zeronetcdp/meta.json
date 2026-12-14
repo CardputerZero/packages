@@ -1,0 +1,41 @@
+{
+  "title": "ZeroNetCDP",
+  "summary": "Plug in the cable: switch, port and VLAN from CDP and LLDP",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/menu.png",
+    "screenshots/port.png",
+    "screenshots/segment.png",
+    "screenshots/network.png",
+    "screenshots/ping.png",
+    "screenshots/help.png"
+  ],
+  "description": "ZeroNetCDP shows the switch, port, VLAN and link at the other end of the Ethernet cable, from CDP and LLDP, and keeps a history.\n\nIt also shows what a port or Wi-Fi network lets through (mask, hosts heard by ARP, DHCP answers), the adapters with their addresses, and runs ping, DNS lookup, TCP port and subnet scan. These tests send packets: use them only on a network you may test.\n\nA small system service captures CDP, LLDP, ARP and DHCP only and sends nothing but a DHCP Discover when asked; the app itself runs without privileges. Slide the slider above the USB-A port to HUB, then reboot once after installing.\n\nTiled menu and 3D help screen. Interface in English and French.",
+  "locales": {
+    "fr": {
+      "title": "ZeroNetCDP",
+      "summary": "Branchez le câble : switch, port et VLAN par CDP et LLDP"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/sukoshi1507/zeronetcdp",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": true,
+    "external_display": false
+  },
+  "share_code": "ZNCD",
+  "author": {
+    "github": "sukoshi1507",
+    "display_name": "sukoshi1507"
+  },
+  "published_at": "2026-12-10T22:33:35+00:00",
+  "updated_at": "2026-12-10T22:33:35+00:00"
+}
