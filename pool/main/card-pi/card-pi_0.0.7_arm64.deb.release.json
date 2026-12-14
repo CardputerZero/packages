@@ -1,0 +1,11 @@
+{
+  "filename": "card-pi_0.0.7_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Moeyuuko-3a2fde42-cdfe-4468-ab61-f00083b974fc__card-pi_0.0.7_arm64.deb",
+  "sha256": "492fcac19672747f8a2634a05b5422adced9858a4bde47c8b3562338e467bb2f",
+  "size": 44350,
+  "package": "card-pi",
+  "version": "0.0.7",
+  "architecture": "arm64",
+  "uploaded_by": "Moeyuuko",
+  "uploader_email": "moeyuuko@users.noreply.github.com"
+}
