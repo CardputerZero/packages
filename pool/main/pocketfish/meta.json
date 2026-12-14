@@ -1,6 +1,6 @@
 {
   "title": "PocketFish",
-  "summary": "A quiet pocket aquarium for CardputerZero (beta).",
+  "summary": "A quiet pocket aquarium for CardputerZero.",
   "categories": [
     "Games",
     "Lifestyle"
@@ -31,5 +31,5 @@
     "display_name": "PocketFish"
   },
   "published_at": "2026-11-23T11:52:29+00:00",
-  "updated_at": "2026-12-14T00:34:22+00:00"
+  "updated_at": "2026-12-14T00:39:56+00:00"
 }
