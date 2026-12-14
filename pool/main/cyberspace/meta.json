@@ -1,0 +1,44 @@
+{
+  "title": "Cyberspace",
+  "summary": "Read, reply and write on cyberspace.online, on the panel and on HDMI.",
+  "description": "A full cyberspace.online client for the Cardputer Zero keyboard. Read the feed, topics, notices, forums and saved entries; open long entries with markdown, code blocks, quotes and pictures; reply, write, send C-Mail and talk in cIRC chat rooms.\n\nPlug in an HDMI screen and the app shows on both screens at once: a compact layout on the 320x170 panel and a wide layout with a side menu on the TV, up to 1080p, each with its own text size. Songs and YouTube links in entries play on the device, and videos play full screen on HDMI.\n\nAfter the first login you pick the eight sections for your side menu. Sixteen themes, from VT320 amber to C64 blue. Press ? for every shortcut.\n\nYou need a cyberspace.online account, made on the website. The app keeps only the session token on the device, never the password. Network use: cyberspace.online, its picture host, and the media hosts of links in entries (such as YouTube). External display: the HDMI output. Setup guide: https://github.com/jadflat/cyberspace/blob/main/docs/SETUP.md\n\nAn independent client, not made by cyberspace.online.",
+  "categories": [
+    "Radio & Comms",
+    "Lifestyle"
+  ],
+  "screenshots": [
+    "screenshots/feed.png",
+    "screenshots/entry.png",
+    "screenshots/notices.png",
+    "screenshots/chat.png",
+    "screenshots/compose.png",
+    "screenshots/menupick.png"
+  ],
+  "icon": "icon.png",
+  "license": "MIT",
+  "source_repo": "https://github.com/jadflat/cyberspace",
+  "author": {
+    "display_name": "jadflat",
+    "github": "jadflat"
+  },
+  "share_code": "CYBR",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "Cyberspace",
+      "summary": "cyberspace.online 客户端：在小屏和 HDMI 上阅读、回复和发帖"
+    },
+    "ja": {
+      "title": "Cyberspace",
+      "summary": "cyberspace.online クライアント。本体画面と HDMI で読む・返信・投稿"
+    }
+  }
+}
