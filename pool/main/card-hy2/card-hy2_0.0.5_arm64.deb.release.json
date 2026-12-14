@@ -1,0 +1,11 @@
+{
+  "filename": "card-hy2_0.0.5_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Moeyuuko-f91d848f-38fe-46c2-89dc-2b6e24f41601__card-hy2_0.0.5_arm64.deb",
+  "sha256": "70c31c02af93878cce67982765599c24a0968c208b5b8e44530ce0d18138d6de",
+  "size": 8383002,
+  "package": "card-hy2",
+  "version": "0.0.5",
+  "architecture": "arm64",
+  "uploaded_by": "Moeyuuko",
+  "uploader_email": "moeyuuko@users.noreply.github.com"
+}
