@@ -1,0 +1,11 @@
+{
+  "filename": "zeroflipper_0.10.1-rev1_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zeroflipper_0.10.1-rev1_arm64.deb",
+  "sha256": "c11b9395c11f20c409f0404f1d5d87271cc16ee907e01a31e6fb89477f938c3f",
+  "size": 966328,
+  "package": "zeroflipper",
+  "version": "0.10.1-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
