@@ -1,0 +1,11 @@
+{
+  "filename": "kyoteimania_0.9.5_arm64.deb",
+  "url": "https://github.com/lafine1211/packages/releases/download/czdev-buffer/kyoteimania_0.9.5_arm64.deb",
+  "sha256": "4b6fc3ea649a98d8f2554d3acd5b44af38a795ca6367e469525f4bbd0ce79773",
+  "size": 806724,
+  "package": "kyoteimania",
+  "version": "0.9.5",
+  "architecture": "arm64",
+  "uploaded_by": "lafine1211",
+  "uploader_email": "lafine1211@users.noreply.github.com"
+}
