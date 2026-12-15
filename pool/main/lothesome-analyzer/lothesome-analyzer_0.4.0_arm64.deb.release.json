@@ -1,0 +1,11 @@
+{
+  "filename": "lothesome-analyzer_0.4.0_arm64.deb",
+  "url": "https://github.com/Sudrien/packages/releases/download/czdev-buffer/lothesome-analyzer_0.4.0_arm64.deb",
+  "sha256": "2ac4143e3233370ec3381a7678146d79e02428a8a743477e6b683e7e98c90e59",
+  "size": 2201374,
+  "package": "lothesome-analyzer",
+  "version": "0.4.0",
+  "architecture": "arm64",
+  "uploaded_by": "Sudrien",
+  "uploader_email": "Sudrien@users.noreply.github.com"
+}

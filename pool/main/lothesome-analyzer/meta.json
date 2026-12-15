@@ -1,0 +1,62 @@
+{
+  "title": "Lothesome",
+  "summary": "Live audio analyzer: spectrum, 1/3-octave RTA, waterfall and sound level meter.",
+  "categories": [
+    "Lifestyle",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/lothesome-bars.png",
+    "screenshots/lothesome-oct.png",
+    "screenshots/lothesome-fall.png",
+    "screenshots/lothesome-usb-off.png",
+    "screenshots/lothesome-meter.png",
+    "screenshots/lothesome-settings.png"
+  ],
+  "description": "The spectrum from 20 Hz to the source's Nyquist, one bar per pixel column; the 31 standard 1/3-octave bands, Fast or Slow, so pink noise reads flat; and the last ten seconds as a waterfall. Above them, a sound level meter: LAeq, LAFmax and LCpeak since the last reset, and CLIP when the input hits full scale; one key shows them large, with what is being listened to.\n\nIt listens to a USB microphone if one is plugged in (set the Host/Slave switch to Host; the screen says so if it is not), else a Bluetooth headset's, else the built-in microphone; key 6 takes another, a headset's on the jack among them.\n\nLevels are dB relative to a full-scale sine, not dB SPL: converting to SPL needs a calibrated reference.\n\nIn seven languages, following system LANG: English, Chinese, Japanese, Spanish, Portuguese, French and Italian.\n\nAlso available for the M5Stack Tab5.",
+  "locales": {
+    "zh-CN": {
+      "title": "Lothesome",
+      "summary": "实时音频分析仪：频谱、1/3 倍频程、瀑布图和声级计。"
+    },
+    "ja": {
+      "title": "Lothesome",
+      "summary": "リアルタイム音響アナライザー：スペクトル、1/3 オクターブ、滝表示、騒音計。"
+    },
+    "es": {
+      "title": "Lothesome",
+      "summary": "Analizador de audio en vivo: espectro, tercios de octava, cascada y sonómetro."
+    },
+    "pt": {
+      "title": "Lothesome",
+      "summary": "Analisador de áudio ao vivo: espectro, terços de oitava, cascata e sonômetro."
+    },
+    "fr": {
+      "title": "Lothesome",
+      "summary": "Analyseur audio en direct : spectre, tiers d'octave, cascade et sonomètre."
+    },
+    "it": {
+      "title": "Lothesome",
+      "summary": "Analizzatore audio dal vivo: spettro, terzi d'ottava, cascata e fonometro."
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Sudrien/lothesome-audio-analyzer",
+  "icon": "lothesome.png",
+  "permissions": {
+    "camera": false,
+    "microphone": true,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "LOTH",
+  "author": {
+    "github": "Sudrien",
+    "display_name": "Sudrien"
+  },
+  "published_at": "2026-12-15T04:57:21+00:00",
+  "updated_at": "2026-12-15T04:57:21+00:00"
+}
