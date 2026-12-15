@@ -1,0 +1,11 @@
+{
+  "filename": "locationzero_0.1.0-8_arm64.deb",
+  "url": "https://github.com/radium-wang/packages/releases/download/czdev-buffer/locationzero_0.1.0-8_arm64.deb",
+  "sha256": "91eaacc573e6963a4b3661344c7579b3b116636b618ef9399263218970de6ca4",
+  "size": 115518,
+  "package": "locationzero",
+  "version": "0.1.0-8",
+  "architecture": "arm64",
+  "uploaded_by": "radium-wang",
+  "uploader_email": "249038647+radium-wang@users.noreply.github.com"
+}
