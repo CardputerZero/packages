@@ -1,0 +1,11 @@
+{
+  "filename": "sp-scanner_0.3.2_arm64.deb",
+  "url": "https://github.com/lafine1211/packages/releases/download/czdev-buffer/sp-scanner_0.3.2_arm64.deb",
+  "sha256": "9b04b53a6a4e5efe13a82d510db9414656121107132e0e5e291523601e72aaf5",
+  "size": 449724,
+  "package": "sp-scanner",
+  "version": "0.3.2",
+  "architecture": "arm64",
+  "uploaded_by": "lafine1211",
+  "uploader_email": "lafine1211@users.noreply.github.com"
+}
