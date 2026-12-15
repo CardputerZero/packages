@@ -1,0 +1,11 @@
+{
+  "filename": "agentzero_0.1.2_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Coreymillia-7a69c8d8-4627-48be-90ea-2ef6064466b8__agentzero_0.1.2_arm64.deb",
+  "sha256": "fb0b66dd2fca96fcb332e36237b068d6e0272c0553ba7b6d4ec87f9cc9ef1234",
+  "size": 74012112,
+  "package": "agentzero",
+  "version": "0.1.2",
+  "architecture": "arm64",
+  "uploaded_by": "Coreymillia",
+  "uploader_email": "coreymillia@gmail.com"
+}
