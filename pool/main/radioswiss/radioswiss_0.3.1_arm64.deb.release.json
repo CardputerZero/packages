@@ -1,0 +1,11 @@
+{
+  "filename": "radioswiss_0.3.1_arm64.deb",
+  "url": "https://github.com/marcs7/packages/releases/download/czdev-buffer/radioswiss_0.3.1_arm64.deb",
+  "sha256": "c611259f6cdbb38cb1c90eebb7c98624dc6350f851a42bd2536a3f7e5fc064f8",
+  "size": 2457596,
+  "package": "radioswiss",
+  "version": "0.3.1",
+  "architecture": "arm64",
+  "uploaded_by": "marcs7",
+  "uploader_email": "marcs7@users.noreply.github.com"
+}
