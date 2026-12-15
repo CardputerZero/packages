@@ -1,0 +1,11 @@
+{
+  "filename": "zeroamp_2.0.3_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/kakashi2018-56588eb8-94e5-4387-afaf-4cee7a4ee979__zeroamp_2.0.3_all.deb",
+  "sha256": "8eecf0986c70f810b99bd4b4cd844c29aeb0f1b012dd366e470ab43ed8d56a5f",
+  "size": 55840,
+  "package": "zeroamp",
+  "version": "2.0.3",
+  "architecture": "all",
+  "uploaded_by": "kakashi2018",
+  "uploader_email": "kakashi2018@users.noreply.github.com"
+}
