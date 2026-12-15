@@ -1,20 +1,20 @@
 {
   "title": "Grok Bots",
   "summary": "Chat with your Grok bots on CardputerZero",
-  "description": "Send a message from the CardputerZero to a Grok bot webhook. The bot replies over Tailscale to this device on port 47615. Only Tailscale addresses are accepted. The bot list, optional reply URL, and bearer keys live in ~/.config/grok-bots/ on the device. The packaged list is an example with an empty webhook. The header shows Wi-Fi signal and battery level. Ctrl+L clears the chat after a confirm. After 60 seconds with no keys the backlight dims, and after 120 seconds it turns off. A key or a bot reply wakes it. Set \"idle\": false in that config to leave the backlight on.",
+  "description": "Send a message from the CardputerZero to a Grok bot webhook. The bot replies over Tailscale to this device on port 47615. Only Tailscale addresses are accepted. The bot list, optional reply URL, and bearer keys live in ~/.config/grok-bots/ on the device. The packaged list is an example with an empty webhook. The header shows Wi-Fi signal and battery level. Ctrl+L clears the chat after a confirm. After 60 seconds with no keys the backlight dims, and after 120 seconds it turns off. A key or a bot reply wakes it. Set \"idle\": false in that config to leave the backlight on. Voice input: hold Tab, talk, and let go. Your words land in the chat box. It runs fully on the device and works offline. One-time setup over SSH: /usr/share/grok-bots/setup-voice.sh downloads a free 40 MB speech model. On 512 MB devices the first voice use is slow while the model loads.",
   "categories": [
     "AI"
   ],
   "license": "MIT",
   "share_code": "GRKC",
-  "source_repo": "https://github.com/Pickcurious/cardputerzero-grok-chat",
+  "source_repo": "https://github.com/Pickcurious/cardputer_zero_grok_bot",
   "permissions": {
     "additional_hardware": false,
     "background_service": false,
     "camera": false,
     "external_display": false,
     "imu": false,
-    "microphone": false,
+    "microphone": true,
     "network": true
   },
   "author": {
@@ -29,5 +29,5 @@
   ],
   "icon": "grok-bots_icon.png",
   "published_at": "2026-12-05T03:18:56+00:00",
-  "updated_at": "2026-12-15T14:12:58+00:00"
+  "updated_at": "2026-12-15T15:18:36+00:00"
 }
