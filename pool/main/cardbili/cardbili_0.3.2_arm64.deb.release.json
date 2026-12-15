@@ -1,0 +1,11 @@
+{
+  "filename": "cardbili_0.3.2_arm64.deb",
+  "url": "https://github.com/journey-ad/packages/releases/download/czdev-buffer/cardbili_0.3.2_arm64.deb",
+  "sha256": "003dadd3fe54804ab0ec74147051bd3321022a7d99938b488319d877cd882b55",
+  "size": 6995440,
+  "package": "cardbili",
+  "version": "0.3.2",
+  "architecture": "arm64",
+  "uploaded_by": "journey-ad",
+  "uploader_email": "i@nocilol.me"
+}
