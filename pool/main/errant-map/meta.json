@@ -13,7 +13,7 @@
     "screenshots/errant-map-download-search.png",
     "screenshots/errant-map-settings.png"
   ],
-  "description": "Vector maps from Protomaps PMTiles archives in ~/maps, drawn on the device -- downloaded on the device itself: a country or state, or the four map pieces around you -- with your position from the Cap LoRa-1262's GNSS receiver. Labels, a day and night palette that follows the sun, panning, full screen, and the receiver's detail. Saved points, named as you like, with a pin and an arrow to the one you are going to. The last good fix is kept and shown before the next one. In the background: after the map ends, a small process keeps the Cap powered for a few minutes (5 by default; off, 1, 5 or 15 in settings), so starting the map again fixes in seconds instead of half a minute, then switches it off. In seven languages, by LANG: English, Chinese, Japanese, Spanish, Portuguese, French and Italian. The map code is Errant Moving Map for M5Tab5's, built unchanged.",
+  "description": "Vector maps in Protomaps' PMTiles format in ~/maps, drawn on the device -- downloaded on the device itself: a country, region, or the 4 tiles closest to your location according to your Cap LoRa-1262's GNSS receiver.\n\nLabels, a day and night palette that follows the sun, panning, full screen, and the GNSS technical details.\n\nSave points, and get guidance back to them. (NOT turn by turn. Yet.)\n\nIn the background: after the app is closed, a small process keeps the Cap powered for a few minutes (5 by default; off, 1, 5 or 15 in settings), so starting the map again fixes your location in seconds instead of half a minute, then switches it off.\n\nIn seven languages, following system LANG: English, Chinese, Japanese, Spanish, Portuguese, French and Italian.\n\nAlso available for M5Tab5 + M135.",
   "locales": {
     "zh-CN": {
       "title": "Errant Map",
@@ -58,5 +58,5 @@
     "display_name": "Sudrien"
   },
   "published_at": "2026-12-09T17:56:19+00:00",
-  "updated_at": "2026-12-11T20:00:48+00:00"
+  "updated_at": "2026-12-15T19:18:51+00:00"
 }
