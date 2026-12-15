@@ -1,0 +1,11 @@
+{
+  "filename": "grok-bots_0.3.3-2_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Pickcurious-dceb2b49-abc3-48b5-9a0e-175a8f01299c__grok-bots_0.3.3-2_arm64.deb",
+  "sha256": "407a84bd5a720a9cc28c06ab612caf90a8f1dbea145b5f87e1c6a495448c96cc",
+  "size": 54536,
+  "package": "grok-bots",
+  "version": "0.3.3-2",
+  "architecture": "arm64",
+  "uploaded_by": "Pickcurious",
+  "uploader_email": "pickcurious@users.noreply.github.com"
+}
