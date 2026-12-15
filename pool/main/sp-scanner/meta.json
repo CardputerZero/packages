@@ -13,7 +13,7 @@
     "screenshots/5-device-info.png",
     "screenshots/6-signatures.png"
   ],
-  "description": "SP-Scanner for Android checks an Android phone connected by USB before you take it online. Some low-cost phones ship with malware preinstalled. Over adb (no root) it reads the apps and the core system files of the phone and scans them with the Android signatures of ClamAV, then lists firmware signed with test keys, special permissions (accessibility, notification access, device admin, installing other apps), apps installed outside the Play Store, and system apps with unfamiliar names.\n\nNothing is copied to the SD card: small files are streamed into ClamAV and large files are checked by hashes computed on the phone. Nothing is sent anywhere.\n\nMODES\nQuick - settings and permissions only\nUser apps only\nOne app - one app and its permissions\nDefault - user apps, unfamiliar system apps, core files\nDeep - everything in the system\n\nCONNECT\nSet the USB Switch on the left to Host, connect the phone to the left USB-A port, and allow USB debugging on the phone.\n\nA match means a known Android malware signature; no match does not prove the phone is safe.\n\nAndroid is a trademark of Google LLC.",
+  "description": "SP-Scanner for Android checks an Android phone connected by USB before you take it online. Some low-cost phones ship with malware preinstalled. Over adb (no root) it reads the apps and the core system files of the phone and scans them with the Android signatures of ClamAV, then lists firmware signed with test keys, special permissions (accessibility, notification access, device admin, installing other apps), apps installed outside the Play Store, and system apps with unfamiliar names.\n\nFiles are pulled from the phone over adb into memory (/tmp in RAM) and checked by ClamAV in batches. Nothing is written to the SD card while scanning; if /tmp is not in memory, files are not extracted and are checked by whole-file hashes instead. Native libraries and executables (.so, bin) are also checked against ELF signatures of ClamAV, and you can add your own signature files (hdb, hsb, ldb, ndb, yar). Files too large for the free memory are checked by whole-file hashes only. Nothing is sent anywhere.\n\nMODES\nQuick - settings and permissions only\nUser apps only\nOne app - one app and its permissions\nDefault - user apps, unfamiliar system apps, core files\nDeep - everything in the system\n\nCONNECT\nSet the USB Switch on the left to Host, connect the phone to the left USB-A port, and allow USB debugging on the phone.\n\nA match means a known Android malware signature; no match does not prove the phone is safe.\n\nAndroid is a trademark of Google LLC.",
   "locales": {
     "ja": {
       "title": "SP-Scanner",
@@ -38,5 +38,5 @@
     "display_name": "lafine1211"
   },
   "published_at": "2026-12-08T14:12:24+00:00",
-  "updated_at": "2026-12-08T14:12:24+00:00"
+  "updated_at": "2026-12-15T11:46:27+00:00"
 }
