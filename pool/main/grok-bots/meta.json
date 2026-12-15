@@ -1,7 +1,7 @@
 {
   "title": "Grok Bots",
   "summary": "Chat with your Grok bots on CardputerZero",
-  "description": "Send a message from the CardputerZero to a Grok bot webhook. The bot replies over Tailscale to this device on port 47615. Only Tailscale addresses are accepted. The bot list, optional reply URL, and bearer keys live in ~/.config/grok-bots/ on the device. The packaged list is an example with an empty webhook. After 60 seconds with no keys the backlight dims, and after 120 seconds it turns off. A key or a bot reply wakes it. Set \"idle\": false in that config to leave the backlight on.",
+  "description": "Send a message from the CardputerZero to a Grok bot webhook. The bot replies over Tailscale to this device on port 47615. Only Tailscale addresses are accepted. The bot list, optional reply URL, and bearer keys live in ~/.config/grok-bots/ on the device. The packaged list is an example with an empty webhook. The header shows Wi-Fi signal and battery level. Ctrl+L clears the chat after a confirm. After 60 seconds with no keys the backlight dims, and after 120 seconds it turns off. A key or a bot reply wakes it. Set \"idle\": false in that config to leave the backlight on.",
   "categories": [
     "AI"
   ],
@@ -24,9 +24,10 @@
   "screenshots": [
     "screenshots/screenshot-0.png",
     "screenshots/screenshot-1.png",
-    "screenshots/screenshot-2.png"
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
   ],
   "icon": "grok-bots_icon.png",
   "published_at": "2026-12-05T03:18:56+00:00",
-  "updated_at": "2026-12-15T13:30:34+00:00"
+  "updated_at": "2026-12-15T14:12:58+00:00"
 }
