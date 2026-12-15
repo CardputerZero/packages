@@ -1,0 +1,35 @@
+{
+  "title": "Morse",
+  "summary": "Learn Morse with Koch drills, key with a paddle, decode from mic or radio",
+  "categories": [
+    "Radio & Comms",
+    "Education"
+  ],
+  "screenshots": [
+    "screenshots/home.png",
+    "screenshots/learn.png",
+    "screenshots/decode.png",
+    "screenshots/freekey.png",
+    "screenshots/settings.png"
+  ],
+  "description": "Open source Morse code trainer, keyer and decoder for the CardputerZero. Koch lessons with spoken answers, hear-and-press and hear-and-key drills, copy practice, head copy, focus lessons on the letters you miss, and audio-only practice for headphones. Farnsworth and Wordsworth spacing and full speed control. An iambic keyer for a paddle or straight key on the Grove port, or key with the keyboard. A decoder that copies Morse from the microphone or a radio on the headset jack, with logging. News bulletins and public-domain books played in Morse.",
+  "license": "GPL-3.0-or-later",
+  "source_repo": "https://github.com/K9MKE/cardputer-morse",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": true,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "DITS",
+  "author": {
+    "github": "K9MKE",
+    "display_name": "K9MKE"
+  },
+  "published_at": "2026-12-15T21:34:46+00:00",
+  "updated_at": "2026-12-15T21:34:46+00:00"
+}
