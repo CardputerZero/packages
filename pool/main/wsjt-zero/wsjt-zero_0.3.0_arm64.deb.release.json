@@ -1,0 +1,11 @@
+{
+  "filename": "wsjt-zero_0.3.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/RiviaRammer-2ea25813-fc7e-433d-941b-0fe67458c3be__wsjt-zero_0.3.0_arm64.deb",
+  "sha256": "da4e38d76c3129f2f6f3b8109e245efcb7ec8e56f0a1401a3bf304af57a356f0",
+  "size": 1283170,
+  "package": "wsjt-zero",
+  "version": "0.3.0",
+  "architecture": "arm64",
+  "uploaded_by": "RiviaRammer",
+  "uploader_email": "riviarammer@users.noreply.github.com"
+}
