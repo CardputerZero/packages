@@ -1,0 +1,11 @@
+{
+  "filename": "space-etc_1.0.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/slavicronenko-66be9cf1-45cd-47c9-ac87-828f039010c9__space-etc_1.0.0_arm64.deb",
+  "sha256": "7ff2789808fd0824d5646f28616e35cfcd42e15f19d8be5132db1baa2fda3035",
+  "size": 2685880,
+  "package": "space-etc",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "slavicronenko",
+  "uploader_email": "slavicronenko@users.noreply.github.com"
+}
