@@ -1,0 +1,45 @@
+{
+  "title": "Finch",
+  "summary": "Jellyfin movies, shows and music with poster art, on the screen or HDMI.",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/03-home.png",
+    "screenshots/05-movies.png",
+    "screenshots/06-detail.png",
+    "screenshots/08-series.png",
+    "screenshots/14-now-playing.png",
+    "screenshots/19-player-hdmi.png"
+  ],
+  "description": "Finch is an unofficial Jellyfin client made for the 320x170 screen and the keyboard of the Cardputer Zero, with a look inspired by the Jellyfin apps: poster art, rows for Continue Watching, Next Up and the latest additions, poster walls for each library, and detail pages with the backdrop, rating, runtime and when it ends.\n\nSign in with Quick Connect or a password, or let Finch find the server on your network. Browse movies, shows (seasons and episodes with stills), music (album covers and tracks), playlists and favorites, and search everything. Videos play on the built-in screen or, with a monitor on the HDMI port, full screen at up to 1080p at 30 fps, with sound on the monitor or the Cardputer. Choose the audio track and subtitles. Music keeps playing while you browse, with a mini player on the home page.\n\nFinch asks the server for a stream sized for the screen, so playback stays smooth and light on the battery and Wi-Fi. It is built for stability: bad server answers, lost Wi-Fi and huge libraries are handled without crashing, and if something ever goes wrong a report is saved for a fix.\n\nTry it without a server: start with FINCH_DEMO=1 for a demo library. Jellyfin is a trademark of its owners; Finch is not made or endorsed by the Jellyfin project.",
+  "locales": {
+    "zh-CN": {
+      "title": "Finch",
+      "summary": "Jellyfin 电影、剧集和音乐，带海报，可在屏幕或 HDMI 上播放"
+    },
+    "ar": {
+      "title": "Finch",
+      "summary": "أفلام ومسلسلات وموسيقى Jellyfin مع الملصقات، على الشاشة أو عبر HDMI"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+  "icon": "finch-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "FNCH",
+  "author": {
+    "github": "Moo93egy",
+    "display_name": "Osama"
+  },
+  "published_at": "2026-12-14T11:16:03+00:00",
+  "updated_at": "2026-12-14T11:16:03+00:00"
+}

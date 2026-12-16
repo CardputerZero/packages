@@ -1,0 +1,11 @@
+{
+  "filename": "finch-jellyfin_0.3.1_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/finch-jellyfin_0.3.1_arm64.deb",
+  "sha256": "cd5090b220a1c97236810b13d7029cf01e3b3fc5ccabeffd5760322a48928a45",
+  "size": 1776430,
+  "package": "finch-jellyfin",
+  "version": "0.3.1",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "m9osama@gmail.com"
+}
