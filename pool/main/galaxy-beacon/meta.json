@@ -1,0 +1,31 @@
+{
+  "title": "Galaxy Beacon",
+  "summary": "Send location beacons and pilot a compatible Droid Depot droid over Bluetooth.",
+  "description": "Choose a Galaxy’s Edge location, send a single beacon, or rotate a saved list at a chosen interval. Switch to Pilot to drive a compatible droid and play its sounds. Supports English and Aurebesh display text. Requires a compatible Droid Depot droid for physical responses. Independent fan project.",
+  "categories": [
+    "Hardware & IoT",
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "GBKN",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Brian Feliberty",
+    "github": "bfeliberty"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png"
+  ],
+  "icon": "galaxy-beacon_icon.png",
+  "published_at": "2026-12-16T16:27:09+00:00",
+  "updated_at": "2026-12-16T16:27:09+00:00"
+}
