@@ -1,0 +1,31 @@
+{
+  "title": "Clock",
+  "summary": "A desk clock with repeating alarms, countdown timer, and stopwatch.",
+  "description": "Choose a classic clock face or Matrix display, set the clock color, and manage timers and alarms from the keyboard. Optional IP-based time zone detection uses the network. Keep the app open for alerts.",
+  "categories": [
+    "Lifestyle"
+  ],
+  "license": "MIT",
+  "share_code": "CL0K",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Brian Feliberty",
+    "github": "bfeliberty"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "cardputer-clock_icon.png",
+  "published_at": "2026-12-16T16:28:58+00:00",
+  "updated_at": "2026-12-16T16:28:58+00:00"
+}

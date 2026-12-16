@@ -1,0 +1,11 @@
+{
+  "filename": "cardputer-clock_1.0.4-1_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/bfeliberty-d3d61e1e-060a-40e5-b4b3-2a533a5b64e1__cardputer-clock_1.0.4-1_all.deb",
+  "sha256": "c24d38a5aed46de46e5b1b6d6f26a6d30c2503771d492e5fcdaef269ef513b1a",
+  "size": 44704,
+  "package": "cardputer-clock",
+  "version": "1.0.4-1",
+  "architecture": "all",
+  "uploaded_by": "bfeliberty",
+  "uploader_email": "bfeliberty@users.noreply.github.com"
+}
