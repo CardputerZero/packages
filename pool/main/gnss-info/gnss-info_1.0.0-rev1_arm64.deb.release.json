@@ -1,0 +1,11 @@
+{
+  "filename": "gnss-info_1.0.0-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/FoxKyong-4175403b-fc03-4e03-9e94-db1f0308def1__gnss-info_1.0.0-rev1_arm64.deb",
+  "sha256": "9f68fffc9a6dae05a3a61f23275b90e5a9ba3ef725183762f672250d40f7c633",
+  "size": 884800,
+  "package": "gnss-info",
+  "version": "1.0.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "FoxKyong",
+  "uploader_email": "foxkyong@users.noreply.github.com"
+}
