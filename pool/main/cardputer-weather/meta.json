@@ -1,0 +1,31 @@
+{
+  "title": "Cardputer Weather",
+  "summary": "Check conditions, forecasts, NOAA alerts and tide predictions on CardputerZero.",
+  "description": "Browse current weather, multiday forecasts, tide charts, sunrise and sunset times, and lunar information. Select a saved place, estimate your location by IP, or use a compatible GPS receiver. Online forecasts require network access. NOAA tide and alert coverage depends on location.",
+  "categories": [
+    "Lifestyle"
+  ],
+  "license": "MIT",
+  "share_code": "CWTH",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Brian Feliberty",
+    "github": "bfeliberty"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "cardputer-weather_icon.png",
+  "published_at": "2026-12-16T16:27:47+00:00",
+  "updated_at": "2026-12-16T16:27:47+00:00"
+}
