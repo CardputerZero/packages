@@ -1,0 +1,11 @@
+{
+  "filename": "ghostwatch_3.1.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/anubisdarkwatch-a1ef65bb-b0da-4f5c-a6eb-5512a3131155__ghostwatch_3.1.0_arm64.deb",
+  "sha256": "8561e5e7e127b10546d0d80f889f311bf938a232caea42935e73882ecc5f0e1a",
+  "size": 126798,
+  "package": "ghostwatch",
+  "version": "3.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "anubisdarkwatch",
+  "uploader_email": "anubisdarkwatch@users.noreply.github.com"
+}

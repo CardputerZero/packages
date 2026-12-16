@@ -1,0 +1,35 @@
+{
+  "title": "GhostWatch",
+  "summary": "Hybrid RF & GNSS anti-spoofing sentinel, 2.4G spectrum, CSI sentry & Foxhunt",
+  "description": "GhostWatch turns your M5Stack Cardputer Zero into a defensive RF & GNSS situational-awareness and counter-surveillance sentinel.\r\n\r\nHybrid Hardware Architecture:\r\n- Standalone Mode (stock Cardputer Zero): Scans live 2.4 GHz Wi-Fi and Bluetooth emitters, flags hidden cameras / skimmers / smart glasses / AI recorders with confidence badges (HIGH/MED/LOW), tracks persistent AirTag / Tile / SmartTag / Google FMDN shadows (WITH OWNER vs AWAY), builds a 16-bin 2.4 GHz spectrum, runs an AP-RSSI perimeter tripwire, saves up to 8 RF Fingerprint Zones, drives the speaker as an audio Geiger RSSI Foxhunt, reads optional USB/Grove NMEA GPS modules, and includes 5 indoor spoof/jam/drone simulators.\r\n- C6 Board Mode (connect an ESP32-C6 Board over USB-A to USB-C or Grove UART): Automatically upgrades to 4-feature hardware Wi-Fi 6 CSI perimeter motion radar + 4-path SCOPE spatial view, 16-channel IEEE 802.15.4 2.4 GHz energy spectrum, multi-constellation GNSS skyplot, ASTM F3411 BLE 5 Drone Remote ID, and automatic UTC clock sync.\r\n\r\nOPSEC & Field Utilities:\r\n- 1-key Privacy / Filming Mode (masks MACs and clips SSIDs on screen)\r\n- Optional Boot Security PIN with silent Duress PIN wipe\r\n- Persistent Watch & Ignore MAC lists\r\n- Local WiGLE v1.4 CSV export\r\n\r\n100% passive and defensive — no offensive transmission or disruption features.",
+  "categories": [
+    "Security",
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "GHWT",
+  "source_repo": "https://github.com/anubisdarkwatch/GhostWatch",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "AnubisDarkwatch",
+    "github": "anubisdarkwatch"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
+  ],
+  "icon": "ghostwatch_icon.png",
+  "published_at": "2026-12-16T16:17:41+00:00",
+  "updated_at": "2026-12-16T16:17:41+00:00"
+}
