@@ -1,0 +1,11 @@
+{
+  "filename": "virtualt_1.0.6_arm64.deb",
+  "url": "https://github.com/sipjjeo/packages/releases/download/czdev-buffer/virtualt_1.0.6_arm64.deb",
+  "sha256": "de94119ae218bb2f64a8e003f2f7778522b0e3e225fda64317ccc1f14efa630e",
+  "size": 270604,
+  "package": "virtualt",
+  "version": "1.0.6",
+  "architecture": "arm64",
+  "uploaded_by": "sipjjeo",
+  "uploader_email": "sipjjeo@users.noreply.github.com"
+}
