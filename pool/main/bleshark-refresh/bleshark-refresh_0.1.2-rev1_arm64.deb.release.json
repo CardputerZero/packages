@@ -1,0 +1,11 @@
+{
+  "filename": "bleshark-refresh_0.1.2-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/TheBeserkerBob-58028e69-62f5-4f62-9a94-a0e226654ec7__bleshark-refresh_0.1.2-rev1_arm64.deb",
+  "sha256": "76e35566bdf71b1c6ad6273a14c9ca706066f45262c069351624c1f81e822d78",
+  "size": 2070896,
+  "package": "bleshark-refresh",
+  "version": "0.1.2-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "TheBeserkerBob",
+  "uploader_email": "thebeserkerbob@users.noreply.github.com"
+}
