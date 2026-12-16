@@ -1,0 +1,42 @@
+{
+  "title": "Location Zero",
+  "summary": "Test iPhone apps at saved locations over USB with Cardputer Zero.",
+  "description": "Connect one unlocked iPhone over USB to test location-aware apps. Create and edit coordinates, apply a preset and press 5 on Home to stop the simulation. The display shows the last simulated coordinates. Map picking is not available. Requires iOS 17.4 or later, a trusted USB connection and Developer Mode. First launch downloads pymobiledevice3 and its dependencies from PyPI in a temporary user service. Run locationzero mount in a terminal to prepare the developer image. Initial setup requires network access.",
+  "categories": [
+    "Development",
+    "System Tools"
+  ],
+  "source_repo": "https://github.com/radium-wang/CardputerZero-LocationZero",
+  "screenshots": [
+    "screenshots/home.png",
+    "screenshots/places.png",
+    "screenshots/editor.png",
+    "screenshots/delete.png",
+    "screenshots/settings.png"
+  ],
+  "icon": "icon.png",
+  "license": "MIT",
+  "share_code": "LOCZ",
+  "author": {
+    "github": "radium-wang",
+    "display_name": "Radium Wang"
+  },
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": true,
+    "external_display": false
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "Location Zero",
+      "summary": "通过 USB 连接 iPhone，使用预设坐标测试应用的定位功能。",
+      "description": "可离线新建、编辑和排序地点。连接 iPhone 后可应用预设，首页按 5 停止模拟。首页显示本次模拟坐标，暂不支持地图选点。需要 iOS 17.4 或更高版本，在手机上确认信任并启用开发者模式。首次打开会联网从 PyPI 下载通信组件，开发者镜像需在终端运行 locationzero mount 准备。"
+    }
+  },
+  "published_at": "2026-12-15T04:01:49+00:00",
+  "updated_at": "2026-12-15T04:01:49+00:00"
+}
