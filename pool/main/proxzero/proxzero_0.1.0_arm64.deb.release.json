@@ -1,0 +1,11 @@
+{
+  "filename": "proxzero_0.1.0_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/proxzero_0.1.0_arm64.deb",
+  "sha256": "58a5642f6ca110205c40bfc2399c57d8fa35a81a18fc1110572cc47af737210f",
+  "size": 2141198,
+  "package": "proxzero",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "m9osama@gmail.com"
+}

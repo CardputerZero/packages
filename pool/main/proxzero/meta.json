@@ -1,0 +1,45 @@
+{
+  "title": "ProxZero",
+  "summary": "Manage Proxmox VE: VMs, containers, consoles, graphs, backups and snapshots.",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/02-summary.png",
+    "screenshots/03-guests.png",
+    "screenshots/04-guest.png",
+    "screenshots/05-graph.png",
+    "screenshots/10-shell.png",
+    "screenshots/07-backups.png"
+  ],
+  "description": "ProxZero puts your Proxmox VE servers and clusters on the 320x170 screen and keyboard of the Cardputer Zero.\n\nSign in with a user and password in any realm (two-factor TOTP and recovery keys work) or with an API token. Self-signed certificates are shown with their SHA-256 fingerprint and pinned once you accept them. Keep as many servers as you like.\n\nThe datacenter view shows cluster CPU, memory and storage, nodes, guests, storage and tasks. For each VM or container: start, shutdown, reboot, stop, reset, pause, resume, hibernate, migrate, clone, convert to template and destroy; live CPU, memory, disk and network; RRD graphs over an hour to a year; snapshots (create, roll back, delete); backups (back up now, restore, delete); task history and the configuration. Open a node shell, a container console or a VM serial console in the built-in terminal, or see a VM's screen over VNC. Nodes show status, services, available updates and the system log; every task you start is followed until it ends.\n\nNo server at hand? Press T on the server list for a demo cluster.\n\nProxZero is an unofficial app, not affiliated with or endorsed by Proxmox Server Solutions GmbH. Proxmox is a registered trademark of Proxmox Server Solutions GmbH.",
+  "locales": {
+    "zh-CN": {
+      "title": "ProxZero",
+      "summary": "管理 Proxmox VE：虚拟机、容器、控制台、图表、备份和快照"
+    },
+    "ar": {
+      "title": "ProxZero",
+      "summary": "أدِر Proxmox VE: الأجهزة الافتراضية والحاويات والطرفية والرسوم البيانية والنسخ الاحتياطية واللقطات"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+  "icon": "proxzero-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "PRXZ",
+  "author": {
+    "github": "Moo93egy",
+    "display_name": "Osama"
+  },
+  "published_at": "2026-12-14T11:07:59+00:00",
+  "updated_at": "2026-12-14T11:07:59+00:00"
+}
