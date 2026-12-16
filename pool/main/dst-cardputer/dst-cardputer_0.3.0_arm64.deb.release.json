@@ -1,0 +1,11 @@
+{
+  "filename": "dst-cardputer_0.3.0_arm64.deb",
+  "url": "https://github.com/v0id-byte/packages/releases/download/czdev-buffer/dst-cardputer_0.3.0_arm64.deb",
+  "sha256": "aa9540cea10bca8f58d94103970b039a3b91e87778dc73d97bf7a77752314338",
+  "size": 649756,
+  "package": "dst-cardputer",
+  "version": "0.3.0",
+  "architecture": "arm64",
+  "uploaded_by": "v0id-byte",
+  "uploader_email": "v0idqin@gmail.com"
+}
