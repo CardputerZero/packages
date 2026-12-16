@@ -1,0 +1,36 @@
+{
+  "title": "Vibe Remote",
+  "summary": "Pocket AI voice remote, air mouse & wireless keyboard for macOS/Windows",
+  "description": "Turn your M5Stack CardputerZero into a pocket AI Vibe Coding remote controller for macOS and Windows. Features offline 0.3s SenseVoice speech-to-text (0 API cost), visual 1-8 macro keymap web console, 8 exclusive pixel cats, Bongo Cat wireless keyboard passthrough, vertical BMI270 gyro air mouse, live wireless mic, and one-key multi-device switching over LAN or Tailscale.",
+  "categories": [
+    "System Tools",
+    "AI"
+  ],
+  "license": "MIT",
+  "share_code": "VRMT",
+  "source_repo": "https://github.com/KKKsama/cardputer-vibe-remote",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": true,
+    "microphone": true,
+    "network": true
+  },
+  "author": {
+    "display_name": "penn",
+    "github": "KKKsama"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "vibe-remote_icon.png",
+  "published_at": "2026-12-16T13:28:49+00:00",
+  "updated_at": "2026-12-16T13:28:49+00:00"
+}
