@@ -1,0 +1,11 @@
+{
+  "filename": "zeroday_0.4.0-1_all.deb",
+  "url": "https://github.com/jeffctl/packages/releases/download/czdev-buffer/zeroday_0.4.0-1_all.deb",
+  "sha256": "7d7ab204661e38dd795c0ebf3ff32c61f9e22cdc4a4f8bae704174b143ec18bd",
+  "size": 38104,
+  "package": "zeroday",
+  "version": "0.4.0-1",
+  "architecture": "all",
+  "uploaded_by": "jeffctl",
+  "uploader_email": "110708720+jeffctl@users.noreply.github.com"
+}
