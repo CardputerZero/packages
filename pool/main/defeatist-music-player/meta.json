@@ -1,0 +1,61 @@
+{
+  "title": "Defeatist",
+  "summary": "Plays your files as they are, podcasts and internet radio. No converting first.",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/playing.png",
+    "screenshots/files.png",
+    "screenshots/listening.png",
+    "screenshots/stations.png",
+    "screenshots/podcast.png",
+    "screenshots/settings.png"
+  ],
+  "description": "Most players tell you to convert your files first. Not this one: MP3, FLAC, Ogg, Opus, AAC, ALAC, WAV, AIFF, APE, DSD and more, with cue sheets, covers and gapless playback.\n\nFolders on the card or on a USB drive. ReplayGain is measured on the device, ahead of playing, and the track's wave is its seek bar.\n\nPodcasts: by the address of a feed, with no account, or searched for on Podcast Index, which asks for a free key of your own. Episodes are downloaded, and go on from where you left them.\n\nInternet radio from radio-browser.info: MP3, AAC, Ogg and HLS stations, by name, kind or popularity.\n\nSound goes to a USB sound card if there is one (Host/Slave switch at Host), else to Bluetooth headphones or a car, else to the speaker or the jack.\n\nA sleep timer, and seven languages: English, Chinese, Japanese, Spanish, Portuguese, French and Italian.\n\nAlso available for the M5Stack Tab5.",
+  "locales": {
+    "zh-CN": {
+      "title": "Defeatist",
+      "summary": "直接播放你的音乐文件、播客和网络电台，无需先转换格式。"
+    },
+    "ja": {
+      "title": "Defeatist",
+      "summary": "音楽ファイルを変換せずそのまま再生。ポッドキャストとネットラジオも。"
+    },
+    "es": {
+      "title": "Defeatist",
+      "summary": "Reproduce tus archivos tal como están, pódcasts y radio por internet."
+    },
+    "pt": {
+      "title": "Defeatist",
+      "summary": "Toca seus arquivos como estão, podcasts e rádio pela internet."
+    },
+    "fr": {
+      "title": "Defeatist",
+      "summary": "Lit tes fichiers tels quels, les podcasts et la radio par internet."
+    },
+    "it": {
+      "title": "Defeatist",
+      "summary": "Riproduce i tuoi file così come sono, i podcast e la radio via internet."
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Sudrien/defeatist-music-player",
+  "icon": "defeatist.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "DEFE",
+  "author": {
+    "github": "Sudrien",
+    "display_name": "Sudrien"
+  },
+  "published_at": "2026-12-16T18:49:51+00:00",
+  "updated_at": "2026-12-16T18:49:51+00:00"
+}
