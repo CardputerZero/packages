@@ -1,0 +1,30 @@
+{
+  "title": "ZeroShare",
+  "summary": "Browse, download and upload the Zero's files from a browser, no login",
+  "description": "ZeroShare turns your M5Stack Cardputer Zero into a tiny local-network file server.\r\n\r\nOpen the app and it starts a web file browser over your Wi-Fi/LAN. The device screen shows the address and a QR code: scan it with your phone, or type the URL on any computer, and you get a clean web interface to browse, download and upload files, no account and no password needed.\r\n\r\nFeatures:\r\n- Download files off the Zero and upload files onto it, straight from a browser.\r\n- Full web file manager: folders, multi-select, drag-and-drop upload, rename, delete, search.\r\n- Shares your home directory by default (configurable in /etc/zeroshare.conf).\r\n- On-demand by design: the server runs only while the app is open on screen, and stops the moment you close it, so nothing is listening in the background.\r\n- On-screen QR code and URL so there is nothing to type.\r\n- Works with phones, tablets, laptops, any device with a browser on the same network.\r\n\r\nThere is no login, so use it on networks you trust. Press Esc to stop sharing and shut the server down",
+  "categories": [
+    "System Tools"
+  ],
+  "license": "MIT",
+  "share_code": "FILE",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Julio Mauro",
+    "github": "juliomauro"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png"
+  ],
+  "icon": "zeroshare_icon.png",
+  "published_at": "2026-12-13T14:05:49+00:00",
+  "updated_at": "2026-12-13T14:05:49+00:00"
+}

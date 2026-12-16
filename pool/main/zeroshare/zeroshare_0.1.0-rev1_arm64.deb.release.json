@@ -1,0 +1,11 @@
+{
+  "filename": "zeroshare_0.1.0-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/juliomauro-99d664b4-4786-4771-9bb1-f9163e2d6561__zeroshare_0.1.0-rev1_arm64.deb",
+  "sha256": "07b5cddb3c017a2d737ad2c103ed85d7ca4382e4391febb23d2cad4c5384e0fd",
+  "size": 14750102,
+  "package": "zeroshare",
+  "version": "0.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "juliomauro",
+  "uploader_email": "juliomauro@users.noreply.github.com"
+}
