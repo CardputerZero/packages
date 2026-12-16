@@ -1,0 +1,11 @@
+{
+  "filename": "podshelf_0.4.0_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/podshelf_0.4.0_arm64.deb",
+  "sha256": "e741741ffc2ca178e9227e7f5733dd7ec5b881a375f18b47f13db72334ab79cf",
+  "size": 1691042,
+  "package": "podshelf",
+  "version": "0.4.0",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "m9osama@gmail.com"
+}
