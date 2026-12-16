@@ -1,0 +1,11 @@
+{
+  "filename": "cardputer-morse_1.0.0-1_arm64.deb",
+  "url": "https://github.com/K9MKE/packages/releases/download/czdev-buffer/cardputer-morse_1.0.0-1_arm64.deb",
+  "sha256": "dda5a2d84c97b7c83a48f88be1c4ef6badd22cfdd3bfcd432e5c04a19347c29a",
+  "size": 8937180,
+  "package": "cardputer-morse",
+  "version": "1.0.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "K9MKE",
+  "uploader_email": "K9MKE@users.noreply.github.com"
+}
