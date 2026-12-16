@@ -1,0 +1,11 @@
+{
+  "filename": "zero-boards_0.1.0_arm64.deb",
+  "url": "https://github.com/zedward856-spec/packages/releases/download/czdev-buffer/zero-boards_0.1.0_arm64.deb",
+  "sha256": "b63839ffcc44fe271ef45882fa2a133970a6a3937ff388422e8036adc6eb3b29",
+  "size": 1137860,
+  "package": "zero-boards",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "zedward856-spec",
+  "uploader_email": "zedward856-spec@users.noreply.github.com"
+}
