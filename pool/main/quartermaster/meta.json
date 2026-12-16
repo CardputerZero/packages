@@ -17,7 +17,7 @@
   "locales": {
     "zh-CN": {
       "title": "Quartermaster",
-      "summary": "Wi-Fi、蓝牙、飞机和 LoRa Mesh 战争驾驶：WiGLE 日志、自动上传"
+      "summary": "Wi-Fi、蓝牙、ADS-B 和 LoRa Mesh 信号采集：WiGLE 日志、自动上传"
     },
     "ja": {
       "title": "Quartermaster",
@@ -42,5 +42,5 @@
     "display_name": "Valleytech Solutions"
   },
   "published_at": "2026-11-22T15:32:35+00:00",
-  "updated_at": "2026-12-15T04:02:35+00:00"
+  "updated_at": "2026-12-16T06:32:56+00:00"
 }
