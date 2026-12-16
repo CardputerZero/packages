@@ -1,0 +1,33 @@
+{
+  "title": "BLEShark Refresh",
+  "summary": "Quickly reflash your BLEShark Nano on your Cardputer Zero!",
+  "description": "Flash the starter firmware onto a BLEShark Nano right from your CardputerZero.\r\nFollow the on-screen steps with a picture, and answer the flasher's prompts on screen.\r\nIt installs the infishark tool for you if it's missing.",
+  "categories": [
+    "Development",
+    "Hardware & IoT"
+  ],
+  "license": "MIT",
+  "share_code": "BSHK",
+  "source_repo": "https://github.com/TheBeserkerBob/bleshark-refresh",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "BeserkerBob",
+    "github": "TheBeserkerBob"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "bleshark-refresh_icon.png",
+  "published_at": "2026-12-16T09:31:35+00:00",
+  "updated_at": "2026-12-16T09:31:35+00:00"
+}
