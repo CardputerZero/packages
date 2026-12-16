@@ -1,0 +1,11 @@
+{
+  "filename": "beaker_0.1.8_arm64.deb",
+  "url": "https://github.com/zedward856-spec/packages/releases/download/czdev-buffer/beaker_0.1.8_arm64.deb",
+  "sha256": "33fa982c7df76043400ad1720bf557593d265fb999d697b1e8d6e3f36b4589d5",
+  "size": 677824,
+  "package": "beaker",
+  "version": "0.1.8",
+  "architecture": "arm64",
+  "uploaded_by": "zedward856-spec",
+  "uploader_email": "zedward856-spec@users.noreply.github.com"
+}
