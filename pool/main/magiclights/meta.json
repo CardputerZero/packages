@@ -1,0 +1,32 @@
+{
+  "title": "Magic Lights",
+  "summary": "Create light patterns, shows, and haptic cues for MagicBand+ wristbands.",
+  "description": "Design a two-color fade, build a five-LED pattern, or play an attraction-inspired sequence. Save favorites and shuffle them on a timer. Uses Bluetooth broadcasts that can reach multiple nearby bands. Requires a MagicBand+ wristband. Independent fan project.",
+  "categories": [
+    "Hardware & IoT",
+    "Lifestyle"
+  ],
+  "license": "MIT",
+  "share_code": "MLIT",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Brian Feliberty",
+    "github": "bfeliberty"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "magiclights_icon.png",
+  "published_at": "2026-12-16T16:26:19+00:00",
+  "updated_at": "2026-12-16T16:26:19+00:00"
+}
