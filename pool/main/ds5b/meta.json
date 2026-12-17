@@ -7,7 +7,7 @@
     "Hardware & IoT"
   ],
   "license": "MIT",
-  "share_code": "CBRG",
+  "share_code": "DS5B",
   "source_repo": "https://github.com/radium-wang/CardputerZero-ControllerBridge",
   "permissions": {
     "additional_hardware": true,
