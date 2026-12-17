@@ -1,0 +1,36 @@
+{
+  "title": "Controller Bridge",
+  "summary": "用 Cardputer Zero 将蓝牙 DualSense 或 DualSense Edge 桥接为电脑上的 USB 有线手柄。",
+  "description": "在 Cardputer Zero 的 APPLaunch 主页打开 Controller Bridge，配对 DualSense 或 DualSense Edge。将机身左侧开关拨至 Slave，用 USB-C2 连接电脑，电脑会将手柄识别为标准有线 DualSense。\r\n\r\n打开应用时，如果手柄已连接且 USB-C2 空闲，接收器会自动启动。可在首页手动停止，退出应用后自动结束转发并释放 USB。配置和回收 USB 接口需要管理员授权，临时转发服务以普通用户身份运行。\r\n\r\n停止接收后，可在自检页查看按键、摇杆和手柄姿态，测试 L2/R2 阻力，或让左、右、双侧握把振动播放《小星星》。游戏内触觉反馈和自适应扳机效果取决于游戏及系统支持，兼容性仍在测试。",
+  "categories": [
+    "System Tools",
+    "Hardware & IoT"
+  ],
+  "license": "MIT",
+  "share_code": "DS5B",
+  "source_repo": "https://github.com/radium-wang/CardputerZero-ControllerBridge",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Radium Wang",
+    "github": "radium-wang"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "ds5b_icon.png",
+  "published_at": "2026-12-14T06:50:45+00:00",
+  "updated_at": "2026-12-14T06:50:45+00:00"
+}
