@@ -10,9 +10,9 @@
     "screenshots/listening.png",
     "screenshots/stations.png",
     "screenshots/podcast.png",
-    "screenshots/settings.png"
+    "screenshots/record.png"
   ],
-  "description": "Most players tell you to convert your files first. Not this one: MP3, FLAC, Ogg, Opus, AAC, ALAC, WAV, AIFF, APE, DSD and more, with cue sheets, covers and gapless playback.\n\nFolders on the card or on a USB drive. ReplayGain is measured on the device, ahead of playing, and the track's wave is its seek bar.\n\nPodcasts: by the address of a feed, with no account, or searched for on Podcast Index, which asks for a free key of your own. Episodes are downloaded, and go on from where you left them.\n\nInternet radio from radio-browser.info: MP3, AAC, Ogg and HLS stations, by name, kind or popularity.\n\nSound goes to a USB sound card if there is one (Host/Slave switch at Host), else to Bluetooth headphones or a car, else to the speaker or the jack.\n\nA sleep timer, and seven languages: English, Chinese, Japanese, Spanish, Portuguese, French and Italian.\n\nAlso available for the M5Stack Tab5.",
+  "description": "Most players tell you to convert your files first. Not this one: MP3, FLAC, Ogg, Opus, AAC, ALAC, WAV, AIFF, APE, DSD and more, with cue sheets, covers and gapless playback.\n\nFolders on the card or on a USB drive. ReplayGain is measured on the device, ahead of playing, and the track's wave is its seek bar.\n\nPodcasts: by the address of a feed, with no account, or searched for on Podcast Index, which asks for a free key of your own. Episodes are downloaded, and go on from where you left them.\n\nInternet radio from radio-browser.info: MP3, AAC, Ogg and HLS stations, by name, kind or popularity.\n\nSound goes to a USB sound card if there is one (Host/Slave switch at Host), else to Bluetooth headphones or a car, else to the speaker or the jack.\n\nFrom a phone or a computer on the same network: a page in the browser with the files, the queue, stations and podcasts. Off until you turn it on, and each browser is let in on the device. Or an MPD app, such as MALP.\n\nRecords a microphone or a USB line in, as FLAC.\n\nA turntable's speeds, and effects: bass, treble, echo, the dust of an old record.\n\nA sleep timer, and seven languages: English, Chinese, Japanese, Spanish, Portuguese, French and Italian.\n\nAlso available for the M5Stack Tab5.",
   "locales": {
     "zh-CN": {
       "title": "Defeatist",
@@ -44,7 +44,7 @@
   "icon": "defeatist.png",
   "permissions": {
     "camera": false,
-    "microphone": false,
+    "microphone": true,
     "imu": false,
     "network": true,
     "additional_hardware": true,
@@ -57,5 +57,5 @@
     "display_name": "Sudrien"
   },
   "published_at": "2026-12-16T18:49:51+00:00",
-  "updated_at": "2026-12-16T18:49:51+00:00"
+  "updated_at": "2026-12-17T18:21:37+00:00"
 }
