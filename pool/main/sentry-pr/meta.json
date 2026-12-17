@@ -1,7 +1,7 @@
 {
   "title": "Sentry",
   "summary": "Arm a motion, camera and sound alarm with optional Discord alerts.",
-  "description": "Choose which sensors trigger an alarm and how long to wait before arming. Monitor from the app, show an on-screen alert, play a sound, or send an optional camera still or sound clip to your Discord webhook. Silent mode blanks the screen and powers down the backlight when the launcher has permission. Open Sentry PR in the device launcher.",
+  "description": "A motion, camera and sound alarm for CardputerZero\r\n\r\nChoose what should trigger an alarm: movement of the Cardputer itself, a change in the camera view, or sound near the microphone. Adjust sensor sensitivity and set an exit delay so you have time to put the device down after arming.\r\n\r\nAlerts and capture\r\nShow an alert on the display, sound a local alarm, or send a notification to your own Discord webhook. Optional camera stills and audio clips provide context for a trigger. Set a cooldown between alerts and adjust camera rotation to suit the way the device is mounted.\r\n\r\nQuiet monitoring\r\nWith local visuals and sound turned off, Sentry can blank the display while monitoring continues. It can also dim the physical backlight when the launcher already has permission. Open Sentry PR in the launcher and disarm to end monitoring.\r\n\r\nKeyboard setup\r\nMove the cursor within the masked webhook address or an audio device name to fix a single character. Shift and Sym support capitals and punctuation.\r\n\r\nHardware requirements\r\nCardputerZero with the sensors used by your selected modes. Discord delivery requires internet access and a webhook.",
   "categories": [
     "Hardware & IoT",
     "Security"
@@ -28,5 +28,5 @@
   ],
   "icon": "sentry-pr_icon.png",
   "published_at": "2026-12-16T17:04:31+00:00",
-  "updated_at": "2026-12-16T17:04:31+00:00"
+  "updated_at": "2026-12-17T19:07:26+00:00"
 }
