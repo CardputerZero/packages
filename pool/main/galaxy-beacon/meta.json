@@ -1,7 +1,7 @@
 {
   "title": "Galaxy Beacon",
   "summary": "Send location beacons and pilot a compatible Droid Depot droid over Bluetooth.",
-  "description": "Choose a Galaxy’s Edge location, send a single beacon, or rotate a saved list at a chosen interval. Switch to Pilot to drive a compatible droid and play its sounds. Supports English and Aurebesh display text. Requires a compatible Droid Depot droid for physical responses. Independent fan project.",
+  "description": "Bluetooth beacons and handheld controls for Droid Depot droids\r\n\r\nBring a Galaxy’s Edge location to your workbench. Choose a location beacon, broadcast it from your CardputerZero, and watch how your compatible Droid Depot droid responds. Droids can react differently to the same beacon.\r\n\r\nBeacon playlists\r\nSend one beacon for a quick test, or build a list and rotate through it automatically. Adjust the rotation interval and the length of a one-shot broadcast in Settings. The status line shows which beacon is transmitting and how long it has left.\r\n\r\nPilot controls\r\nSwitch from Beacons to Control, select your nearby droid, and use the physical keyboard to drive it. Pilot has separate Drive and Voice pages so you can move the droid, stop it, or browse sound banks without leaving the controller. Choose English or Aurebesh lettering for the display.\r\n\r\nHardware requirements\r\nCardputerZero with Bluetooth and a compatible Droid Depot droid. This is an independent fan project.",
   "categories": [
     "Hardware & IoT",
     "Radio & Comms"
@@ -27,5 +27,5 @@
   ],
   "icon": "galaxy-beacon_icon.png",
   "published_at": "2026-12-16T16:27:09+00:00",
-  "updated_at": "2026-12-16T16:27:09+00:00"
+  "updated_at": "2026-12-17T19:08:18+00:00"
 }
