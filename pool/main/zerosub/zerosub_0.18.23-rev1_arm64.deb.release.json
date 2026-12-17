@@ -1,0 +1,11 @@
+{
+  "filename": "zerosub_0.18.23-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/csaboka21-01e080d5-d2e5-4216-89f6-ec7416213237__zerosub_0.18.23-rev1_arm64.deb",
+  "sha256": "14f4c58f29b7b5b008d2ae4b37ecc57a91e3043851fa4652f83f1ed2ecb4bbd0",
+  "size": 2755220,
+  "package": "zerosub",
+  "version": "0.18.23-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "csaboka21",
+  "uploader_email": "csaboka21@users.noreply.github.com"
+}
