@@ -1,0 +1,11 @@
+{
+  "filename": "netpulse_1.0.0_arm64.deb",
+  "url": "https://github.com/ChiefFowks/packages/releases/download/czdev-buffer/netpulse_1.0.0_arm64.deb",
+  "sha256": "e6766208ec2b4eaa0ee88b4a3956a2673cc479065244c3c4ed8f69c53ec2e71f",
+  "size": 714184,
+  "package": "netpulse",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "ChiefFowks",
+  "uploader_email": "ChiefFowks@users.noreply.github.com"
+}

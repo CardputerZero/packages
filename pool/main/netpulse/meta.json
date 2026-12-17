@@ -1,0 +1,46 @@
+{
+  "title": "NetPulse",
+  "summary": "Pocket network tester: health score, fixes, devices, Wi-Fi and speed",
+  "categories": [
+    "System Tools",
+    "Security"
+  ],
+  "screenshots": [
+    "screenshots/01-home.png",
+    "screenshots/02-results.png",
+    "screenshots/03-fixes.png",
+    "screenshots/04-devices.png",
+    "screenshots/05-pro-link.png",
+    "screenshots/06-wifi.png"
+  ],
+  "description": "NetPulse turns the CardputerZero into a pocket network tester. Plug in an Ethernet cable and run a 30-second Quick Check or a full audit: cable link and duplex, the switch port and VLAN you are on (LLDP/CDP, PoE), DHCP (including rogue servers), IP conflicts, router and internet latency, packet loss and jitter, DNS speed against Cloudflare/Google/Quad9 and DNS hijacking, traceroute with double-NAT and carrier-grade NAT detection, path MTU, IPv6, every device on the network (maker, name and type via ARP, mDNS, SSDP and NetBIOS) with risky open services, Wi-Fi channel congestion on 2.4 GHz (and 5 GHz with a dual-band USB adapter such as the ALFA AWUS036ACH), speed and bufferbloat. Results come as a health score with plain-English recommendations in Home mode, or dense technical tables in Pro mode. Includes a live drop-out monitor with CSV logging, 'new device' alerts between scans, and HTML/JSON reports you can open on your phone by scanning a QR code. Also runs over SSH: netpulse --cli quick. Only test networks you own or are authorised to test.",
+  "locales": {
+    "zh-CN": {
+      "title": "NetPulse 网络诊断",
+      "summary": "口袋网络测试仪：健康评分、修复建议、设备、Wi-Fi 与网速"
+    },
+    "ja": {
+      "title": "NetPulse ネットワーク診断",
+      "summary": "ポケットネットワークテスター：健康スコア、改善策、機器、Wi-Fi、速度"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/ChiefFowks/netpulse",
+  "icon": "store-icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "NPLS",
+  "author": {
+    "github": "ChiefFowks",
+    "display_name": "TheWebWard"
+  },
+  "published_at": "2026-12-17T22:19:18+00:00",
+  "updated_at": "2026-12-17T22:19:18+00:00"
+}
