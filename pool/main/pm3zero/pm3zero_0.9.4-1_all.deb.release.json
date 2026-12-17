@@ -1,0 +1,11 @@
+{
+  "filename": "pm3zero_0.9.4-1_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/bfeliberty-e02d82c0-6d08-4e01-a3bf-5aa7df002223__pm3zero_0.9.4-1_all.deb",
+  "sha256": "cfc9478ff4f1a10dcd81184ce9f52c838fbb802c9f00d38b446d85d0a908dead",
+  "size": 9598770,
+  "package": "pm3zero",
+  "version": "0.9.4-1",
+  "architecture": "all",
+  "uploaded_by": "bfeliberty",
+  "uploader_email": "bfeliberty@users.noreply.github.com"
+}
