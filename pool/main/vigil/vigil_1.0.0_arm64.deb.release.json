@@ -1,0 +1,11 @@
+{
+  "filename": "vigil_1.0.0_arm64.deb",
+  "url": "https://github.com/sipjjeo/packages/releases/download/czdev-buffer/vigil_1.0.0_arm64.deb",
+  "sha256": "7fc7eaf1838b9deb92ccb4dc05ed9ace2f391ad3ecbcaa8e822d3948ed585ba4",
+  "size": 1047080,
+  "package": "vigil",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "sipjjeo",
+  "uploader_email": "sipjjeo@users.noreply.github.com"
+}
