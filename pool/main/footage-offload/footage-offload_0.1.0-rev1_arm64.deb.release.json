@@ -1,0 +1,11 @@
+{
+  "filename": "footage-offload_0.1.0-rev1_arm64.deb",
+  "url": "https://github.com/wearewatchingyouclosely/packages/releases/download/czdev-buffer/footage-offload_0.1.0-rev1_arm64.deb",
+  "sha256": "e8d5d8dd5491e856788f661babff9d861371b26213000704f8e4a4e7db1bd935",
+  "size": 863142,
+  "package": "footage-offload",
+  "version": "0.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "wearewatchingyouclosely",
+  "uploader_email": "wearewatchingyouclosely@users.noreply.github.com"
+}
