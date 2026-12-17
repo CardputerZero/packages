@@ -1,0 +1,46 @@
+{
+  "title": "ZeroDay",
+  "summary": "Nib reads nine security feeds. Scan a QR code to read the full story.",
+  "description": "Set your CardputerZero on your desk and let Nib type out the latest cybersecurity headlines. ZeroDay checks nine feeds every 15 minutes, groups related stories and puts the newest report first.\n\nPress Enter for a summary and again for a QR code. When several outlets cover a story, press X to switch publishers. Press A to catch up, M to save a story and L to read it later. Saved stories keep their summaries and links offline.\n\nPress I for the controls or B to pet Nib. Look for a tiny pink visitor when Bruce Schneier posts his Friday squid story.",
+  "categories": [
+    "Security",
+    "Media"
+  ],
+  "author": {
+    "github": "jeffctl",
+    "display_name": "jeffctl"
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/jeffctl/zeroday",
+  "share_code": "ZDAY",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "icon": "icon.png",
+  "screenshots": [
+    "screenshots/headlines.png",
+    "screenshots/report.png",
+    "screenshots/qr.png",
+    "screenshots/pet.png",
+    "screenshots/clock.png",
+    "screenshots/terminal.png"
+  ],
+  "locales": {
+    "zh-CN": {
+      "title": "ZeroDay",
+      "summary": "汇集九个网络安全新闻源，合并同一事件的报道，扫码阅读原文。"
+    },
+    "ja": {
+      "title": "ZeroDay",
+      "summary": "9つのセキュリティニュースフィードを話題ごとにまとめ、QRコードで元の記事を開けます。"
+    }
+  },
+  "published_at": "2026-12-16T12:33:59+00:00",
+  "updated_at": "2026-12-16T12:33:59+00:00"
+}
