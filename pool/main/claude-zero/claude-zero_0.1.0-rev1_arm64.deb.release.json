@@ -1,0 +1,11 @@
+{
+  "filename": "claude-zero_0.1.0-rev1_arm64.deb",
+  "url": "https://github.com/LoSeitall/packages/releases/download/czdev-buffer/claude-zero_0.1.0-rev1_arm64.deb",
+  "sha256": "22f279a27249cce988cbade1d5fb6fcfd8d6859f7c9e056886cf2b73ef056f5e",
+  "size": 2214704,
+  "package": "claude-zero",
+  "version": "0.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "LoSeitall",
+  "uploader_email": "LoSeitall@users.noreply.github.com"
+}
