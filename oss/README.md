@@ -95,9 +95,17 @@ unrecognized identities fall back to the original CRC comparison. The cache is
 scoped to the endpoint and repository prefix and saved only after successful
 synchronization. No ETag is treated as a content checksum.
 
-Each ossutil command has a bounded timeout and at most one retry for transient
-failures. Slow operations, retries and completed uploads are logged; the
-publication workflow also bounds the OSS step to six minutes.
+Each upload has two attempts of up to 120 seconds each, separated by ten
+seconds on transient failures. Slow uploads and retries log the file size,
+attempt and elapsed time. The deployment limits the entire sync to six minutes.
+
+If a remote operation exhausts its transient retries (exit 75) or the sync
+times out (exit 124), the failed main deployment requests one fresh run on
+the latest main with the same OSS prefix. A newer main deployment takes
+precedence. Recovery runs and manual reruns cannot spawn another recovery.
+Permission errors and invalid catalogs fail immediately. The original failure
+stays visible. Check the subsequent deployment for both registry checks before
+considering an incident resolved.
 
 ## Enable It
 

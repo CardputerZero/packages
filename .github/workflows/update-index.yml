@@ -14,6 +14,10 @@ on:
 
   workflow_dispatch:
     inputs:
+      mirror_recovery:
+        description: 'One-shot mirror recovery (do not schedule another attempt)'
+        type: boolean
+        default: false
       sync_oss:
         description: 'Also sync the generated APT repository to Aliyun OSS'
         required: false
@@ -47,6 +51,7 @@ jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
     outputs:
+      retry_mirror: ${{ steps.mirror.outputs.retry_mirror }}
       sha: ${{ steps.snapshot.outputs.sha }}
       index_sha256: ${{ steps.package-index.outputs.sha256 }}
     environment:
@@ -76,7 +81,22 @@ jobs:
           path: /tmp/withdrawals.json
 
       - name: Install tools
-        run: sudo apt-get update && sudo apt-get install -y dpkg-dev rsync jq
+        shell: bash
+        run: |
+          missing=()
+          command -v dpkg-scanpackages >/dev/null || missing+=(dpkg-dev)
+          command -v rsync >/dev/null || missing+=(rsync)
+          command -v jq >/dev/null || missing+=(jq)
+          if ((${#missing[@]})); then
+            apt_options=(-o Acquire::Retries=3)
+            # The tools are all in Ubuntu. Ignore unrelated third-party feeds.
+            if [[ -s /etc/apt/sources.list.d/ubuntu.sources ]]; then
+              apt_options+=(-o Dir::Etc::sourcelist=/etc/apt/sources.list.d/ubuntu.sources
+                            -o Dir::Etc::sourceparts=-)
+            fi
+            sudo apt-get "${apt_options[@]}" update
+            sudo apt-get "${apt_options[@]}" install -y "${missing[@]}"
+          fi
 
       - name: Restore verified package cache
         id: package-cache
@@ -280,8 +300,9 @@ jobs:
             --out /tmp/canonical-registry.json
 
       - name: Sync APT repository to Aliyun OSS
+        id: mirror
         if: ${{ vars.PACKAGES_OSS_SYNC_ENABLED == 'true' || inputs.sync_oss == true || steps.snapshot.outputs.withdrawals == 'true' }}
-        timeout-minutes: 6
+        timeout-minutes: 7
         env:
           OSS_SYNC_ENABLED: 'true'
           OSS_PUBLIC_DIR: oss-public
@@ -291,7 +312,15 @@ jobs:
           OSS_PUBLIC_BASE_URL: ${{ vars.PACKAGES_OSS_PUBLIC_BASE_URL }}
           OSS_SYNC_STATE: .cache/oss-verified/state.json
           OSS_CANONICAL_REGISTRY: /tmp/canonical-registry.json
-        run: oss/sync-apt-repo.sh
+        shell: bash
+        run: |
+          # Leave time to report a timeout before the step limit.
+          status=0
+          timeout --kill-after=10s 360s oss/sync-apt-repo.sh || status=$?
+          if [[ $status == 75 || $status == 124 ]]; then
+            echo "retry_mirror=true" >> "$GITHUB_OUTPUT"
+          fi
+          exit "$status"
 
       - name: Save verified OSS object identities
         if: ${{ vars.PACKAGES_OSS_SYNC_ENABLED == 'true' || inputs.sync_oss == true || steps.snapshot.outputs.withdrawals == 'true' }}
@@ -300,6 +329,34 @@ jobs:
         with:
           path: .cache/oss-verified
           key: ${{ runner.os }}-oss-verified-v1-${{ github.run_id }}-${{ github.run_attempt }}
+
+  recover-mirror:
+    needs: build-and-deploy
+    if: >-
+      failure() && !cancelled() && github.ref == 'refs/heads/main' &&
+      needs.build-and-deploy.outputs.retry_mirror == 'true' &&
+      !inputs.mirror_recovery && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+    steps:
+      - name: Schedule one fresh deployment unless a newer run already exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OSS_PREFIX: ${{ inputs.oss_prefix || vars.PACKAGES_OSS_PREFIX || 'packages' }}
+        shell: bash
+        run: |
+          # The pages concurrency group holds this run until we exit. Never
+          # replace an existing pending deployment with our own recovery.
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/update-index.yml/runs?branch=main&per_page=1" --jq '.workflow_runs[0].id')
+          if [[ "$latest" != "$GITHUB_RUN_ID" ]]; then
+            echo "Skipping recovery because deployment $latest supersedes this run."
+            exit 0
+          fi
+          gh workflow run update-index.yml --repo "$GITHUB_REPOSITORY" --ref main \
+            -f mirror_recovery=true -f sync_oss=true -f "oss_prefix=$OSS_PREFIX"
+          echo "Requested one mirror recovery from current main." >> "$GITHUB_STEP_SUMMARY"
 
   complete-withdrawals:
     needs: build-and-deploy

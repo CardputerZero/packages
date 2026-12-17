@@ -38,9 +38,24 @@ class OSSCommandTests(unittest.TestCase):
             oss_command.command("stat", "oss://bucket/pool/file")
         self.assertEqual(run.call_count, 1)
 
+    def test_cp_retry_backoff_and_failure_classification(self):
+        for status, expected in [(403, RuntimeError), (503, oss_command.TransientOSSFailure)]:
+            with self.subTest(status=status), patch.object(
+                oss_command.subprocess, "run", return_value=subprocess.CompletedProcess(
+                    [], 1, f"StatusCode={status}, error")
+            ) as run, patch.object(oss_command.time, "sleep") as sleep, self.assertRaises(RuntimeError) as error:
+                oss_command.command("cp", "-f", __file__, "oss://bucket/pool/file")
+            self.assertIs(type(error.exception), expected)
+            self.assertIn("bytes", str(error.exception))
+            self.assertEqual(run.call_count, 2 if status == 503 else 1)
+            if status == 503:
+                sleep.assert_called_once_with(10)
+            else:
+                sleep.assert_not_called()
+
     def test_timeout_cannot_wait_indefinitely(self):
         with patch.object(oss_command.subprocess, "run", side_effect=subprocess.TimeoutExpired([], 120)) as run, \
-             patch.object(oss_command.time, "sleep"), self.assertRaisesRegex(RuntimeError, "timed out"):
+             patch.object(oss_command.time, "sleep"), self.assertRaisesRegex(oss_command.TransientOSSFailure, "timed out"):
             oss_command.command("cp", "-f", "file", "oss://bucket/pool/file")
         self.assertEqual(run.call_count, 2)
         self.assertEqual(run.call_args.kwargs["timeout"], 120)

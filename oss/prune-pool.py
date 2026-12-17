@@ -42,4 +42,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    from oss_command import TransientOSSFailure
+
+    try:
+        main()
+    except TransientOSSFailure as exc:
+        print(exc, file=sys.stderr)
+        raise SystemExit(75) from None
