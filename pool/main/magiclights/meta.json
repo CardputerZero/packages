@@ -1,7 +1,7 @@
 {
   "title": "Magic Lights",
   "summary": "Create light patterns, shows, and haptic cues for MagicBand+ wristbands.",
-  "description": "Design a two-color fade, build a five-LED pattern, or play an attraction-inspired sequence. Save favorites and shuffle them on a timer. Uses Bluetooth broadcasts that can reach multiple nearby bands. Requires a MagicBand+ wristband. Independent fan project.",
+  "description": "A light and haptics controller for MagicBand+\r\n\r\nBuild a look on the CardputerZero display, preview its motion, and broadcast it to nearby MagicBand+ wristbands. Start with a single color, blend two colors in a crossfade, or arrange a pattern across the band’s five LEDs.\r\n\r\nEffects and shows\r\nTry a heartbeat pulse or a diagonal color swap. Preview the effect, choose a vibration setting and send it. Use Resend to repeat a look after the band wakes. Built-in shows play a sequence of cues, and the attraction presets recreate looks inspired by locations such as Haunted Mansion and Guardians of the Galaxy.\r\n\r\nFavorites and timed playback\r\nSave a combination you like, then use Random to cycle through favorites, effects, shows or attraction presets on a timer. Attraction sound and vibration preferences can be adjusted separately.\r\n\r\nHardware requirements\r\nCardputerZero with Bluetooth and a MagicBand+ wristband. Broadcasts may reach several nearby bands. The shows run locally on the Cardputer. This is an independent fan project.",
   "categories": [
     "Hardware & IoT",
     "Lifestyle"
@@ -28,5 +28,5 @@
   ],
   "icon": "magiclights_icon.png",
   "published_at": "2026-12-16T16:26:19+00:00",
-  "updated_at": "2026-12-16T16:26:19+00:00"
+  "updated_at": "2026-12-17T19:08:46+00:00"
 }
