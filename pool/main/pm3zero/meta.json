@@ -1,0 +1,34 @@
+{
+  "title": "PM3Zero",
+  "summary": "RFID & NFC Control for Proxmark3 Easy on Cardputer",
+  "description": "Handheld RFID & NFC Control for Proxmark3 Easy\r\nTurn your Cardputer Zero and Proxmark3 Easy into a pocket-sized, laptop-free RFID and NFC workstation. Inspired by the quick, intuitive workflow of the Flipper Zero, PM3Zero replaces raw command-line guesswork with a streamlined handheld interface—giving you instant scan-and-act controls alongside full low-level hardware diagnostics.\r\nKey Features\r\nDual-Band Auto-Scanning: Select Scan Both to automatically check low-frequency (LF) and high-frequency (HF) bands in one pass. Instantly identify tag types, view extracted details, and save scans with custom names for side-by-side comparison.\r\nSmart Batch Scan: Sort through entire drawers of unlabeled fobs and stickers without stopping. Batch Scan continuously reads new tags as you swap them and automatically deduplicates repeat reads so holding a tag too long never clutters your list.\r\nTag-Specific Actions: Go straight from identification to action based on what the tag supports. Read NDEF text and URLs, inspect raw memory blocks, write links to blank NFC stickers, or emulate compatible LF test tags to verify reader behavior.\r\nHardware & Signal Diagnostics: Dive below the surface with built-in tools including a live RF waveform scope, antenna tuning tests, firmware version reporting, and USB connection checks.\r\nFull Terminal Control: Need to run a specific Proxmark3 command from a guide or walkthrough? Drop directly into Terminal Control and type native commands using the Cardputer’s physical keyboard.\r\n\r\nHardware Requirements\r\nCardputer Zero\r\nProxmark3 Easy (connected via USB)",
+  "categories": [
+    "Security",
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "PRMK",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Brian Feliberty",
+    "github": "bfeliberty"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
+  ],
+  "icon": "pm3zero_icon.png",
+  "published_at": "2026-12-16T21:49:25+00:00",
+  "updated_at": "2026-12-16T21:49:25+00:00"
+}
