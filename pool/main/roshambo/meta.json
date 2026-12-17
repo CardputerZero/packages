@@ -1,0 +1,30 @@
+{
+  "title": "Roshambo",
+  "summary": "Roshambo for the Cardputer Zero",
+  "description": "Simple Rock/Paper/Scissors game for the M5Stack Cardputer Zero which keeps track of scoring and best of five game results.",
+  "categories": [
+    "Games"
+  ],
+  "license": "MIT",
+  "share_code": "ROSH",
+  "source_repo": "https://github.com/deckyon/CP0-Roshambo",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Deckyon",
+    "github": "deckyon"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png"
+  ],
+  "icon": "roshambo_icon.png",
+  "published_at": "2026-12-17T21:47:20+00:00",
+  "updated_at": "2026-12-17T21:47:20+00:00"
+}

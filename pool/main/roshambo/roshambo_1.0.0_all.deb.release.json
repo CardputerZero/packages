@@ -1,0 +1,11 @@
+{
+  "filename": "roshambo_1.0.0_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/deckyon-e39500d4-3f05-4388-8aae-7a30d531696e__roshambo_1.0.0_all.deb",
+  "sha256": "77bf55092b28f39b2fbecd9e0ccd44a367cbb8a798b3c78463e1fd048ad38712",
+  "size": 8798,
+  "package": "roshambo",
+  "version": "1.0.0",
+  "architecture": "all",
+  "uploaded_by": "deckyon",
+  "uploader_email": "deckyon@users.noreply.github.com"
+}
