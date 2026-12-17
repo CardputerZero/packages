@@ -1,0 +1,32 @@
+{
+  "title": "Sentry",
+  "summary": "Arm a motion, camera and sound alarm with optional Discord alerts.",
+  "description": "Choose which sensors trigger an alarm and how long to wait before arming. Monitor from the app, show an on-screen alert, play a sound, or send an optional camera still or sound clip to your Discord webhook. Silent mode blanks the screen and powers down the backlight when the launcher has permission. Open Sentry PR in the device launcher.",
+  "categories": [
+    "Hardware & IoT",
+    "Security"
+  ],
+  "license": "MIT",
+  "share_code": "SNTY",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": true,
+    "external_display": false,
+    "imu": true,
+    "microphone": true,
+    "network": true
+  },
+  "author": {
+    "display_name": "Brian Feliberty",
+    "github": "bfeliberty"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "sentry-pr_icon.png",
+  "published_at": "2026-12-16T17:04:31+00:00",
+  "updated_at": "2026-12-16T17:04:31+00:00"
+}

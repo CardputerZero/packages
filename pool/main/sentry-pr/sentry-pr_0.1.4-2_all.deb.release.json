@@ -1,0 +1,11 @@
+{
+  "filename": "sentry-pr_0.1.4-2_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/bfeliberty-a9a4cbb9-63de-4bbf-a984-7cdc8f438789__sentry-pr_0.1.4-2_all.deb",
+  "sha256": "c3b39e0b84e00400df50dab150676272574489028b018a7a0013dc411a3378de",
+  "size": 394482,
+  "package": "sentry-pr",
+  "version": "0.1.4-2",
+  "architecture": "all",
+  "uploaded_by": "bfeliberty",
+  "uploader_email": "bfeliberty@users.noreply.github.com"
+}
