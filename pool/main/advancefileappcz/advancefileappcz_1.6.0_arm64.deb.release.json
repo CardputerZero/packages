@@ -1,0 +1,11 @@
+{
+  "filename": "advancefileappcz_1.6.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/bomberman30-0770de19-44f7-4e0b-b2df-728b3c730671__advancefileappcz_1.6.0_arm64.deb",
+  "sha256": "5e367157703bb2f56090f82c6f0f3c00945383a4c8424d69257d7fbaa38a43f5",
+  "size": 793068,
+  "package": "advancefileappcz",
+  "version": "1.6.0",
+  "architecture": "arm64",
+  "uploaded_by": "bomberman30",
+  "uploader_email": "bomberman30@users.noreply.github.com"
+}
