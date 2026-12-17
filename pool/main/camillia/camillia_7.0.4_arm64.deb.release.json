@@ -1,0 +1,11 @@
+{
+  "filename": "camillia_7.0.4_arm64.deb",
+  "url": "https://github.com/oumike/packages/releases/download/czdev-buffer/camillia_7.0.4_arm64.deb",
+  "sha256": "a97c5bc6a039f72b25a2eac264eeb78f38d9d5574ea33de81736e652c60ce927",
+  "size": 40429090,
+  "package": "camillia",
+  "version": "7.0.4",
+  "architecture": "arm64",
+  "uploaded_by": "oumike",
+  "uploader_email": "michael.cojocari@gmail.com"
+}
