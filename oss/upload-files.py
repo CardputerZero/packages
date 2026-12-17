@@ -6,7 +6,7 @@ import json
 import os
 from pathlib import Path
 import re
-from oss_command import command
+from oss_command import TransientOSSFailure, command
 
 
 def parse_inventory(listing, prefix):
@@ -155,4 +155,8 @@ if __name__ == '__main__':
     parser.add_argument('--workers', type=int, default=os.environ.get('OSS_SYNC_WORKERS', '8'))
     parser.add_argument('--state', type=Path, default=os.environ.get('OSS_SYNC_STATE'))
     args = parser.parse_args()
-    sync(args.root, args.destination, args.workers, args.state)
+    try:
+        sync(args.root, args.destination, args.workers, args.state)
+    except TransientOSSFailure as exc:
+        print(exc, flush=True)
+        raise SystemExit(75) from None
