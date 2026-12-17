@@ -1,0 +1,34 @@
+{
+  "title": "Fuse ZX Spectrum",
+  "summary": "Play ZX Spectrum software with Fuse on Cardputer Zero.",
+  "categories": [
+    "Emulators"
+  ],
+  "screenshots": [
+    "screenshots/manic-miner-game.png",
+    "screenshots/manic-miner-title.png",
+    "screenshots/spectrum-plus2a.png",
+    "screenshots/menu.png",
+    "screenshots/controls.png"
+  ],
+  "description": "Emulate the ZX Spectrum 48K, 128K, +2A and +3, load tapes and snapshots, and adjust the viewport for the Cardputer display. Fuse remembers the last machine used. APT installs the Spectrum ROMs. Includes keyboard matrix, joystick and ALSA audio support.",
+  "license": "GPL-2.0-or-later",
+  "source_repo": "https://github.com/aledthom/fuse-emulator-cardputer",
+  "icon": "fuse-emulator-cardputer.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "FUSE",
+  "author": {
+    "github": "aledthom",
+    "display_name": "aledthom"
+  },
+  "published_at": "2026-12-17T11:40:42+00:00",
+  "updated_at": "2026-12-17T11:40:42+00:00"
+}

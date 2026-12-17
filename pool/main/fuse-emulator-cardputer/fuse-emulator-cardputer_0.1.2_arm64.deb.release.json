@@ -1,0 +1,11 @@
+{
+  "filename": "fuse-emulator-cardputer_0.1.2_arm64.deb",
+  "url": "https://github.com/aledthom/packages/releases/download/czdev-buffer/fuse-emulator-cardputer_0.1.2_arm64.deb",
+  "sha256": "efe441c6b6b0263e01dc0ca92f5abad8e150310074650d66bd7a285b29bd82b1",
+  "size": 784216,
+  "package": "fuse-emulator-cardputer",
+  "version": "0.1.2",
+  "architecture": "arm64",
+  "uploaded_by": "aledthom",
+  "uploader_email": "aledthom@users.noreply.github.com"
+}
