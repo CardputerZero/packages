@@ -1,0 +1,45 @@
+{
+  "title": "Prokuon Screen",
+  "summary": "Prokuon ILI9341 top extension screen init, dual-screen layout & swap manager.",
+  "categories": [
+    "Hardware & IoT",
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/01-layout-320x170.png",
+    "screenshots/02-settings-320x170.png",
+    "screenshots/03-reuse-320x170.png"
+  ],
+  "description": "Non-root controller and background service for Prokuon's 2.8-inch 320x240 ILI9341 SPI top screen (hardware & 3D clamshell design by Prokuon: https://github.com/Prokuon) on CardputerZero.\n\nAutomatically detects either the standard Linux DRM/Wayland extended display (/dev/fb_prokuon + labwc SPI output) or direct zero-root SPI0.1 + gpiod driving (EXT pins: DC=GPIO22, CLK=GPIO11, MOSI=GPIO10, CS1=GPIO7, RES=GPIO14, BLK=GPIO15, 5V via ext_5v_out).\n\nFeatures:\n- Dual-screen layout & live Dual-Screen Workbench with one-key Top/Bottom swap\n- Cooperative top-screen lease: lets StreamPlayer play Emby/Jellyfin video fullscreen on the 2.8-inch top screen while showing controls on the bottom LCD, and enables NDS-style dual-screen games/emulators via the shared RGB565 framebuffer (/run/user/1000/prokuon-screen.fb)\n- Native Raspberry Pi Desktop mode with configurable scaling, internal LCD mirror + 70px telemetry bar, big clock, system monitor, network/SSH dashboard, standalone terminal/app, custom command/text/image, and color-bar calibration\n\nRuns entirely as the regular APPLaunch user with no root services or boot edits.",
+  "locales": {
+    "zh-CN": {
+      "title": "Prokuon 双屏管理",
+      "summary": "Prokuon ILI9341 翻盖扩展屏初始化、上下屏内容分配与互换管理。",
+      "description": "面向 CardputerZero 外接 Prokuon 2.8 英寸 320×240 ILI9341 翻盖扩展屏（硬件与 3D 外壳作者：Prokuon，https://github.com/Prokuon）的普通用户初始化与双屏管理应用。\n\n自动兼容两种模式：标准 Linux 内核 DRM/Wayland 扩展屏（/dev/fb_prokuon + labwc SPI 输出）以及免 root 直驱 SPI0.1 + gpiod（引脚：DC=GPIO22、CLK=GPIO11、MOSI=GPIO10、CS1=GPIO7、RES=GPIO14、BLK=GPIO15，自动开启 ext_5v_out 5V 供电）。\n\n主要功能：\n- 上下屏内容分配与双屏工作台，支持一键上下互换显示内容\n- 协同租约与共享帧缓冲（/run/user/1000/prokuon-screen.fb）：配合 StreamPlayer 实现上大屏播视频、下小屏控进度，并支持 NDS 式双屏游戏/模拟器复用\n- 支持树莓派原生桌面（可调缩放）、内屏镜像+底部状态栏、大时钟、系统监控、网络/SSH 看板、独立终端、自定义命令/文字/图片与彩条校准\n\n全程以普通用户身份运行，不安装 root 服务，不修改系统启动分区。"
+    },
+    "ja": {
+      "title": "Prokuon デュアル画面",
+      "summary": "Prokuon ILI9341 拡張ディスプレイの初期化・上下画面配置・スワップ管理。",
+      "description": "CardputerZero 向けの Prokuon 2.8 インチ 320×240 ILI9341 SPI 拡張ディスプレイ（ハードウェア＆3D シェル設計：https://github.com/Prokuon）用の非 root 初期化・デュアル画面管理アプリです。\n\n標準 Linux DRM/Wayland 拡張出力および非 root SPI0.1 + gpiod 直駆動を自動検出し、ワンキー上下画面スワップ、StreamPlayer 連携（上画面で動画・下画面で操作）、NDS 風デュアル画面アプリ用の共有フレームバッファに対応します。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/zhuzhe1983/cp0-prokuon-screen",
+  "icon": "prokuon-screen.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": true,
+    "external_display": true
+  },
+  "share_code": "PKUN",
+  "author": {
+    "display_name": "Zhu Zhe & Prokuon",
+    "github": "zhuzhe1983"
+  },
+  "published_at": "2026-12-17T08:00:17+00:00",
+  "updated_at": "2026-12-17T09:08:16+00:00"
+}
