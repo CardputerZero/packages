@@ -1,0 +1,11 @@
+{
+  "filename": "dalicam_0.1.4-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Coreymillia-f047ca85-0bb5-4de4-a566-a3beca9583e2__dalicam_0.1.4-rev1_arm64.deb",
+  "sha256": "20e9915c314e2cdba21a91732c823c4109ed92bffdfba8edb0078bee7f56041d",
+  "size": 2521636,
+  "package": "dalicam",
+  "version": "0.1.4-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "Coreymillia",
+  "uploader_email": "coreymillia@gmail.com"
+}
