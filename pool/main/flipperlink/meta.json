@@ -1,0 +1,31 @@
+{
+  "title": "Flipper Link",
+  "summary": "Mirror a Flipper Zero, copy files and chat with an optional CC1101 cap.",
+  "description": "Connect a Flipper Zero over USB or Bluetooth. Mirror its screen and use the Cardputer arrows, Enter and Del as Flipper controls. Select whole files or folders for upload or download. Device Info shows battery, storage and saved Momentum settings.\r\n\r\nFor radio chat, fit an M5Stack Cap CC1101 and open Enhanced Sub-GHz Chat on the Flipper. If the Cardputer restricts access to its external 5 V rail, enable cap power before starting chat.",
+  "categories": [
+    "Hardware & IoT",
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "FZLK",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Brian Feliberty",
+    "github": "bfeliberty"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png"
+  ],
+  "icon": "flipperlink_icon.png",
+  "published_at": "2026-12-17T06:15:26+00:00",
+  "updated_at": "2026-12-17T06:15:26+00:00"
+}
