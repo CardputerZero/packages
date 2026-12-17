@@ -1,0 +1,11 @@
+{
+  "filename": "flipperlink_1.2.2-1_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/bfeliberty-c70afebf-ec85-4118-a370-d37955e422fc__flipperlink_1.2.2-1_all.deb",
+  "sha256": "9edc336f77347e1dd2bbdd12ba5ea047ab7a01a2571c5a0b360aa5a4f44796ff",
+  "size": 45972,
+  "package": "flipperlink",
+  "version": "1.2.2-1",
+  "architecture": "all",
+  "uploaded_by": "bfeliberty",
+  "uploader_email": "bfeliberty@users.noreply.github.com"
+}
