@@ -11,9 +11,9 @@
     "screenshots/settings.png",
     "screenshots/presets.png",
     "screenshots/manage.png",
-    "screenshots/confirm.png"
+    "screenshots/enable.png"
   ],
-  "description": "Tune flakes, wind, colors and frame rate with a live preview. A pixel-art Santa flies over the carousel at random intervals. Requires APPLaunch 0.6.111 with the standard 320 x 170 layout. Loads a library into the APPLaunch user service via LD_PRELOAD. Reboot after store installation. Press M to disable effects or uninstall. In-app removal uses sudo without a password if already permitted. USB removal is also available.",
+  "description": "Tune flakes, wind, colors and frame rate with a live preview. A pixel-art Santa flies over the carousel at random intervals. Requires APPLaunch 0.6.111 with the standard 320 x 170 layout. Loads a library into the APPLaunch user service via LD_PRELOAD. After installing, open Snow and press Enter to enable it for your account. This creates a per-user APPLaunch drop-in and restarts the launcher. Press M to disable effects or uninstall. In-app removal uses sudo without a password if already permitted. USB removal is also available.",
   "locales": {
     "uk": {
       "title": "Сніг",
@@ -38,5 +38,5 @@
     "github": "AdvaScript"
   },
   "published_at": "2026-12-17T20:44:42+00:00",
-  "updated_at": "2026-12-17T20:44:42+00:00"
+  "updated_at": "2026-12-17T20:48:23+00:00"
 }
