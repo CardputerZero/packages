@@ -1,0 +1,11 @@
+{
+  "filename": "galaxy-beacon_1.0.4-1_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/bfeliberty-238a57a2-a351-47b6-93fc-c72fd88dded6__galaxy-beacon_1.0.4-1_all.deb",
+  "sha256": "75eb1ec1f47bbf1e638a437f6f93dfbf52a593de2c94c76a5169b23ca7983d32",
+  "size": 30900,
+  "package": "galaxy-beacon",
+  "version": "1.0.4-1",
+  "architecture": "all",
+  "uploaded_by": "bfeliberty",
+  "uploader_email": "bfeliberty@users.noreply.github.com"
+}
