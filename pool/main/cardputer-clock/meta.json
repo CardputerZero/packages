@@ -1,7 +1,7 @@
 {
   "title": "Clock",
   "summary": "A desk clock with repeating alarms, countdown timer, and stopwatch.",
-  "description": "Choose a classic clock face or Matrix display, set the clock color, and manage timers and alarms from the keyboard. Optional IP-based time zone detection uses the network. Keep the app open for alerts.",
+  "description": "Desk clock, timers and repeating alarms\r\n\r\nLeave your CardputerZero on the desk as a clock, then switch to the countdown timer or stopwatch when you need to time something. The clock face shows the time, day and date in either 12- or 24-hour format. Choose your own digit color or switch to the animated Matrix face.\r\n\r\nTiming and alarms\r\nCount down a break, measure elapsed time, or give a repeating alarm a label so you know what it is for. Keep Clock open for alarm and timer alerts.\r\n\r\nKeyboard controls\r\nEdit an alarm label, search for a time zone, or enter a six-digit hex color directly on the keypad. Use Shift for capitals, Fn+Z and Fn+C to move the cursor, and Fn+Backspace to delete the character ahead of it.\r\n\r\nHardware requirements\r\nCardputerZero. Internet access is optional for IP-based time zone selection.",
   "categories": [
     "Lifestyle"
   ],
@@ -27,5 +27,5 @@
   ],
   "icon": "cardputer-clock_icon.png",
   "published_at": "2026-12-16T16:28:58+00:00",
-  "updated_at": "2026-12-16T16:28:58+00:00"
+  "updated_at": "2026-12-17T19:07:00+00:00"
 }
