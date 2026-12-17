@@ -13,7 +13,7 @@
     "screenshots/freekey.png",
     "screenshots/settings.png"
   ],
-  "description": "Open source Morse code trainer, keyer and decoder for the CardputerZero. Koch lessons with spoken answers, hear-and-press and hear-and-key drills, copy practice, head copy, callsign sprint, and focus lessons on the letters you miss. A QSO simulator: call CQ and work a station that copies your sending, matches your speed and answers AGN?, QRS, NAME? and more. POTA and contest exchange practice, and real POTA QSOs to read along with. Fist analysis of your timing. Farnsworth and Wordsworth spacing and full speed control. An iambic keyer for a paddle or straight key on the Grove port, or key with the keyboard. A decoder that copies Morse from the microphone or a radio on the headset jack, with logging. News bulletins and public-domain books in Morse, kept for offline use. Bluetooth headphones for silent practice.",
+  "description": "Open source Morse code trainer, keyer and decoder for the CardputerZero. Koch lessons with spoken answers, hear-and-press and hear-and-key drills, copy practice, head copy, callsign sprint, and focus lessons on the letters you miss. A QSO simulator: call CQ and work a station that copies your sending, matches your speed and answers AGN?, QRS, NAME? and more. POTA and contest exchange practice, and real POTA QSOs to read along with. Fist analysis of your timing. Farnsworth and Wordsworth spacing and full speed control. An iambic keyer for a paddle or straight key on the Grove port or a key cap on the top header, or key with the keyboard. A decoder that copies Morse from the microphone or a radio on the headset jack, with logging. News bulletins and public-domain books in Morse, kept for offline use. Bluetooth headphones for silent practice.",
   "license": "GPL-3.0-or-later",
   "source_repo": "https://github.com/K9MKE/cardputer-morse",
   "icon": "icon.png",
@@ -32,5 +32,5 @@
     "display_name": "K9MKE"
   },
   "published_at": "2026-12-15T21:34:46+00:00",
-  "updated_at": "2026-12-16T20:36:35+00:00"
+  "updated_at": "2026-12-17T20:19:12+00:00"
 }
