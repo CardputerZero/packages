@@ -1,0 +1,11 @@
+{
+  "filename": "projector-control-cardputer_1.1.0_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/ice1man-2ae13738-8241-4cc4-b343-c486118210e7__projector-control-cardputer_1.1.0_all.deb",
+  "sha256": "57c020c3922d14a0fcfd16644474acf28bdccdee45e8fe777e3e3bd1f56c0d80",
+  "size": 42568,
+  "package": "projector-control-cardputer",
+  "version": "1.1.0",
+  "architecture": "all",
+  "uploaded_by": "ice1man",
+  "uploader_email": "ice1man@users.noreply.github.com"
+}
