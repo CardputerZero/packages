@@ -1,0 +1,11 @@
+{
+  "filename": "zero-imx_0.14.0_arm64.deb",
+  "url": "https://github.com/sl01220/packages/releases/download/czdev-buffer/zero-imx_0.14.0_arm64.deb",
+  "sha256": "8e0baff108d910325e97c5893e31cd24eec7266b403085093ff3675e76ee5c46",
+  "size": 1301336,
+  "package": "zero-imx",
+  "version": "0.14.0",
+  "architecture": "arm64",
+  "uploaded_by": "sl01220",
+  "uploader_email": "sl01220@users.noreply.github.com"
+}
