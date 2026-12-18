@@ -1,0 +1,11 @@
+{
+  "filename": "platy-aprs_1.2.0_arm64.deb",
+  "url": "https://github.com/oumike/packages/releases/download/czdev-buffer/platy-aprs_1.2.0_arm64.deb",
+  "sha256": "613d2a3bff8eb2f4bcedbc536addc697fe26deb7b18603bcc0f779804a447bb9",
+  "size": 2407690,
+  "package": "platy-aprs",
+  "version": "1.2.0",
+  "architecture": "arm64",
+  "uploaded_by": "oumike",
+  "uploader_email": "michael.cojocari@gmail.com"
+}
