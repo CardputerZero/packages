@@ -153,6 +153,7 @@ jobs:
             "Codename: stable" \
             "Architectures: arm64" \
             "Components: main" \
+            "Date: $(LC_ALL=C date -Ru)" \
             "Description: CardputerZero APT Repository" > Release
           echo "MD5Sum:" >> Release
           for f in main/binary-arm64/Packages main/binary-arm64/Packages.gz; do
@@ -261,6 +262,7 @@ jobs:
             "Codename: stable" \
             "Architectures: arm64" \
             "Components: main" \
+            "Date: $(LC_ALL=C date -Ru)" \
             "Description: CardputerZero APT Repository" > Release
           echo "MD5Sum:" >> Release
           for f in main/binary-arm64/Packages main/binary-arm64/Packages.gz; do

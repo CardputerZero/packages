@@ -64,6 +64,7 @@ write_release() {
     "Codename: stable" \
     "Architectures: arm64" \
     "Components: main" \
+    "Date: $(LC_ALL=C date -Ru)" \
     "Description: CardputerZero APT Repository" > "$release_file"
   echo "MD5Sum:" >> "$release_file"
   for f in main/binary-arm64/Packages main/binary-arm64/Packages.gz; do
