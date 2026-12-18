@@ -1,0 +1,11 @@
+{
+  "filename": "worldradioapp_1.2.0-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/kowloonet-561abc88-6fce-45f4-8b3b-e8e3b9da3c8f__worldradioapp_1.2.0-rev1_arm64.deb",
+  "sha256": "7c9bc42573f18033b157c9d89c4278c3917cb6432e21e1088f05dbf30e2facfa",
+  "size": 1575908,
+  "package": "worldradioapp",
+  "version": "1.2.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "kowloonet",
+  "uploader_email": "kowloonet@users.noreply.github.com"
+}
