@@ -1,0 +1,11 @@
+{
+  "filename": "sendcard_0.1.1-store1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/ice1man-199278e6-63b5-4581-b6d1-78098f255b6b__sendcard_0.1.1-store1_arm64.deb",
+  "sha256": "5f98747d0db85a0706c5c817c119ee57bf209a6a37cb4f9f88b4bb072f88919a",
+  "size": 2457160,
+  "package": "sendcard",
+  "version": "0.1.1-store1",
+  "architecture": "arm64",
+  "uploaded_by": "ice1man",
+  "uploader_email": "ice1man@users.noreply.github.com"
+}
