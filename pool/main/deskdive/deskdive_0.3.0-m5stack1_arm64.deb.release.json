@@ -1,8 +1,8 @@
 {
   "filename": "deskdive_0.3.0-m5stack1_arm64.deb",
   "url": "https://github.com/zhuzhe1983/packages/releases/download/czdev-buffer/deskdive_0.3.0-m5stack1_arm64.deb",
-  "sha256": "504d0053123f7ab116503f1bf873a4a967d530db87e2f4a36cb1984cb17712a6",
-  "size": 4230360,
+  "sha256": "7e47e54531205cbfce236d2ea4470c56daa66e1cc6421d9513c8dab9e151a611",
+  "size": 4254652,
   "package": "deskdive",
   "version": "0.3.0-m5stack1",
   "architecture": "arm64",
