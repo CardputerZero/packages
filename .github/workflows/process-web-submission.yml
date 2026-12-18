@@ -544,7 +544,7 @@ jobs:
             gh pr comment "$PR_URL" --body "$(printf '@%s ✅ All automated checks passed.\n\n🆕 This is the **first release** of a new app (\`%s\`), so per store policy it will not merge automatically: please post a short video of the app running on a real device in this PR (a phone recording is fine). A maintainer will review and merge it. Later version updates merge automatically.\n\n---\n\n✅ 自动校验全部通过。\n\n🆕 这是新应用 \`%s\` 的**首次发布**，按商店政策不会自动合并：\n请在本 PR 评论区发一段应用在真机上运行的演示视频（手机拍摄即可），\n维护者查看后会手动合并上架。后续版本更新会自动合并。' "$SUBMITTER" "$PKG" "$PKG")"
             echo "::notice::new package $PKG — awaiting demo video and maintainer review"
           elif [ "$AUTO_MERGE" = "true" ]; then
-            if gh pr merge "$PR_URL" --squash --delete-branch; then
+            if python3 .github/scripts/merge_submission.py "$PR_URL" "$(git rev-parse HEAD)" --delete-branch; then
               # The merge is pushed with GITHUB_TOKEN, which by design does NOT
               # trigger the push-based update-index workflow. Kick it off
               # explicitly (workflow_dispatch is allowed from GITHUB_TOKEN) so the
@@ -577,7 +577,7 @@ jobs:
           # Same rule as a version update of a published package: it merges
           # unattended once the checks above pass.
           if [ "$AUTO_MERGE" = "true" ]; then
-            if gh pr merge "$PR_URL" --squash --delete-branch; then
+            if python3 .github/scripts/merge_submission.py "$PR_URL" "$(git rev-parse HEAD)" --delete-branch; then
               gh workflow run update-index.yml --ref main || echo "::warning::could not trigger update-index; run it manually"
             else
               echo "::warning::auto-merge failed; awaiting manual review"

@@ -28,6 +28,35 @@ def module(name):
 
 download = module('download')
 cleanup = module('catalog_cleanup')
+merger = module('merge_submission')
+
+
+class MergeSubmissionTests(unittest.TestCase):
+    race = 'GraphQL: Base branch was modified. Review and try the merge again. (mergePullRequest)'
+
+    def simulate(self, errors, *options):
+        results = [subprocess.CompletedProcess([], int(bool(error)), error) for error in errors]
+        with patch.object(merger.subprocess, 'run', side_effect=results) as run, \
+                patch.object(merger.time, 'sleep') as sleep, contextlib.redirect_stdout(io.StringIO()):
+            status = merger.merge('1739', 'validated', *options)
+        expected = ['gh', 'pr', 'merge', '1739', '--squash', '--match-head-commit', 'validated', *options]
+        self.assertEqual([c.args[0] for c in run.call_args_list], [expected] * len(errors))
+        return status, [c.args[0] for c in sleep.call_args_list]
+
+    def test_first_attempt_succeeds(self):
+        self.assertEqual(self.simulate([''], '--delete-branch'), (0, []))
+
+    def test_portal_update_recovers_after_base_moves(self):
+        self.assertEqual(self.simulate([self.race, ''], '--delete-branch'), (0, [3]))
+
+    def test_fork_update_exhausts_retry_budget(self):
+        self.assertEqual(self.simulate([self.race] * 4, '-R', 'owner/repo'), (1, [3, 6, 12]))
+
+    def test_do_not_retry_other_errors(self):
+        for error in ('merge conflict', 'permission denied', 'Head branch was modified.'):
+            with self.subTest(error=error):
+                self.assertEqual(self.simulate([error]), (1, []))
+        self.assertEqual(self.simulate([self.race, 'Head branch was modified.']), (1, [3]))
 
 
 class Response(io.BytesIO):
