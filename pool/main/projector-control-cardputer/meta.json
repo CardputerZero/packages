@@ -1,0 +1,34 @@
+{
+  "title": "Projector Control",
+  "summary": "Control projectors, TVs and displays over RS232 with a USB serial adapter",
+  "description": "A keyboard remote for projectors, TVs and displays with an RS232 port. Plug a\r\nUSB-to-RS232 adapter into the USB-A port (set the side switch to Host), connect\r\nit to the projector's RS232 port, and control it from the CardputerZero.\r\n\r\nPower on and off, switch inputs, adjust volume, brightness, contrast and other\r\npicture settings, change picture mode and aspect, use the projector's menu with\r\nthe arrow keys, and read status such as the current input, model and lamp hours.\r\n\r\nBuilt-in device types:\r\n- BenQ projectors\r\n- NEC projectors\r\n- InFocus projectors (business/education and large-venue models)\r\n- Sony VPL projectors and Sony BRAVIA TVs\r\n- Samsung displays (MDC), Samsung TVs (Ex-Link) and Samsung SP projectors\r\n\r\nPick your device and serial port under Settings; Auto-detect finds the baud\r\nrate. Sony VPL and most InFocus projectors need a null-modem (crossed) cable;\r\ncheck your projector's manual. Device types are JSON templates, so other models\r\ncan be added by editing or copying one in ~/.config/projector-control/templates.\r\n\r\nAlso available with apt from the ICLX repository: https://apt.icecubelabs.xyz/",
+  "categories": [
+    "Hardware & IoT",
+    "Lifestyle"
+  ],
+  "license": "Apache-2.0",
+  "share_code": "PJCT",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Ice Cube Labs",
+    "github": "ice1man"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
+  ],
+  "icon": "projector-control-cardputer_icon.png",
+  "published_at": "2026-12-18T07:39:35+00:00",
+  "updated_at": "2026-12-18T07:39:35+00:00"
+}
