@@ -1,0 +1,11 @@
+{
+  "filename": "timegrapher-zero_0.1.9_arm64.deb",
+  "url": "https://github.com/robmac21/packages/releases/download/czdev-buffer/timegrapher-zero_0.1.9_arm64.deb",
+  "sha256": "c71514d6f079a363268931773731f96ca25b8a065adf8f5a19be0e4c967ab5c6",
+  "size": 865890,
+  "package": "timegrapher-zero",
+  "version": "0.1.9",
+  "architecture": "arm64",
+  "uploaded_by": "robmac21",
+  "uploader_email": "robmac21@users.noreply.github.com"
+}
