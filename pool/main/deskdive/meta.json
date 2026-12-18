@@ -1,0 +1,47 @@
+{
+  "title": "DeskDive",
+  "summary": "Native Rust AI desktop agent with guided LLM API key setup & MCP server.",
+  "categories": [
+    "AI",
+    "Development"
+  ],
+  "screenshots": [
+    "screenshots/01-wizard-provider.png",
+    "screenshots/02-wizard-key.png",
+    "screenshots/03-verify-doctor.png",
+    "screenshots/04-home-ready.png",
+    "screenshots/05-mcp-config.png"
+  ],
+  "description": "DeskDive for CardputerZero pairs the native AArch64 Rust DeskDive engine (upstream: https://github.com/lymvista/DeskDive) with a dedicated 320x170 framebuffer GUI tailored to the CardputerZero screen and keyboard.\n\nHighlights:\n- 3-Step Guided LLM Key Setup Wizard: choose DeepSeek, Gemini Live, OpenAI, Anthropic Claude, local/LAN Ollama, or any custom OpenAI-compatible router.\n- Dual API Key Entry: scan the on-screen QR code (with a one-time PIN) to paste API keys from a phone or PC browser over LAN, or type directly on the CardputerZero hardware keyboard with full TCA8418 symbol keymap support.\n- Secure local storage: saves credentials only to ~/.config/deskdive/env (mode 0600) and routing profiles to ~/.config/deskdive/config.toml.\n- Built-in deskdive doctor diagnostics, quick prompt verification test, MCP stdio configuration viewer (deskdive mcp --print-config), and CLI binary at /usr/bin/deskdive.\n- Trilingual UI (Simplified Chinese, English, Japanese) with native regional Noto CJK / DejaVu Sans / JetBrains Mono typography.\n\nRuns 100% as the regular APPLaunch user with zero root services.",
+  "locales": {
+    "zh-CN": {
+      "title": "DeskDive",
+      "summary": "原生 Rust AI 桌面代理，含 3 步 LLM 密钥引导、扫码网页配 Key 与 MCP 服务。",
+      "description": "面向 CardputerZero 适配的 DeskDive 应用（上游项目：https://github.com/lymvista/DeskDive），内置原生 AArch64 Rust 核心二进制（/usr/bin/deskdive）与 320×170 帧缓冲 GUI。\n\n主要特性：\n- 3 步 LLM 密钥配置向导：支持 DeepSeek、Gemini Live、OpenAI、Anthropic Claude、本地/局域网 Ollama 及自定义 OpenAI 兼容网关。\n- 双通道输入 Key：支持屏幕生成局域网二维码 + 一次性验证码，手机扫码或电脑网页粘贴 Key；同时完整适配 CardputerZero TCA8418 符号键位，可直接键盘输入。\n- 本地安全存储：API Key 仅保存在 ~/.config/deskdive/env（0600 权限），路由配置写入 ~/.config/deskdive/config.toml。\n- 内置 deskdive doctor 实时环境与连通性诊断、快速对话测试验证 Key、MCP 接入配置查看，支持中/英/日三语切换。\n\n全程以普通用户运行，无 root 后台服务。"
+    },
+    "ja": {
+      "title": "DeskDive",
+      "summary": "Rust製AIデスクトップエージェント。QR/キーボードによるLLMキー設定ガイド＆MCP対応。",
+      "description": "CardputerZero 向けに最適化した DeskDive（上流：https://github.com/lymvista/DeskDive）。ネイティブ AArch64 Rust バイナリ（/usr/bin/deskdive）と 320×170 フレームバッファ GUI を統合しました。\n\n主な機能：\n- 3ステップ LLM APIキー設定ウィザード（DeepSeek / Gemini Live / OpenAI / Anthropic / ローカルOllama / カスタム互換エンドポイント対応）\n- 画面QRコード＋ワンタイムPINによるスマホ・PCからのキー貼付、および CardputerZero TCA8418 記号キーマップ対応の本体キーボード直接入力\n- ~/.config/deskdive/env（0600）への安全なローカル保存、deskdive doctor 診断、クイック応答テスト、MCP 設定表示\n\n日本語・簡体字中国語・英語対応。非 root ユーザーで安全に動作します。"
+    }
+  },
+  "license": "MIT OR Apache-2.0",
+  "source_repo": "https://github.com/zhuzhe1983/cp0-DeskDive",
+  "icon": "deskdive.png",
+  "permissions": {
+    "camera": false,
+    "microphone": true,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "DIVE",
+  "author": {
+    "display_name": "Zhu Zhe",
+    "github": "zhuzhe1983"
+  },
+  "published_at": "2026-12-18T09:39:13+00:00",
+  "updated_at": "2026-12-18T09:39:13+00:00"
+}
