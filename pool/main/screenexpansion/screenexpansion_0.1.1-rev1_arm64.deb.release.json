@@ -1,0 +1,11 @@
+{
+  "filename": "screenexpansion_0.1.1-rev1_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/screenexpansion_0.1.1-rev1_arm64.deb",
+  "sha256": "dac396ae86e0bffb9cf4a7116291974e57299f2c7492778f2f5fbf540cc40335",
+  "size": 641504,
+  "package": "screenexpansion",
+  "version": "0.1.1-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
