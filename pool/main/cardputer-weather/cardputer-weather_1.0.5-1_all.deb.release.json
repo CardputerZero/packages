@@ -1,0 +1,11 @@
+{
+  "filename": "cardputer-weather_1.0.5-1_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/bfeliberty-1daab367-f7fb-439b-a0a6-908e75acdbf6__cardputer-weather_1.0.5-1_all.deb",
+  "sha256": "f42dda0a6162eeea5b5ac5eb3f05a2c9a53ac7db428c8a81a4a8d511c87b9f68",
+  "size": 62316,
+  "package": "cardputer-weather",
+  "version": "1.0.5-1",
+  "architecture": "all",
+  "uploaded_by": "bfeliberty",
+  "uploader_email": "bfeliberty@users.noreply.github.com"
+}

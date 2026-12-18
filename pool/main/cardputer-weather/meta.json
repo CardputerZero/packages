@@ -1,7 +1,7 @@
 {
   "title": "Cardputer Weather",
   "summary": "Check conditions, forecasts, NOAA alerts and tide predictions on CardputerZero.",
-  "description": "Browse current weather, multiday forecasts, tide charts, sunrise and sunset times, and lunar information. Select a saved place, estimate your location by IP, or use a compatible GPS receiver. Online forecasts require network access. NOAA tide and alert coverage depends on location.",
+  "description": "Local forecasts, tide charts and sky conditions\r\n\r\nCheck current conditions and the next several days of weather from the CardputerZero keyboard. Use a saved place when planning a trip, estimate your current location by IP, or take a position from a compatible GPS receiver.\r\n\r\nForecasts and alerts\r\nCompare upcoming temperatures, precipitation and wind, then open a NOAA alert to read the full advisory where coverage is available.\r\n\r\nTides, sun and moon\r\nSelect a NOAA tide station to see the predicted water level rise and fall across the day. The astronomy pages show sunrise, sunset, daylight duration and lunar phase for the selected location.\r\n\r\nKeyboard controls\r\nEnter a place name or a pair of coordinates, including decimal points and negative values. Move the cursor with Fn+Z or Fn+C to correct a coordinate or tide-station ID in place. Sym+B enters a period.\r\n\r\nHardware requirements\r\nCardputerZero and internet access for weather and tide updates. A compatible GPS receiver is optional. NOAA alerts and tide predictions depend on regional coverage.",
   "categories": [
     "Lifestyle"
   ],
@@ -27,5 +27,5 @@
   ],
   "icon": "cardputer-weather_icon.png",
   "published_at": "2026-12-16T16:27:47+00:00",
-  "updated_at": "2026-12-16T16:27:47+00:00"
+  "updated_at": "2026-12-17T19:07:22+00:00"
 }
