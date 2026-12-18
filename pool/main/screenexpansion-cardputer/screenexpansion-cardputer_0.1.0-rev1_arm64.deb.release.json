@@ -1,0 +1,11 @@
+{
+  "filename": "screenexpansion-cardputer_0.1.0-rev1_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/screenexpansion-cardputer_0.1.0-rev1_arm64.deb",
+  "sha256": "46e2cdaeff16915414ba5050c6bf4ca61c8a49e3eeeffd8b90850f141e23c556",
+  "size": 639364,
+  "package": "screenexpansion-cardputer",
+  "version": "0.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
