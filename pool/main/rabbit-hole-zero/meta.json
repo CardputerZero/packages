@@ -1,0 +1,30 @@
+{
+  "title": "Rabbit Hole Zero",
+  "summary": "Explore radio, electronics and technology, one rabbit hole at a time.",
+  "description": "Welcome to Rabbit Hole Zero!\r\n\r\nBuilt for the curious. Powered by discovery.\r\n\r\nRabbit Hole Zero is designed to make technology approachable, educational and fun for everyone, regardless of experience.\r\n\r\nThis initial developer preview introduces:\r\n\r\n• Beginner friendly technology guides\r\n• Interactive Morse code learning\r\n• Antenna and frequency guides\r\n• Hardware expansion information\r\n• Simple keyboard navigation\r\n\r\nFuture updates aim to introduce live radio exploration, NFC and RFID, LoRa communication, GPS, wireless discovery and guided experiments.\r\n\r\nFollow the development journey on YouTube at Bears Down a Rabbit Hole.\r\n\r\nNo engineering degree required. Just curiosity.\r\n\r\nExplore everything. Understand more. Stay curious.\r\n\r\nVersion 0.1.0 is an early development preview. Hardware integrations are still under development.",
+  "categories": [
+    "Hardware & IoT",
+    "Education"
+  ],
+  "license": "MIT",
+  "share_code": "RHZ0",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Bear Down A Rabbit Hole",
+    "github": "bearsretro"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png"
+  ],
+  "icon": "rabbit-hole-zero_icon.png",
+  "published_at": "2026-12-18T22:58:02+00:00",
+  "updated_at": "2026-12-18T22:58:02+00:00"
+}
