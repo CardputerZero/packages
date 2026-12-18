@@ -50,7 +50,13 @@ env:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
+    # Re-runs share a run ID. Give each build its own artifacts and pass
+    # the producer's plan name through even if only the cleanup job retries.
+    env:
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
+      WITHDRAWAL_PLAN: withdrawal-plan-${{ github.run_attempt }}
     outputs:
+      withdrawal_plan: ${{ env.WITHDRAWAL_PLAN }}
       retry_mirror: ${{ steps.mirror.outputs.retry_mirror }}
       sha: ${{ steps.snapshot.outputs.sha }}
       index_sha256: ${{ steps.package-index.outputs.sha256 }}
@@ -77,7 +83,7 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: withdrawal-plan
+          name: ${{ env.WITHDRAWAL_PLAN }}
           path: /tmp/withdrawals.json
 
       - name: Install tools
@@ -200,6 +206,7 @@ jobs:
         id: pages-upload
         uses: actions/upload-pages-artifact@v3
         with:
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
           path: public
 
       - name: Wait for the Pages artifact to become visible
@@ -211,6 +218,8 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
 
       - name: Trigger registry update on cardputerzero.github.io
         uses: peter-evans/repository-dispatch@v3
@@ -370,7 +379,7 @@ jobs:
 
       - uses: actions/download-artifact@v4
         with:
-          name: withdrawal-plan
+          name: ${{ needs.build-and-deploy.outputs.withdrawal_plan }}
           path: /tmp
 
       - name: Verify both published store registries

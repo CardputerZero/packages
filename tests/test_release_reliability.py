@@ -117,6 +117,26 @@ class ArtifactTests(unittest.TestCase):
             wait_pages_artifact.wait_for_artifact("owner/repo", "12", "2")
         self.assertEqual(run.call_count, 3)
 
+    def test_rerun_waits_for_its_own_pages_upload(self):
+        current = {"id": 42, "name": "github-pages-2", "size_in_bytes": 10}
+        stale = [dict(current, name="github-pages-1"), dict(current, id=41)]
+        with patch.object(wait_pages_artifact.subprocess, "run", side_effect=[
+            subprocess.CompletedProcess([], 0, json.dumps({"artifacts": items}))
+            for items in (stale, stale + [current])
+        ]) as run, patch.object(wait_pages_artifact.time, "sleep"):
+            wait_pages_artifact.wait_for_artifact("owner/repo", "12", "42", name="github-pages-2")
+        self.assertEqual(run.call_count, 2)
+        self.assertIn("artifacts?name=github-pages-2&", run.call_args.args[0][-1])
+
+    def test_workflow_uses_the_build_attempt_for_both_artifacts(self):
+        workflow = (ROOT / ".github/workflows/update-index.yml").read_text()
+        self.assertIn("PAGES_ARTIFACT_NAME: github-pages-${{ github.run_attempt }}", workflow)
+        self.assertIn("          name: ${{ env.PAGES_ARTIFACT_NAME }}", workflow)
+        self.assertIn("artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}", workflow)
+        self.assertIn("WITHDRAWAL_PLAN: withdrawal-plan-${{ github.run_attempt }}", workflow)
+        self.assertIn("withdrawal_plan: ${{ env.WITHDRAWAL_PLAN }}", workflow)
+        self.assertIn("name: ${{ needs.build-and-deploy.outputs.withdrawal_plan }}", workflow)
+
     def test_missing_artifact_fails_before_deployment(self):
         with patch.object(wait_pages_artifact.subprocess, "run", return_value=subprocess.CompletedProcess(
             [], 0, '{"artifacts":[]}'

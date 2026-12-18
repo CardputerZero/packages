@@ -1,7 +1,6 @@
 # Keeps the `staging` release from growing forever. It is a buffer, not an
 # archive: the portal uploads each submission's .deb and store PNGs there
-# (worker BUFFER_TAG), and capture-to-staging.yml mirrors every czdev PR's .deb
-# into it. Nothing used to delete them afterwards.
+# (worker BUFFER_TAG). Older submissions may also have a mirrored .deb here.
 #
 # What goes, and why it is safe:
 #   - a .deb already in apt-pool: promotion (update-index.yml) skips names the
@@ -93,7 +92,7 @@ jobs:
           sort -u -o /tmp/published.txt /tmp/published.txt
 
           # File names that open PRs' manifests still need. Read through the API
-          # as data, like capture-to-staging.yml: no PR code is checked out.
+          # as data without checking out any PR code.
           : > /tmp/wanted.txt
           for pr in $(gh pr list -R "$R" --state open --limit 500 --json number --jq '.[].number'); do
             head=$(gh pr view "$pr" -R "$R" --json headRepositoryOwner,headRepository,headRefOid \
