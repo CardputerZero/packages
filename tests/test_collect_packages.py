@@ -90,14 +90,25 @@ class PackageTests(unittest.TestCase):
         request.assert_not_called()
         upload.assert_called_once()
 
-    def test_fork_fallback_is_immediate_after_missing_org_mirror(self):
-        self.item['url'] = 'https://github.com/dev/fork/releases/download/submission/sample.deb'
+    def test_cli_uses_contributor_buffer_without_a_staging_lookup(self):
+        url = 'https://github.com/dev/fork/releases/download/czdev-buffer/sample.deb'
+        self.item['url'] = url
+        with patch('urllib.request.urlopen', return_value=Response(self.content)) as request:
+            packages.fetch_sources(self.item, self.cached, 'owner/repo')
+        request.assert_called_once()
+        self.assertEqual(request.call_args.args[0].full_url, url)
+
+    def test_legacy_mirror_is_used_if_fork_asset_is_missing(self):
+        self.item['url'] = 'https://github.com/dev/fork/releases/download/czdev-buffer/sample.deb'
         missing = urllib.error.HTTPError('url', 404, 'missing', {}, None)
         with patch('urllib.request.urlopen',
                           side_effect=[missing, Response(self.content)]) as request, \
              patch.object(packages.time, 'sleep') as sleep:
             packages.fetch_sources(self.item, self.cached, 'owner/repo')
-        self.assertEqual(request.call_count, 2)
+        self.assertEqual([c.args[0].full_url for c in request.call_args_list], [
+            self.item['url'],
+            'https://github.com/owner/repo/releases/download/staging/' + self.item['filename'],
+        ])
         sleep.assert_not_called()
         self.assertEqual(self.cached.read_bytes(), self.content)
 

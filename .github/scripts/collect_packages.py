@@ -46,9 +46,9 @@ def sources(item, repository):
     staging = f'https://github.com/{repository}/releases/download/staging/'
     mirror = staging + quote(item['filename'], safe='')
     original = item.get('url', '')
-    # Portal submissions already name the org-controlled, author-prefixed asset.
-    # Other submissions still prefer the org mirror over a contributor's release.
-    candidates = [original, mirror] if original.startswith(staging) else [mirror, original]
+    # The manifest points to the portal upload or the contributor's buffer.
+    # Only older submissions may have a second copy under the canonical name.
+    candidates = [original, mirror]
     return list(dict.fromkeys(url for url in candidates if url))
 
 
