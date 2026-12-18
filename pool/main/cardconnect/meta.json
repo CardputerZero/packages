@@ -1,0 +1,35 @@
+{
+  "title": "cardConnect",
+  "summary": "KDE Connect for CardputerZero: phone notifications, SMS, media and files",
+  "description": "cardConnect pairs your CardputerZero with the KDE Connect apps on Android, iOS, Linux, Windows and macOS over Wi-Fi. Phone notifications pop up on screen over whatever you are doing, and the full app (from the launcher or ctrl+alt+k) lets you read, reply to and dismiss them, read and send SMS, control music, type on the phone with the CardputerZero's keyboard, sync the clipboard and send files and links both ways. Your phone and computer see the CardputerZero's battery, and \"Find my device\" makes it beep loudly and flash until you press a key. Other CardputerZero apps can post notifications through it too (docs/notify-api.md). It runs as a small background service (one static Rust binary, a few MB of RAM). cardConnect is an independent implementation of the KDE Connect protocol, not made or endorsed by KDE.",
+  "categories": [
+    "System Tools",
+    "Radio & Comms"
+  ],
+  "license": "Apache-2.0",
+  "share_code": "KDEC",
+  "source_repo": "https://github.com/ice1man/cardconnect",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Ice Cube Labs",
+    "github": "ice1man"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
+  ],
+  "icon": "cardconnect_icon.png",
+  "published_at": "2026-12-18T16:44:56+00:00",
+  "updated_at": "2026-12-18T16:44:56+00:00"
+}

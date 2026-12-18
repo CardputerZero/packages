@@ -1,0 +1,11 @@
+{
+  "filename": "cardconnect_0.1.6-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/ice1man-65d8aa66-481e-4376-839d-6e595225caf5__cardconnect_0.1.6-1_arm64.deb",
+  "sha256": "83307ac1d42494108f9295d2e99cbf70a408c382ddc2f11887846105f3d26b95",
+  "size": 1275244,
+  "package": "cardconnect",
+  "version": "0.1.6-1",
+  "architecture": "arm64",
+  "uploaded_by": "ice1man",
+  "uploader_email": "ice1man@users.noreply.github.com"
+}
