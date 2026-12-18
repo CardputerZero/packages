@@ -1,0 +1,11 @@
+{
+  "filename": "zerosub_0.18.35-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/csaboka21-a85a3be5-25b1-48f2-a399-1b7df781fbb5__zerosub_0.18.35-rev1_arm64.deb",
+  "sha256": "0e92d269d68254fa9779b37438db5c6c5f8266b493d2acf7e77ada31f2a93bb8",
+  "size": 3317088,
+  "package": "zerosub",
+  "version": "0.18.35-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "csaboka21",
+  "uploader_email": "csaboka21@users.noreply.github.com"
+}
