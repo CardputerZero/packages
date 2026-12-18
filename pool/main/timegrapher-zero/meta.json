@@ -1,0 +1,30 @@
+{
+  "title": "Timegrapher",
+  "summary": "How fast or slow your mechanical watch runs, in seconds a day",
+  "categories": [
+    "Lifestyle"
+  ],
+  "screenshots": [
+    "screenshots/main.png"
+  ],
+  "description": "Hold a mechanical watch against the CardputerZero's microphone (or a contact mic on the headset jack). Timegrapher finds the beat rate on its own and shows the rate in seconds a day, the beat error in ms, and a scrolling trace of every tick and tock, as a bench timegrapher does. Calibrate the device's audio clock against network time for better accuracy. Audio is analysed on the device and never stored or sent anywhere.",
+  "license": "MIT",
+  "source_repo": "https://github.com/robmac21/timegrapher-zero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": true,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "TICK",
+  "author": {
+    "github": "robmac21",
+    "display_name": "robmac21"
+  },
+  "published_at": "2026-12-18T03:45:33+00:00",
+  "updated_at": "2026-12-18T03:45:33+00:00"
+}
