@@ -108,8 +108,12 @@ jobs:
           PR: ${{ steps.pr.outputs.number }}
           SHA: ${{ steps.pr.outputs.sha }}
         run: |
-          if gh pr merge "$PR" --squash --match-head-commit "$SHA" \
-               -R "${{ github.repository }}"; then
+          # workflow_run pins GITHUB_SHA to the trusted default branch. Never
+          # load the merge helper from the submission or its validation artifact.
+          script="$RUNNER_TEMP/merge_submission.py"
+          gh api -H 'Accept: application/vnd.github.raw+json' \
+            "repos/$GITHUB_REPOSITORY/contents/.github/scripts/merge_submission.py?ref=$GITHUB_SHA" > "$script"
+          if python3 "$script" "$PR" "$SHA" -R "$GITHUB_REPOSITORY"; then
             # A GITHUB_TOKEN push does not trigger the push-based update-index
             # workflow, so promotion and the APT index are kicked off explicitly.
             gh workflow run update-index.yml --ref main -R "${{ github.repository }}" \
