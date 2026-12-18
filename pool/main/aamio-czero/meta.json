@@ -1,0 +1,35 @@
+{
+  "title": "aamio",
+  "summary": "Message a friend, scan a contact or ask a question from your Cardputer Zero.",
+  "description": "Scan a QR code or exchange contacts by sound. Use Messages for a sealed chat, Ask AI to explain an error or History to check a Verifyum proof. Hold Tab on any screen for help.\r\n\r\nInternet access is needed for inbox messages, Ask AI, public invitations and online proof checks. The model operator can read your question. Publishing a Verifyum fingerprint requires your approval. Local history is on by default.\r\n\r\nFor short offline messages, use Earshot Link High with a nearby phone. Both devices need compatible speakers and microphones. Sound messages stay in this session. The phone page is at /usr/share/doc/aamio-czero/phone.html.\r\n\r\nLoRa chat and small files require a Cap LoRa-1262 on both devices. With a powered Cap you can review and send one GPS position. Bluetooth file transfer needs a separate aamio BT setup and a paired PC with a compatible modem.",
+  "categories": [
+    "Radio & Comms",
+    "AI"
+  ],
+  "license": "MIT",
+  "share_code": "AMIO",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": true,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": true
+  },
+  "author": {
+    "display_name": "AI SENSE AS",
+    "github": "aisenseapi"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "aamio-czero_icon.png",
+  "published_at": "2026-12-18T14:52:30+00:00",
+  "updated_at": "2026-12-18T14:52:30+00:00"
+}
