@@ -1,0 +1,11 @@
+{
+  "filename": "stickzero_0.2.2_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/TacoDelPaco-0809e82a-7ff7-463d-9e17-5a8d3ee81b22__stickzero_0.2.2_arm64.deb",
+  "sha256": "be059882c67a4e22a1bcc656ec7b87129d48aa3b18541e3b598f43445878e23d",
+  "size": 635514,
+  "package": "stickzero",
+  "version": "0.2.2",
+  "architecture": "arm64",
+  "uploaded_by": "TacoDelPaco",
+  "uploader_email": "gfg.hax@gmail.com"
+}
