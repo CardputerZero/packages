@@ -1,0 +1,11 @@
+{
+  "filename": "zeroutrun_0.1.0-rev9_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zeroutrun_0.1.0-rev9_arm64.deb",
+  "sha256": "4c318145a762b2374e864a4e3c386e36af4e71b86727cbeb950b7e8ebdf374c6",
+  "size": 991096,
+  "package": "zeroutrun",
+  "version": "0.1.0-rev9",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
