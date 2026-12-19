@@ -1,0 +1,11 @@
+{
+  "filename": "rf-heatmap_0.4.0-1_arm64.deb",
+  "url": "https://github.com/igenexxx/packages/releases/download/czdev-buffer/rf-heatmap_0.4.0-1_arm64.deb",
+  "sha256": "6c5ff8e449775d94a76506d026a6d3b2115a0a1543fa648bcc65b34ff71f5157",
+  "size": 2639874,
+  "package": "rf-heatmap",
+  "version": "0.4.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "igenexxx",
+  "uploader_email": "igenexxx@users.noreply.github.com"
+}
