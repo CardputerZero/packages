@@ -1,0 +1,43 @@
+{
+  "title": "PockEmul Zero",
+  "summary": "Pocket computer emulator: PC-G850V, PC-1500, PC-1600, PC-E500, X-07, PC-1211",
+  "categories": [
+    "Emulators"
+  ],
+  "screenshots": [
+    "screenshots/01_machine_list.png",
+    "screenshots/02_pc_g850v_fit_int_2x.png",
+    "screenshots/03_pce500_fit_int_1x.png",
+    "screenshots/04_pc1600_wide_int_2x.png"
+  ],
+  "description": "PockEmul Zero brings PockEmul's pocket-computer machine cores to M5Stack Cardputer Zero as a native aarch64 app: no Qt, no desktop, no network. It runs full-screen from APPLaunch on the 320x170 display and uses the built-in keyboard.\n\nMACHINES\n- SHARP PC-G850V (original port, with virtual CE-126P printer and CE-152 cassette)\n- SHARP PC-1500\n- CANON X-07\n- SHARP PC-1600\n- SHARP PC-E500 / E500S\n- SHARP PC-1211 (Tiny Basic interpreter; needs only the character ROM)\n- CASIO PB-1000: experimental preview only, its power-on screen is not yet usable\n\nROM FILES\nROM images are not bundled. Copy your own legally obtained ROM dumps into ~/.local/share/pockemul-zero/; the project README lists the exact file names for each machine. The MACHINE page in the app shows brand/CPU/status for every model, a detail page, a switch dialog, and a ROM guide when a needed file is missing.\n\nWHAT'S NEW IN V0.8.0\n- Pixel-exact 1:1 LCD rendering: every emulated LCD dot is drawn as a uniform integer block (nearest-neighbour replication only - no fractional stretch, no filtering, no stripes by default). Three viewport modes: FIT INT (default, largest integer scale inside the LCD bezel), WIDE INT (largest integer scale across the 320 px width) and 1:1 PX (one emulated dot = one physical pixel, centred).\n- Old configs are migrated once (cfgver=2) to the pixel-exact defaults.\n- New pixel-LCD 'PZ' app icon.\n\nCONTROLS\nCtrl+Enter opens the ROOT menu (MACHINE, THEME, DISPLAY, KEYMAP, SPEED, AUDIO, DEVICES, SYSTEM, ABOUT). Arrow keys move, Enter selects, Esc closes a menu page. In the emulator, Esc tap sends BREAK and holding Esc (~0.7 s) exits cleanly to APPLaunch. Ctrl+L opens the machine list, R resets, S takes a screenshot. Machine keys follow the original layout, e.g. PC-E500: Alt+Q BASIC, Alt+W PF1 (INITIALIZE), Alt+U PF2 (DO NOT INITIALIZE), Esc BREAK; full per-machine key maps are in the README.\n\nPERIPHERALS (PC-G850V)\nA virtual CE-126P printer (LPRINT, PAPER VIEW) and CE-152 cassette (16 kHz mono 8-bit WAV record/play) sit on the emulated 11-pin connector and are managed from the DEVICES menu page.\n\nPRIVACY\nNo network access, no telemetry; every store permission is off.",
+  "locales": {
+    "zh-CN": {
+      "title": "PockEmul Zero",
+      "summary": "多机型掌上电脑模拟器：PC-G850V / PC-1500 / PC-1600 / PC-E500 / PC-1211 / X-07，整数倍点对点 LCD 显示"
+    },
+    "ja": {
+      "title": "PockEmul Zero",
+      "summary": "ポケットコンピュータ・エミュレータ：PC-G850V / PC-1500 / PC-1600 / PC-E500 / PC-1211 / X-07、整数倍表示"
+    }
+  },
+  "license": "GPL-2.0-or-later",
+  "source_repo": "https://github.com/sipjjeo/cardputer-g850",
+  "icon": "pockemul-zero.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "PEMZ",
+  "author": {
+    "github": "sipjjeo",
+    "display_name": "sipjjeo"
+  },
+  "published_at": "2026-12-19T15:25:02+00:00",
+  "updated_at": "2026-12-19T15:25:02+00:00"
+}
