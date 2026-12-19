@@ -1,0 +1,36 @@
+{
+  "title": "FretForge",
+  "summary": "Flash and configure DIY Pico guitar controllers from Cardputer Zero",
+  "categories": [
+    "Hardware & IoT",
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/home.png",
+    "screenshots/flash.png",
+    "screenshots/inputs_map.png",
+    "screenshots/calibrate.png",
+    "screenshots/live.png",
+    "screenshots/presets_target.png"
+  ],
+  "description": "FretForge turns a blank Raspberry Pi Pico 2 into a ready DIY / Polybar-style guitar controller, right on the Cardputer Zero. Over the USB-A host port it flashes open-source YAGCC 0.58 firmware (Pico 2 or Pico 2 W) using PICOBOOT, checking the UF2 chip family first. The 6-step wizard then maps every fret, strum, Star and Plus by pressing each control, calibrates a GY-291 ADXL345 tilt sensor on I2C0 (GP0/GP1), sets LED colours and effects when a strip is fitted, picks the USB output mode and tests every input live with raw accelerometer values. One-tap presets cover target controllers (Clone Hero / YARG / Stage Tour on PC, Fortnite Festival keyboard, HID, PS3 Guitar Hero, Xbox 360, Auto), six light looks (Polybar Classic, Guitar Hero Classic, Rock Band, Neon, Stealth, Mono White) and two wiring profiles (DIY handwired GP6-GP14, Polybar USK). Settings covers debounce, strum guard, whammy, tilt, accelerometer filters, LED engine and boot modes; JSON backups save and restore a working setup. GPL-3.0. Preview release: UI, protocol, preset and firmware-pin paths are tested on the host; a real Pico 2 flash and guitar capture on the Cardputer Zero is the next milestone. Unofficial; not affiliated with M5Stack, Three Pieces Controllers (Polybar System) or the YAGCC author.",
+  "license": "GPL-3.0",
+  "source_repo": "https://github.com/NaustudentX18/fretforge",
+  "icon": "fretforge.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "FTRG",
+  "author": {
+    "github": "NaustudentX18",
+    "display_name": "forest"
+  },
+  "published_at": "2026-12-19T23:57:43+00:00",
+  "updated_at": "2026-12-19T23:57:43+00:00"
+}

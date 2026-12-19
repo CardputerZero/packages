@@ -1,0 +1,11 @@
+{
+  "filename": "fretforge_0.2.0-rev1_arm64.deb",
+  "url": "https://github.com/NaustudentX18/packages/releases/download/czdev-buffer/fretforge_0.2.0-rev1_arm64.deb",
+  "sha256": "cc5256448a10239838ab6c455fef76786464cf6d5043732dd3dce58e0a72246b",
+  "size": 1339092,
+  "package": "fretforge",
+  "version": "0.2.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "NaustudentX18",
+  "uploader_email": "NaustudentX18@users.noreply.github.com"
+}
