@@ -1,7 +1,7 @@
 {
   "title": "Vibe Remote",
   "summary": "Pocket AI voice remote, air mouse & wireless keyboard for macOS/Windows",
-  "description": "Turn your M5Stack CardputerZero into a pocket AI Vibe Coding remote controller for macOS and Windows. Features offline 0.3s SenseVoice speech-to-text (0 API cost), visual 1-8 macro keymap web console, 8 exclusive pixel cats, Bongo Cat wireless keyboard passthrough, vertical BMI270 gyro air mouse, live wireless mic, and one-key multi-device switching over LAN or Tailscale.",
+  "description": "Turn your M5Stack CardputerZero into a pocket AI Vibe Coding remote controller for macOS and Windows. Features offline 0.3s SenseVoice speech-to-text (0 API cost), Y/N one-key AI approval/rejection for IDE & CLI agents (Antigravity, Codex, Claude Code, Cursor), visual 1-8 macro keymap web console, 8 exclusive pixel cats, Bongo Cat wireless keyboard passthrough, vertical BMI270 gyro air mouse, live wireless mic, and one-key multi-device switching over LAN or Tailscale.",
   "categories": [
     "System Tools",
     "AI"
@@ -32,5 +32,5 @@
   ],
   "icon": "vibe-remote_icon.png",
   "published_at": "2026-12-16T13:28:49+00:00",
-  "updated_at": "2026-12-16T13:28:49+00:00"
+  "updated_at": "2026-12-19T06:46:06+00:00"
 }
