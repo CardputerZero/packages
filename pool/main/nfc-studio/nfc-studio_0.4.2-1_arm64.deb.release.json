@@ -1,0 +1,11 @@
+{
+  "filename": "nfc-studio_0.4.2-1_arm64.deb",
+  "url": "https://github.com/igenexxx/packages/releases/download/czdev-buffer/nfc-studio_0.4.2-1_arm64.deb",
+  "sha256": "df356f1952e555499eb2368fdf98276f3d1394549a58fc6938cb0213ea950dfe",
+  "size": 2532774,
+  "package": "nfc-studio",
+  "version": "0.4.2-1",
+  "architecture": "arm64",
+  "uploaded_by": "igenexxx",
+  "uploader_email": "igenexxx@users.noreply.github.com"
+}
