@@ -1,0 +1,11 @@
+{
+  "filename": "otrzero_1.1.2_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Coreymillia-35efab6b-f903-40d0-9868-9d2610a9b631__otrzero_1.1.2_arm64.deb",
+  "sha256": "14b25f10024889533c14486b8707d2056df6f2709cc4e8ad57573984cb84bc5f",
+  "size": 460452,
+  "package": "otrzero",
+  "version": "1.1.2",
+  "architecture": "arm64",
+  "uploaded_by": "Coreymillia",
+  "uploader_email": "coreymillia@gmail.com"
+}
