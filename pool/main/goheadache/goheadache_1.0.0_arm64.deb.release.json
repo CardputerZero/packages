@@ -1,0 +1,11 @@
+{
+  "filename": "goheadache_1.0.0_arm64.deb",
+  "url": "https://github.com/arsk-dev/packages/releases/download/czdev-buffer/goheadache_1.0.0_arm64.deb",
+  "sha256": "5bde112962aed3f000641a5a142ecdfb13387eebd3bad10a202e28c251bf88cf",
+  "size": 2296584,
+  "package": "goheadache",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "arsk-dev",
+  "uploader_email": "arsk-dev@users.noreply.github.com"
+}
