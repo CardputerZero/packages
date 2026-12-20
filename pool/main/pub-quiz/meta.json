@@ -1,0 +1,40 @@
+{
+  "title": "Pub Quiz",
+  "summary": "Pub quiz party: the CP0 is quizmaster, phones answer. Tunes, covers, flags",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/store-1-title.png",
+    "screenshots/store-2-lobby.png",
+    "screenshots/store-3-question.png",
+    "screenshots/store-4-cover.png",
+    "screenshots/store-5-answer.png",
+    "screenshots/store-6-podium.png"
+  ],
+  "description": "Pub Quiz turns the CardputerZero into the quizmaster of a proper pub quiz. Everyone answers on their own phone: scan the QR code and play in the browser, nothing to install, iPhone or Android.\n\nTHE QUIZ\n• Pick up to six rounds from 12 topics: General Knowledge, Music, Film & TV, Sport & Leisure, History, Geography, Science & Nature, Food & Drink, Arts & Literature, Society & Culture, Video Games and Animals\n• About 2,000 questions built in. Update questions adds more from free online sources and keeps them on the CP0, so a quiz needs no internet\n• Music rounds: name that tune and who's singing (clips play on the phones after a 3, 2, 1), name the year, which came out first, a pixelated album cover that sharpens as time runs out, which cover goes with a song, and which song is on an album\n• Flags of the world, true or false, and pick-all-that-apply questions\n\nTHE PARTY\n• Host on your Wi-Fi or on the CP0's own hotspot: no router or internet needed. Up to 16 teams\n• The CP0 runs the quiz, or hands the set-up to a quizmaster's phone that sees who's answered and runs the show\n• Fast fingers scoring (quicker answers and streaks score more) or plain pub rules, a point a question\n• Answers can be changed until time's up; a pint glass empties as the seconds count down\n• Stats after every question (who got it, who was fastest, who's on fire), round winners, a final podium and awards\n• The quizmaster can pause the quiz at any point\n• Late arrivals join in for the next quiz\n• A traditional pub look: chalkboard, oak panelling, brass and beer mats, with game-show sounds\n• HDMI out shows the whole quiz on a TV\n\nCONTROLS (CP0)\n• Lobby: Z / C round topic, N add a round, F / X questions, T time, S scoring, Q choose the quizmaster's phone, ENTER start\n• During the quiz: P pause, ENTER skip ahead, ESC twice end\n\nGETTING STARTED\n• Choose Host on this Wi-Fi or Host on CP0 hotspot, and let everyone scan the QR code\n• To host a hotspot on Gh0st OS, first turn Isolation off for Pub Quiz (Settings > Apps) and set the hotspot name and password once (Settings > Hotspot). On the standard system the app asks for the admin password instead\n\nQuestions: Open Trivia DB (CC BY-SA 4.0) and The Trivia API (CC BY-NC 4.0). Clips and covers: Deezer. Song years: MusicBrainz. Flags: flagcdn.",
+  "locales": {
+    "zh-CN": {
+      "title": "酒吧问答",
+      "summary": "酒吧问答派对：CP0 当主持人，手机来答题。猜歌、专辑封面、国旗"
+    }
+  },
+  "license": "MIT",
+  "icon": "pub-quiz_store.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "QUIZ",
+  "author": {
+    "github": "MrGJones",
+    "display_name": "Glenn Jones"
+  },
+  "published_at": "2026-12-20T10:18:11+00:00",
+  "updated_at": "2026-12-20T10:18:11+00:00"
+}
