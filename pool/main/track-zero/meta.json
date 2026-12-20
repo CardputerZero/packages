@@ -1,0 +1,41 @@
+{
+  "title": "Track Zero",
+  "summary": "GPS track recorder with route following, TracBack, altimeter and GPX export",
+  "categories": [
+    "Hardware & IoT",
+    "Lifestyle"
+  ],
+  "screenshots": [
+    "screenshots/01-map.png",
+    "screenshots/02-compass.png",
+    "screenshots/03-profile.png",
+    "screenshots/04-track-detail.png"
+  ],
+  "description": "Track Zero turns CardputerZero into a dedicated outdoor track recorder and trail navigator.\n\nCapabilities:\n- Sensor Fusion: LoRa Cap GNSS (/dev/ttyS0 NMEA), DoF10 SPA06-003 barometer (i2c-1 0x76), onboard BMI270 IMU, BMM150 or DoF10 BMM350 magnetometer, and BQ27220 battery gauge.\n- Live Map, Compass and Elevation Profile: breadcrumb map with waypoints, eTrex-style compass, trip computer, and Total Time / Stopped Time with automatic stop detection.\n- Route Following and TracBack: follow a recorded track or any GPX file synced into ~/Tracks/, retrace your path back to the start, and get warned when you go off route.\n- Simple Keys: live pages always use 4 Start/Pause, 5 Stop, 6 Mark, 7 Lock, 8 Menu; every other page uses 4 OK and 8 Back.\n- Barometric Altitude and QNH: manual QNH adjustment and one-key GPS altitude calibration.\n- Crash-Safe Recording and GPX 1.1 Export: JSONL logs in ~/.local/state/track-zero/tracks/ survive power loss; export standard GPX 1.1 to ~/Tracks/.\n- Pocket Lock, auto-lock, Tokyo Night dark theme and a high-contrast Sunlight theme, in Chinese or English.",
+  "locales": {
+    "zh-CN": {
+      "title": "Track Zero",
+      "summary": "GPS 轨迹记录与循迹导航：跟随路线、原路返航、气压高度、GPX 导出",
+      "description": "Track Zero 把 CardputerZero 变成专用的户外轨迹记录仪和循迹导航仪。\n\n主要能力：\n- 多传感器融合：LoRa Cap GNSS（/dev/ttyS0 NMEA）、DoF10 SPA06-003 气压计（i2c-1 0x76）、板载 BMI270 惯导、BMM150 / DoF10 BMM350 磁力计、BQ27220 电量计。\n- 实时地图、罗盘与海拔剖面：带航点的轨迹地图、eTrex 风格罗盘、行程数据，自动识别停留并分别统计总时间与停留时间。\n- 循迹与返航：跟随已记录的轨迹或同步到 ~/Tracks/ 的任意 GPX，沿原路返回起点，偏离路线时提醒。\n- 按键简单：实时页固定为 4 开始/暂停、5 结束、6 标记、7 锁屏、8 菜单；其他页面固定为 4 确定、8 返回。\n- 气压高度与 QNH：手动调节 QNH，一键 GPS 校高。\n- 掉电安全记录与 GPX 1.1 导出：JSONL 日志写入 ~/.local/state/track-zero/tracks/，断电不丢数据；导出标准 GPX 1.1 至 ~/Tracks/。\n- 口袋锁、自动锁屏、Tokyo Night 深色主题与高对比日光主题，中英双语。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/cdpath/track-zero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": true,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "TRK0",
+  "author": {
+    "github": "cdpath",
+    "display_name": "cdpath"
+  },
+  "published_at": "2026-12-20T01:57:34+00:00",
+  "updated_at": "2026-12-20T01:57:34+00:00"
+}

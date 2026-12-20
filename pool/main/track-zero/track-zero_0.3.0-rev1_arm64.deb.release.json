@@ -1,0 +1,11 @@
+{
+  "filename": "track-zero_0.3.0-rev1_arm64.deb",
+  "url": "https://github.com/cdpath/packages/releases/download/czdev-buffer/track-zero_0.3.0-rev1_arm64.deb",
+  "sha256": "a1c231045c58fa1ee5066d1f245ce796b7a486b8f157e9b295e4e6f6d0a8a7e0",
+  "size": 1326458,
+  "package": "track-zero",
+  "version": "0.3.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "cdpath",
+  "uploader_email": "cdpath@users.noreply.github.com"
+}
