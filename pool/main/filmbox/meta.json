@@ -6,14 +6,14 @@
     "Creative & Office"
   ],
   "screenshots": [
-    "screenshots/01-viewfinder.png",
-    "screenshots/02-ovf-fullscreen.png",
-    "screenshots/03-film-picker.png",
-    "screenshots/04-settings.png",
-    "screenshots/05-shortcuts.png",
-    "screenshots/06-wifi-qr.png"
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
   ],
-  "description": "FilmBox 1.0 turns your M5Stack Cardputer Zero into a fast, native C++20 pocket film camera with a steady 25 fps viewfinder and full-resolution 8 MP (3280x2464) film stills on the IMX219 sensor. Features 9 curated MIT-licensed 3D .cube film looks (plus wireless .cube LUT upload), native ISO 21496-1 + MPF Ultra HDR with real 2-frame -2 EV highlight bracketing for iPhone Photos (iOS 18+) and Android OLED displays, live O/P hardware EV dial (-2.0 to +2.0 EV), 6 hardware White Balance presets, R/B WB Shift recipe tuning, retro rangefinder Sub-LCD & seamless Full-Screen OVF views (T), <25 ms physical-modeled mechanical shutter and 35mm film-wind Foley audio, 35mm sprocket Quick Review, Quartz Date Stamp (I), hardware H.264+AAC mic video, timelapse MP4 export, fast native gallery (9), token-protected Wi-Fi QR transfer (W), and a built-in 22-key Shortcuts Guide (H). All 320x170 screenshots are rendered directly from the app's native UI engine. MIT licensed.",
+  "description": "FilmBox 1.0 turns your M5Stack Cardputer Zero into a fast, native C++20 pocket film camera with a steady 25 fps viewfinder and full-resolution 8 MP (3280x2464) film stills on the IMX219 sensor. Features 9 curated MIT-licensed 3D .cube film looks (plus wireless .cube LUT upload), native ISO 21496-1 + MPF Ultra HDR with real 2-frame -2 EV highlight bracketing for iPhone Photos (iOS 18+) and Android OLED displays, live O/P hardware EV dial (-2.0 to +2.0 EV), 6 hardware White Balance presets, R/B WB Shift recipe tuning, retro rangefinder Sub-LCD & seamless Full-Screen OVF views (T), <25 ms physical-modeled mechanical shutter and 35mm film-wind Foley audio, 35mm sprocket Quick Review, Quartz Date Stamp (I), hardware H.264+AAC mic video, timelapse MP4 export, fast native gallery (9), token-protected Wi-Fi QR transfer (W), and a built-in 22-key Shortcuts Guide (H), plus FilmBox LIVE: a token-scoped MJPEG viewfinder feed (W → L) for the standalone M5StickS3 waist-level viewfinder firmware (zero-PC X25519 Wi-Fi pairing, remote shutter, camera telemetry, multi-axis level). All 320x170 screenshots are rendered directly from the app's native UI engine. MIT licensed.",
   "locales": {
     "zh-CN": {
       "title": "FilmBox 胶片盒子",
@@ -23,15 +23,15 @@
   },
   "license": "MIT",
   "source_repo": "https://github.com/DD-HIBIKI/filmbox",
-  "icon": "icon-256.png",
+  "icon": "filmbox_icon.png",
   "permissions": {
-    "camera": true,
-    "microphone": true,
-    "imu": false,
-    "network": true,
     "additional_hardware": false,
     "background_service": false,
-    "external_display": false
+    "camera": true,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": true
   },
   "share_code": "CYBK",
   "author": {
@@ -39,5 +39,5 @@
     "display_name": "HIBIKI"
   },
   "published_at": "2026-11-25T04:50:20+00:00",
-  "updated_at": "2026-12-05T05:54:25+00:00"
+  "updated_at": "2026-12-20T09:17:45+00:00"
 }
