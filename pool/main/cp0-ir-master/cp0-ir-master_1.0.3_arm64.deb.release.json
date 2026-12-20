@@ -1,0 +1,11 @@
+{
+  "filename": "cp0-ir-master_1.0.3_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/wl4s5n-878540c7-99b5-48b7-aaf7-eaf57c666f4c__cp0-ir-master_1.0.3_arm64.deb",
+  "sha256": "f1ee394b35e4b744a21dab02daecf09e4c83aa832b5d95908bf70235221fa166",
+  "size": 156106,
+  "package": "cp0-ir-master",
+  "version": "1.0.3",
+  "architecture": "arm64",
+  "uploaded_by": "wl4s5n",
+  "uploader_email": "wl4s5n@users.noreply.github.com"
+}

@@ -7,11 +7,7 @@
   ],
   "screenshots": [
     "screenshots/screenshot-0.png",
-    "screenshots/screenshot-1.png",
-    "screenshots/screenshot-2.png",
-    "screenshots/screenshot-3.png",
-    "screenshots/screenshot-4.png",
-    "screenshots/screenshot-5.png"
+    "screenshots/screenshot-1.png"
   ],
   "description": "Control your TV, air conditioner, projector and other infrared appliances with the built-in IR hardware on CardputerZero. IR Master runs as a native 320×170 app.\r\n\r\nPair without the original remote by testing one command at a time. If several code sets match, switch candidates and confirm a working key before saving. With the original remote, you can identify a matching code set or learn the buttons directly.\r\n\r\nPress R on a standard online remote to record a replacement for one key, preview it or restore the original. On a learned remote, R resumes at the first missing key. You can also save a single button as a shortcut.\r\n\r\nIn 1.0.1, favorites keep a separate offline copy of the code set. More than 24 favorites are supported. AC commands go out in the order entered. The display reports transmission status. Check the appliance for its actual state.\r\n\r\nNetwork access is used for connectivity checks and third-party code lookups, including missing local data. Saved code sets and learned waveforms work offline. Code sets are fetched on demand and are not bundled. AC compatibility varies by model.\r\n\r\nBased on RealOuO/czirremote by @RealOuO (Apache-2.0).",
   "locales": {
@@ -39,5 +35,5 @@
     "display_name": "wl4s5n"
   },
   "published_at": "2026-12-05T16:07:25+00:00",
-  "updated_at": "2026-12-20T13:03:30+00:00"
+  "updated_at": "2026-12-20T13:16:16+00:00"
 }
