@@ -1,0 +1,11 @@
+{
+  "filename": "bonsaigt_0.3.0+m5stack1_arm64.deb",
+  "url": "https://github.com/sipjjeo/packages/releases/download/czdev-buffer/bonsaigt_0.3.0%2Bm5stack1_arm64.deb",
+  "sha256": "24a45fd1cf86986afa62c16f45ff14990f38b7c8dbdfb618bc75f9424c32b3c3",
+  "size": 7217084,
+  "package": "bonsaigt",
+  "version": "0.3.0+m5stack1",
+  "architecture": "arm64",
+  "uploaded_by": "sipjjeo",
+  "uploader_email": "sipjjeo@users.noreply.github.com"
+}
