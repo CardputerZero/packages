@@ -1,0 +1,11 @@
+{
+  "filename": "stm32-flasher_0.1.5-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/TheBeserkerBob-0185e1c5-0094-4ebd-926c-ec341059b629__stm32-flasher_0.1.5-rev1_arm64.deb",
+  "sha256": "c64f0f8805ed247ddebd3a85ef67266fe1bad8d816443d56ff2ba62605f60eb9",
+  "size": 2692358,
+  "package": "stm32-flasher",
+  "version": "0.1.5-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "TheBeserkerBob",
+  "uploader_email": "thebeserkerbob@users.noreply.github.com"
+}

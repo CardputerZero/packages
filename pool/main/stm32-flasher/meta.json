@@ -1,0 +1,33 @@
+{
+  "title": "STM32 Flasher",
+  "summary": "Flash your STM32 Devices straight form the Cardputer Zero!",
+  "description": "You can now Flash your STM32 devices on the go with the Cardputer Zero. Download the firmware on your SD card, place device in DFU mode, connect via USB and Flash!",
+  "categories": [
+    "System Tools",
+    "Hardware & IoT"
+  ],
+  "license": "MIT",
+  "share_code": "BSTM",
+  "source_repo": "https://github.com/TheBeserkerBob/CPZ-STM32-Flasher",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "BeserkerBob",
+    "github": "TheBeserkerBob"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "stm32-flasher_icon.png",
+  "published_at": "2026-12-20T15:37:34+00:00",
+  "updated_at": "2026-12-20T15:37:34+00:00"
+}
