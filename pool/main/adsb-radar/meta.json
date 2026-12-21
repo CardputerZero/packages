@@ -1,0 +1,35 @@
+{
+  "title": "ADS-B Radar",
+  "summary": "Live aircraft radar from an RTL-SDR dongle or a Beast feed, with plane details.",
+  "categories": [
+    "Radio & Comms",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/1-radar.png",
+    "screenshots/2-plane.png",
+    "screenshots/3-zoom.png",
+    "screenshots/4-settings.png",
+    "screenshots/5-about.png"
+  ],
+  "description": "ADS-B Radar tunes a USB RTL-SDR dongle to 1090 MHz, decodes the planes itself and draws them on a north-up radar over OpenStreetMap tiles, with the nearest aircraft listed beside it. No dongle? Point it at another receiver's Beast or raw feed (readsb, dump1090, another adsb-radar) under Settings. It can also share its own dongle as a Beast feed on port 30005 and raw on 30002.\n\nTab steps through the planes on the radar, closest first, and shows each one's registration, type and year from the tar1090 aircraft database, with live altitude, speed, vertical rate, track, squawk (emergencies in red) and distance. P shows a photo of the plane from planespotters.net. The database (about 9 MB) is downloaded on the first run.\n\nKeys: Tab and Shift+Tab for the next and previous plane, Backspace back to the list, F/X/Z/C as arrows to move the map, Enter to re-centre, + and - to zoom, G and Shift+G for gain, P for the photo, S for Settings, A for About, Q or Esc to quit.",
+  "license": "GPL-2.0-or-later",
+  "source_repo": "https://github.com/ak-rex/adsb-radar",
+  "icon": "adsb-radar.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ADSB",
+  "author": {
+    "github": "ak-rex",
+    "display_name": "AK-Rex"
+  },
+  "published_at": "2026-12-21T20:44:57+00:00",
+  "updated_at": "2026-12-21T20:44:57+00:00"
+}
