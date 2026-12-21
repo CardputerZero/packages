@@ -10,7 +10,7 @@
   "source_repo": "https://github.com/sanchitminda/sam-music-cardputerzero",
   "permissions": {
     "additional_hardware": false,
-    "background_service": false,
+    "background_service": true,
     "camera": false,
     "external_display": false,
     "imu": false,
@@ -28,5 +28,5 @@
   ],
   "icon": "sam-music_icon.png",
   "published_at": "2026-12-18T22:38:32+00:00",
-  "updated_at": "2026-12-21T12:17:49+00:00"
+  "updated_at": "2026-12-21T19:27:15+00:00"
 }
