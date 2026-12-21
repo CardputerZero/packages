@@ -1,0 +1,11 @@
+{
+  "filename": "syncthing-zero_0.1.0-rev3_arm64.deb",
+  "url": "https://github.com/cdpath/packages/releases/download/czdev-buffer/syncthing-zero_0.1.0-rev3_arm64.deb",
+  "sha256": "3fd77be4404da9aff34aada204b2453e5de015712f94813a76c7d43b01f74314",
+  "size": 1042112,
+  "package": "syncthing-zero",
+  "version": "0.1.0-rev3",
+  "architecture": "arm64",
+  "uploaded_by": "cdpath",
+  "uploader_email": "cdpath@users.noreply.github.com"
+}
