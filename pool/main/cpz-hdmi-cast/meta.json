@@ -1,0 +1,38 @@
+{
+  "title": "HDMI Cast",
+  "summary": "Mirror the built-in 320x170 LCD fullscreen to an external HDMI display",
+  "categories": [
+    "System Tools",
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/main.png"
+  ],
+  "description": "Mirrors the M5Stack CardputerZero built-in 320x170 LCD (/dev/fb_lcd) fullscreen to an external HDMI display or projector over Wayland (SDL2 OpenGL ES 2.0) while preserving the normal HDMI desktop environment. Toggle mirroring ON/OFF directly from APPLaunch using the built-in minimal TUI (Z/C or Arrow keys, Enter, Esc) without SSH or an external keyboard. Runs in an isolated transient systemd user service with frame-diff skipping (~1% idle CPU, up to 30 fps) and nearest-neighbor aspect-preserved scaling.",
+  "locales": {
+    "ja": {
+      "title": "HDMI Cast",
+      "summary": "内蔵 320x170 LCD を外部 HDMI ディスプレイへ全画面ミラーリング",
+      "description": "M5Stack CardputerZero の内蔵 LCD（320×170）の表示内容を、通常の Wayland デスクトップ環境を維持したまま外部 HDMI ディスプレイまたはプロジェクターへ全画面ミラーリング出力します。APPLaunch から HDMI Cast を開いて最小構成の TUI（Z/C または矢印キー、Enter、Esc）で ON/OFF を切り替えられ、SSH や外部キーボードは不要です。SDL2 OpenGL ES 2.0 によるハードウェア描画とフレーム差分スキップ（静止時 CPU 約 1%、上限 30 fps）、ニアレストネイバー拡大に対応しています。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/kanitawa/CpZ_HDMI_Cast",
+  "icon": "cpz_hdmi_cast_256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": true,
+    "external_display": true
+  },
+  "share_code": "HDMC",
+  "author": {
+    "github": "kanitawa",
+    "display_name": "kanitawa"
+  },
+  "published_at": "2026-12-21T01:34:59+00:00",
+  "updated_at": "2026-12-21T01:34:59+00:00"
+}

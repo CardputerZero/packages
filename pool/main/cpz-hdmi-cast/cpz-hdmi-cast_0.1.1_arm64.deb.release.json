@@ -1,0 +1,11 @@
+{
+  "filename": "cpz-hdmi-cast_0.1.1_arm64.deb",
+  "url": "https://github.com/kanitawa/packages/releases/download/czdev-buffer/cpz-hdmi-cast_0.1.1_arm64.deb",
+  "sha256": "a040c618af0dae4f3b7e18dc491250e049ee4d4535ce6c598b9518d902ba1e5f",
+  "size": 14820,
+  "package": "cpz-hdmi-cast",
+  "version": "0.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "kanitawa",
+  "uploader_email": "kanitawa@gmail.com"
+}
