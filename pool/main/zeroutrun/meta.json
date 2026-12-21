@@ -1,0 +1,49 @@
+{
+  "title": "ZerOutrun",
+  "summary": "Four circuits, hills, five rivals and music written on the device",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/title-en.png",
+    "screenshots/coast-hill-en.png",
+    "screenshots/harbor-en.png",
+    "screenshots/alpine-fr.png",
+    "screenshots/garage-en.png",
+    "screenshots/help-cars-en.png"
+  ],
+  "description": "An arcade race in the spirit of the great ones: three laps against five rivals on four circuits (the Sunset Coast with its hills, the Neon Harbor by night, the Alpine Pass in the snow, the Solar Orbit ring in space), with tunnels, viaducts, a boost gauge, a best time per circuit and six liveries.\n\nA port in Rust of Sunset Rush by gogoag (MIT), drawn by a software renderer: the road is real 3D, with no GPU. The music is written on the device by a small neural network (the one of ZeroAIComposer). The game can also be played on the external screen of the display kit, the built-in one then showing a map. Statically linked, no network.\n\nP gas, O brake, A/F steer, Space boost, Enter or Esc pause, C garage, M mute, R restart, E external screen, H help (a demo). French, English, Japanese and Chinese (F2).",
+  "locales": {
+    "fr": {
+      "title": "ZerOutrun",
+      "summary": "Quatre circuits, des collines, cinq rivaux et une musique écrite sur l'appareil"
+    },
+    "ja": {
+      "title": "ZerOutrun",
+      "summary": "4つのコース、起伏、5台のライバル、本体で生成される音楽"
+    },
+    "zh-CN": {
+      "title": "ZerOutrun",
+      "summary": "四条赛道、起伏路面、五名对手，音乐由设备现场生成"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/sukoshi1507/zeroutrun",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "ZOUT",
+  "author": {
+    "github": "sukoshi1507",
+    "display_name": "sukoshi1507"
+  },
+  "published_at": "2026-12-19T19:24:01+00:00",
+  "updated_at": "2026-12-19T19:24:01+00:00"
+}
