@@ -1,0 +1,11 @@
+{
+  "filename": "zerogps_0.6.1-rev1_arm64.deb",
+  "url": "https://github.com/baltamir1978/packages/releases/download/czdev-buffer/zerogps_0.6.1-rev1_arm64.deb",
+  "sha256": "c1b28f74b44e4f052d20b55b561214b8e623b25e14bf3f31491de015c556ca18",
+  "size": 9383168,
+  "package": "zerogps",
+  "version": "0.6.1-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "baltamir1978",
+  "uploader_email": "baltamir1978@users.noreply.github.com"
+}
