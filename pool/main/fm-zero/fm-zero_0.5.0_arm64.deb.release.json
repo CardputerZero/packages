@@ -1,0 +1,11 @@
+{
+  "filename": "fm-zero_0.5.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Santein-597e7c1d-2a9f-44ca-b7ea-fcc3a04a8c95__fm-zero_0.5.0_arm64.deb",
+  "sha256": "128972e540156e91c941ccf3cf84639e526226fea2189fa43d467955b2642d22",
+  "size": 756556,
+  "package": "fm-zero",
+  "version": "0.5.0",
+  "architecture": "arm64",
+  "uploaded_by": "Santein",
+  "uploader_email": "santein@users.noreply.github.com"
+}

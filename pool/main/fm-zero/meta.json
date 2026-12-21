@@ -1,7 +1,7 @@
 {
   "title": "FM-Zero",
-  "summary": "13 FM-1 synths on your keyboard: guitar, bagpipes, disco, robots, street band",
-  "description": "FM-Zero puts thirteen synthesizers in your pocket. They were written for the M-VAVE FM-1 (as fm1-dock modules) and run here natively, sounding exactly as they do on the FM-1, each with its own animated screen: an electric guitar with a pedalboard and an amp, Highland bagpipes, an Italodisco machine, space disco, City Pop FM piano, a horror-score night synth, a French-touch robot with a talk box, a Christmas orchestra, a 1970s tape-loop deck, a giant-robot synth that goes berserk, a Neapolitan street band that follows your tune, a small-town dream behind red curtains, and a fart synthesizer.\r\n\r\nEvery synth is a card: its own screen on the left, and on the right a stub with its pages and its four knobs, named. Play the notes on A to L (black keys on the row above), turn the knobs with 1 to 8, change sound with 9 and 0, open its pages with Z to M. SPACE, BACKSPACE, ENTER and TAB are the FM-1's PLAY, REC, SAVE and SEL: drums, hold, loops. FN + H draws the whole keyboard with what every key does. Hold ESC to go back to the deck and pick another. Each synth keeps your sounds and settings.\r\n\r\nFree software (GPL-3.0). Each synth uses 6 to 16% of one core.",
+  "summary": "14 FM-1 synths on your keyboard: guitar, organs, bagpipes, disco, street band",
+  "description": "FM-Zero puts fourteen synthesizers in your pocket. They were written for the M-VAVE FM-1 (as fm1-dock modules) and run here natively, sounding exactly as they do on the FM-1, each with its own animated screen: an electric guitar with a pedalboard and an amp, Highland bagpipes, an Italodisco machine, space disco, City Pop FM piano, a horror-score night synth, a French-touch robot with a talk box, a Christmas orchestra, a 1970s tape-loop deck, a giant-robot synth that goes berserk, a Neapolitan street band that follows your tune, a small-town dream behind red curtains, ten organs each transplanted into an organ of the body, and a fart synthesizer.\r\n\r\nEvery synth is a card: its own screen on the left, and on the right a stub with its pages and its four knobs, named. Play the notes on A to L (black keys on the row above), turn the knobs with 1 to 8, change sound with 9 and 0, open its pages with Z to M. SPACE, BACKSPACE, ENTER and TAB are the FM-1's PLAY, REC, SAVE and SEL: drums, hold, loops. FN + H draws the whole keyboard with what every key does. Hold ESC to go back to the deck and pick another. Each synth keeps your sounds and settings.\r\n\r\nFree software (GPL-3.0). Each synth uses 6 to 16% of one core.",
   "categories": [
     "Creative & Office",
     "Media"
@@ -32,5 +32,5 @@
   ],
   "icon": "fm-zero_icon.png",
   "published_at": "2026-12-14T10:05:31+00:00",
-  "updated_at": "2026-12-21T06:22:09+00:00"
+  "updated_at": "2026-12-21T21:26:59+00:00"
 }
