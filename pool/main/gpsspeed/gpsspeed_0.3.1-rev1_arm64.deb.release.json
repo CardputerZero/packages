@@ -1,0 +1,11 @@
+{
+  "filename": "gpsspeed_0.3.1-rev1_arm64.deb",
+  "url": "https://github.com/poppnn/packages/releases/download/czdev-buffer/gpsspeed_0.3.1-rev1_arm64.deb",
+  "sha256": "f2273f23f7243aa71dd810616839f70a366faa2b9b0d876f3ab3b62ac2077722",
+  "size": 1965356,
+  "package": "gpsspeed",
+  "version": "0.3.1-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "poppnn",
+  "uploader_email": "poppnn@users.noreply.github.com"
+}

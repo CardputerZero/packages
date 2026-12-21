@@ -1,0 +1,30 @@
+{
+  "title": "GPS Speed",
+  "summary": "Shows your speed in km/h, max and average, using the Cap LoRa-1262 GPS",
+  "categories": [
+    "Hardware & IoT",
+    "Lifestyle"
+  ],
+  "screenshots": [
+    "screenshots/main.png"
+  ],
+  "description": "Full-screen speedometer: reads the Cap LoRa-1262 GNSS (/dev/ttyS0, NMEA RMC/GGA) and shows current speed in km/h, trip max and moving average, plus the number of satellites used. Key 8 resets max and average.",
+  "license": "MIT",
+  "icon": "gps_speed.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "GPSV",
+  "author": {
+    "github": "poppnn",
+    "display_name": "poppnn"
+  },
+  "published_at": "2026-12-21T21:16:28+00:00",
+  "updated_at": "2026-12-21T21:16:28+00:00"
+}
