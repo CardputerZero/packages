@@ -1,0 +1,11 @@
+{
+  "filename": "sam-music_0.1.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/sanchitminda-44c16323-a871-406a-a6f7-45c42b4ad463__sam-music_0.1.0-1_arm64.deb",
+  "sha256": "9a90bfe967a13041e811239d30b8e97c6e5190b72699e1ecd5c724543085b1b7",
+  "size": 4290220,
+  "package": "sam-music",
+  "version": "0.1.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "sanchitminda",
+  "uploader_email": "sanchitminda@users.noreply.github.com"
+}
