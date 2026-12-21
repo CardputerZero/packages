@@ -1,0 +1,11 @@
+{
+  "filename": "zero-joystick_0.23.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/cardputers-8a19f2fb-467e-45d1-90ac-13d21540fd01__zero-joystick_0.23.0_arm64.deb",
+  "sha256": "ec3bf046c49207b55a51841a7f4ceaaaf008539dc4ac51cc6a08ae85f84359af",
+  "size": 41308,
+  "package": "zero-joystick",
+  "version": "0.23.0",
+  "architecture": "arm64",
+  "uploaded_by": "cardputers",
+  "uploader_email": "cardputers@users.noreply.github.com"
+}
