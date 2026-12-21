@@ -1,0 +1,35 @@
+{
+  "title": "Bench Zero",
+  "summary": "Offline board guide, firmware catalog, serial, GPS and optional USB flashing",
+  "description": "Bench Zero turns the Linux-based M5Stack CardputerZero into a pocket electronics workbench. Search an offline board guide for pin tables, connector notes, power information and source links. Save favorite boards and field notes for use at the bench.\r\n\r\nBrowse the ESP Terminator firmware catalog by project, board, chip or version. Inspect release details and cache supported images. With the optional USB helper, you can probe and flash a matching external ESP board with post-write verification. A full flash erases that board, so back it up first.\r\n\r\nBench Zero also includes a USB serial console, GPS status and USB diagnostics, plus calculators for Ohm’s law, LED resistors, voltage dividers and resistor color bands. The guide, notes and calculators work offline; catalog updates and firmware downloads require internet access.",
+  "categories": [
+    "Development",
+    "Hardware & IoT"
+  ],
+  "license": "MIT",
+  "share_code": "BNZR",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "dag nazty",
+    "github": "dagnazty"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "bench-zero_icon.png",
+  "published_at": "2026-12-18T11:56:30+00:00",
+  "updated_at": "2026-12-18T11:56:30+00:00"
+}
