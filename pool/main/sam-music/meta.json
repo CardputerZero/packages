@@ -24,9 +24,11 @@
   "screenshots": [
     "screenshots/screenshot-0.png",
     "screenshots/screenshot-1.png",
-    "screenshots/screenshot-2.png"
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
   ],
   "icon": "sam-music_icon.png",
   "published_at": "2026-12-18T22:38:32+00:00",
-  "updated_at": "2026-12-21T19:27:15+00:00"
+  "updated_at": "2026-12-21T20:29:10+00:00"
 }
