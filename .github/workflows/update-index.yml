@@ -49,6 +49,8 @@ env:
 
 jobs:
   build-and-deploy:
+    # Serialize both writers of cn/registry.json without adding stats runs to the Pages queue.
+    concurrency: cn-registry-writer
     runs-on: ubuntu-latest
     # Re-runs share a run ID. Give each build its own artifacts and pass
     # the producer's plan name through even if only the cleanup job retries.

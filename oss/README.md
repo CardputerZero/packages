@@ -43,6 +43,22 @@ canonical registry stops the CN sync before publishing any new catalog.
 When running the sync script directly for CN, set `OSS_CANONICAL_REGISTRY` to
 the verified canonical registry file corresponding to the local package index.
 
+## Install statistics
+
+With `PACKAGES_OSS_SYNC_ENABLED=true`, **Sync CN Install Stats** checks the
+worldwide registry hourly at minute 43 and can also be run manually on main.
+The normal package deployment still includes the latest available statistics.
+The two jobs share a writer lock, while their pending workflow runs use separate
+queues so a statistics refresh cannot displace a pending package deployment.
+
+The hourly job reads the published CN object directly from OSS. It copies
+only a newer `install_stats` snapshot and per-package `install_count` values
+for apps already listed in CN. It verifies the uploaded object by reading it
+back. It never synchronizes the pool or changes URLs, listings or release dates.
+If the catalogs have different generation times or a CN package has a missing
+or mismatched binary, resolve the full deployment first and rerun the job.
+No statistics service token is needed in this repository.
+
 ## Incremental Uploads
 
 Each file is compared with the destination object's CRC64-ECMA checksum using
