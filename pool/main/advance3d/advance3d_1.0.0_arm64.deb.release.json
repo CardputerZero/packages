@@ -1,0 +1,11 @@
+{
+  "filename": "advance3d_1.0.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/bomberman30-c3ff6b53-a540-47b0-94b1-92abe214a254__advance3d_1.0.0_arm64.deb",
+  "sha256": "43d8b8255114e6e79c31ee362829aa3e380ed0cc3026a0d3f059b2ab700c40f6",
+  "size": 6881492,
+  "package": "advance3d",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "bomberman30",
+  "uploader_email": "bomberman30@users.noreply.github.com"
+}
