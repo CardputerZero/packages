@@ -1,0 +1,34 @@
+{
+  "title": "FieldMesh",
+  "summary": "MeshCore chat via openHop. Needs a LoRa radio. Tested on Gh0st OS.",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/chat.png",
+    "screenshots/channels.png",
+    "screenshots/share-key.png",
+    "screenshots/nodes.png",
+    "screenshots/menu.png",
+    "screenshots/first-start.png"
+  ],
+  "description": "A screen and keyboard for MeshCore chat. NEEDS OPENHOP, installed separately on the same CardputerZero (github.com/openhop-dev/openhop_repeater), with a LoRa radio and a companion set up. The first start looks for openHop and says what is missing.\n\nTested on one CardputerZero running Gh0st OS, with 2-byte path hashes. Not yet tested on M5Stack's own system, so it may or may not work there.\n\n- Channels with saved history. Add #hashtag or private channels, and share a key as a QR code.\n- Shows how many repeaters were heard passing your message on.\n- Node list, quick replies and themes.\n- Add a channel or contact by meshcore:// link from a computer's browser.\n- Switch openHop between Repeater and Companion, or hand it to your phone and take it back.\n- Room servers are EXPERIMENTAL: not yet tested with a real room.\n\nEnter in a chat transmits your message, and logging in to a room transmits too. openHop also transmits by itself. No direct messages yet. The guide is on the device: /usr/share/APPLaunch/apps/fieldmesh/GUIDE.md\n\nNot affiliated with MeshCore, openHop or M5Stack.",
+  "license": "MIT",
+  "icon": "icon_256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "FMSH",
+  "author": {
+    "display_name": "TheBeardedHamm",
+    "github": "hammwl55-creator"
+  },
+  "published_at": "2026-12-20T03:15:22+00:00",
+  "updated_at": "2026-12-20T03:15:22+00:00"
+}
