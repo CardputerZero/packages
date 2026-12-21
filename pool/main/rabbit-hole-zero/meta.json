@@ -10,12 +10,12 @@
   "share_code": "RHZ0",
   "permissions": {
     "additional_hardware": false,
-    "background_service": false,
+    "background_service": true,
     "camera": false,
-    "external_display": false,
+    "external_display": true,
     "imu": false,
     "microphone": false,
-    "network": false
+    "network": true
   },
   "author": {
     "display_name": "Bear Down A Rabbit Hole",
@@ -26,5 +26,5 @@
   ],
   "icon": "rabbit-hole-zero_icon.png",
   "published_at": "2026-12-18T22:58:02+00:00",
-  "updated_at": "2026-12-18T22:58:02+00:00"
+  "updated_at": "2026-12-21T20:12:32+00:00"
 }
