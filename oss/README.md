@@ -45,15 +45,24 @@ the verified canonical registry file corresponding to the local package index.
 
 ## Install statistics
 
-With `PACKAGES_OSS_SYNC_ENABLED=true`, **Sync CN Install Stats** checks the
-worldwide registry every 12 hours at 06:13 and 18:13 UTC (14:13 and 02:13
-Beijing time). The offset allows for delays in the worldwide refresh.
-The workflow can also be run manually on main.
+After each successful **Refresh Install Stats** run on main in
+`CardputerZero/cardputerzero.github.io`, the publisher dispatches **Sync CN
+Install Stats** on main here. This workflow has no separate schedule. It
+requires `PACKAGES_OSS_SYNC_ENABLED=true` and can also be run manually to
+recover a missed delivery.
+
+Enable the receiver on main first. In the publisher repository, configure
+the Actions secret `PACKAGES_ACTIONS_TOKEN` with a fine-grained token scoped
+to `CardputerZero/packages` and the Actions read and write permission.
+Keep OSS credentials in this repository. A dispatch carries only the branch
+name. The receiver reads the latest committed worldwide registry at execution
+time, so a delayed delivery cannot replay an old snapshot.
+
 The normal package deployment still includes the latest available statistics.
 The two jobs share a writer lock, while their pending workflow runs use separate
 queues so a statistics refresh cannot displace a pending package deployment.
 
-The scheduled job reads the published CN object directly from OSS. It copies
+The stats job reads the published CN object directly from OSS. It copies
 only a newer `install_stats` snapshot and per-package `install_count` values
 for apps already listed in CN. It verifies the uploaded object by reading it
 back. It never synchronizes the pool or changes URLs, listings or release dates.
