@@ -1,0 +1,50 @@
+{
+  "title": "Cam Studio",
+  "summary": "Flicker FFT, Optical Tachometer, IR Vision, Color/CCT & QR X-Ray Lab",
+  "categories": [
+    "Media",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/home_flicker.png",
+    "screenshots/flicker_fft.png",
+    "screenshots/tachometer.png",
+    "screenshots/ir_vision.png",
+    "screenshots/color_cct.png",
+    "screenshots/qr_xray.png"
+  ],
+  "description": "Cam Studio is a non-root optical engineering, photometry, and vision lab for CardputerZero: high-speed rolling-shutter LED/PWM flicker FFT and IEEE 1789 eye-strain grading (A-F), non-contact blade-calibrated optical RPM Tachometer, near-IR hidden-emitter Vision with thermal/magenta/mono LUTs, white-tared Correlated Color Temperature (CCT/Hex/Lux) meter, PCB/SMD digital Macro Loupe (1x-8x with Sobel edge filter), privacy-first secret-redacted QR/Barcode Code X-Ray, persistent light/swatch/white-tare baselines, 3 embedded Pure-Go INT8 neural models (Domains 36-38, 0 allocs), sandboxed .camjson/PNG/CSV exports, and an opt-in stdio MCP server.",
+  "locales": {
+    "en": {
+      "title": "Cam Studio",
+      "summary": "Flicker FFT, Optical Tachometer, IR Vision, Color/CCT & QR X-Ray Lab"
+    },
+    "ru": {
+      "title": "Cam Studio",
+      "summary": "FFT мерцания LED, тахометр, ИК-зрение, цвет/CCT, макро-лупа и QR-рентген"
+    },
+    "zh-CN": {
+      "title": "Cam Studio",
+      "summary": "卷帘快门频闪 FFT、光学转速计、红外视觉、色温计、微距放大镜与隐私二维码透视"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/igenexxx/cam-studio",
+  "icon": "cam-studio-icon.png",
+  "permissions": {
+    "camera": true,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "CS42",
+  "author": {
+    "display_name": "Zhenya",
+    "github": "igenexxx"
+  },
+  "published_at": "2026-12-19T17:28:00+00:00",
+  "updated_at": "2026-12-19T17:28:00+00:00"
+}

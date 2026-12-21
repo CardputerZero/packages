@@ -1,0 +1,11 @@
+{
+  "filename": "cam-studio_0.1.0-1_arm64.deb",
+  "url": "https://github.com/igenexxx/packages/releases/download/czdev-buffer/cam-studio_0.1.0-1_arm64.deb",
+  "sha256": "9b788230b1a4307032f1c0a3af02c60299b75f3691af3761ec2824cc5a117516",
+  "size": 1538932,
+  "package": "cam-studio",
+  "version": "0.1.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "igenexxx",
+  "uploader_email": "igenexxx@users.noreply.github.com"
+}
