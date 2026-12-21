@@ -1,0 +1,11 @@
+{
+  "filename": "zerobeat_0.4.0_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/oemspace-877e146c-2f56-47f2-9aa4-3bd9bccfc15d__zerobeat_0.4.0_all.deb",
+  "sha256": "6a0d4c81741e6a8d48d929ad722ac8969d3ff8a44ec3b5b262a9141c479ced48",
+  "size": 279756,
+  "package": "zerobeat",
+  "version": "0.4.0",
+  "architecture": "all",
+  "uploaded_by": "oemspace",
+  "uploader_email": "oemspace@users.noreply.github.com"
+}
