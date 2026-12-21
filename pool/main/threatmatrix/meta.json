@@ -1,0 +1,34 @@
+{
+  "title": "Threat Matrix",
+  "summary": "Portable Wi-Fi, Bluetooth and RF security auditing for Cardputer Zero",
+  "categories": [
+    "Security",
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/device-root.png",
+    "screenshots/device-wifi-scan.png",
+    "screenshots/device-ble-scan.png",
+    "screenshots/device-radio-test.png"
+  ],
+  "description": "Threat Matrix is a keyboard-driven security audit toolkit for M5Stack Cardputer Zero (320x170 LVGL GUI). Build 0.2.0 includes: English/Japanese/Simplified Chinese UI with system-language detection and live switching; 60+ catalog tools spanning Wi-Fi passive recon (AP scan with evil-twin detection, monitor capture, probe sniffer, packet monitor, WiFi Guardian v2 deauth/disassoc flood alerts with toast + webhook), active Wi-Fi (injection self-test, deauth/beacon/auth floods, WPS PIN, handshake capture + crack, Evil Portal, rogue AP, all hardware-gated and per-session authorized), wardriving with GPS CSV/WiGLE/GPX, BLE scanning with AD-structure decode and tracker flags, BLE GATT enumerate/read/write/notify and active beacon/spam/replay suite, nmap host and structured XML/JSON scans, PCAP presets/summaries, Kismet, SSDP/LLMNR/default-credential checks, LAN guard ARP baseline alerts, Signal Matrix live plots with full-screen focus and axis labels, I2C/SPI/GPIO/serial/IR/GPS/LoRa/BadUSB tools, Radio Test capability matrix, staged update installer, engagement reports (Markdown/HTML/JSON) with hashed loot ZIP, loot manager, user payload manifests with script editor, scheduled payloads and webhook automation, authenticated off-by-default WebUI with virtual keypad and live screen, and F12 screenshot export. Modules whose radio, hardware or tool is missing show honest unavailable states instead of fake results. Use only on networks and systems you own or are authorized to test.",
+  "license": "MIT",
+  "source_repo": "https://github.com/NaustudentX18/threatmatrix",
+  "icon": "threatmatrix.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "TRMX",
+  "author": {
+    "github": "NaustudentX18",
+    "display_name": "NaustudentX18"
+  },
+  "published_at": "2026-12-21T12:30:33+00:00",
+  "updated_at": "2026-12-21T12:30:33+00:00"
+}

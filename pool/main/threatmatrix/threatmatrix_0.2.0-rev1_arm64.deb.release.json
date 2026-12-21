@@ -1,0 +1,11 @@
+{
+  "filename": "threatmatrix_0.2.0-rev1_arm64.deb",
+  "url": "https://github.com/NaustudentX18/packages/releases/download/czdev-buffer/threatmatrix_0.2.0-rev1_arm64.deb",
+  "sha256": "14df0216124aba34bf33fa721ab51ddc8495221d0dc0376d9c3c4b70bed40945",
+  "size": 2601508,
+  "package": "threatmatrix",
+  "version": "0.2.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "NaustudentX18",
+  "uploader_email": "NaustudentX18@users.noreply.github.com"
+}
