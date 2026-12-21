@@ -66,6 +66,7 @@ class ObjectHandler(BaseHTTPRequestHandler):
         body = self.server.objects[key]
         self.send_response(200)
         self.send_header("Content-Length", str(len(body)))
+        self.send_header("Last-Modified", "Thu, 01 Jan 2026 00:00:00 GMT")
         self.send_header("ETag", '"' + hashlib.md5(body).hexdigest().upper() + '"')
         if key not in self.server.without_crc:
             self.send_header("x-oss-hash-crc64ecma", str(crc64(body)))
