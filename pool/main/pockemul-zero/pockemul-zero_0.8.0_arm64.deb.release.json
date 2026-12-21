@@ -1,0 +1,11 @@
+{
+  "filename": "pockemul-zero_0.8.0_arm64.deb",
+  "url": "https://github.com/sipjjeo/packages/releases/download/czdev-buffer/pockemul-zero_0.8.0_arm64.deb",
+  "sha256": "20a43751f7a4434708616fe4583030c6312bdca2db6d6e1af863906d06584ea6",
+  "size": 1195220,
+  "package": "pockemul-zero",
+  "version": "0.8.0",
+  "architecture": "arm64",
+  "uploaded_by": "sipjjeo",
+  "uploader_email": "sipjjeo@users.noreply.github.com"
+}
