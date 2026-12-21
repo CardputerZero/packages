@@ -1,0 +1,44 @@
+name: Sync CN Install Stats
+
+on:
+  # Dispatched by Refresh Install Stats in CardputerZero/cardputerzero.github.io.
+  # Manual runs from main can also repair a missed delivery.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Keep pending stats runs separate from pending package deployments.
+concurrency: cn-install-stats
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main' && vars.PACKAGES_OSS_SYNC_ENABLED == 'true'
+    concurrency: cn-registry-writer
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: oss
+          persist-credentials: false
+
+      - name: Read the latest committed worldwide registry
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api 'repos/CardputerZero/cardputerzero.github.io/contents/generated/registry.json?ref=main' \
+            -H 'Accept: application/vnd.github.raw+json' > "$RUNNER_TEMP/worldwide.json"
+
+      - uses: manyuanrong/setup-ossutil@v3.0
+        with:
+          endpoint: ${{ vars.PACKAGES_OSS_ENDPOINT || 'oss-cn-shenzhen.aliyuncs.com' }}
+          access-key-id: ${{ secrets.OSS_ACCESS_KEY_ID }}
+          access-key-secret: ${{ secrets.OSS_ACCESS_KEY_SECRET }}
+
+      - name: Update only the statistics in the existing CN registry
+        env:
+          OSS_BUCKET: ${{ vars.PACKAGES_OSS_BUCKET || 'cardputer-zero-repo' }}
+          OSS_PREFIX: ${{ vars.PACKAGES_OSS_PREFIX || 'packages' }}
+        run: python3 oss/sync_install_stats.py "$RUNNER_TEMP/worldwide.json"

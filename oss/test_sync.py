@@ -66,6 +66,7 @@ class ObjectHandler(BaseHTTPRequestHandler):
         body = self.server.objects[key]
         self.send_response(200)
         self.send_header("Content-Length", str(len(body)))
+        self.send_header("Last-Modified", "Thu, 01 Jan 2026 00:00:00 GMT")
         self.send_header("ETag", '"' + hashlib.md5(body).hexdigest().upper() + '"')
         if key not in self.server.without_crc:
             self.send_header("x-oss-hash-crc64ecma", str(crc64(body)))
@@ -107,6 +108,10 @@ class ObjectHandler(BaseHTTPRequestHandler):
             self.send_response(200)
             self.send_header("Content-Length", str(len(body)))
             self.end_headers()
+            self.wfile.write(body)
+        elif not urlsplit(self.path).query:
+            body = self.server.objects[key]
+            self.head_object()
             self.wfile.write(body)
         else:
             self.error(400, "InvalidArgument")
@@ -233,6 +238,24 @@ class SyncTests(unittest.TestCase):
         else:
             self.assertNotEqual(result.returncode, 0, result.stdout)
         return result
+
+    def test_stats_only_sync_downloads_updates_and_verifies_one_object(self):
+        key = "packages/cn/registry.json"
+        cn = {"schema_version": 2, "registry_id": "cardputerzero-appstore-cn", "region": "CN",
+              "generated_at": "2026-12-21T12:00:00Z", "apps": []}
+        self.server.objects[key] = json.dumps(cn).encode()
+        stats = {"schema_version": 1, "scope": "since_rollout", "as_of": "2026-12-21T13:00:00Z"}
+        world = dict(cn, registry_id="cardputerzero-appstore", install_stats=stats)
+        world.pop("region")
+        path = self.root / "worldwide.json"
+        path.write_text(json.dumps(world))
+        for _ in range(2):
+            result = subprocess.run(
+                ["python3", str(SCRIPT.with_name("sync_install_stats.py").resolve()), str(path)],
+                cwd=self.root, env=self.env, capture_output=True, text=True, timeout=30)
+            self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(self.server.uploads, [key])
+        self.assertEqual(json.loads(self.server.objects[key]), dict(cn, install_stats=stats))
 
     def test_parallel_checks_respect_worker_limit_and_publish_metadata_last(self):
         for i in range(8):
