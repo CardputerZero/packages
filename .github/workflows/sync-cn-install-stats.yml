@@ -2,7 +2,8 @@ name: Sync CN Install Stats
 
 on:
   schedule:
-    - cron: '43 * * * *'
+    # 02:13 and 14:13 Beijing time. Allow for delayed worldwide refreshes.
+    - cron: '13 6,18 * * *'
   workflow_dispatch:
 
 permissions:

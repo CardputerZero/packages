@@ -46,12 +46,14 @@ the verified canonical registry file corresponding to the local package index.
 ## Install statistics
 
 With `PACKAGES_OSS_SYNC_ENABLED=true`, **Sync CN Install Stats** checks the
-worldwide registry hourly at minute 43 and can also be run manually on main.
+worldwide registry every 12 hours at 06:13 and 18:13 UTC (14:13 and 02:13
+Beijing time). The offset allows for delays in the worldwide refresh.
+The workflow can also be run manually on main.
 The normal package deployment still includes the latest available statistics.
 The two jobs share a writer lock, while their pending workflow runs use separate
 queues so a statistics refresh cannot displace a pending package deployment.
 
-The hourly job reads the published CN object directly from OSS. It copies
+The scheduled job reads the published CN object directly from OSS. It copies
 only a newer `install_stats` snapshot and per-package `install_count` values
 for apps already listed in CN. It verifies the uploaded object by reading it
 back. It never synchronizes the pool or changes URLs, listings or release dates.
