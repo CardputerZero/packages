@@ -1,0 +1,11 @@
+{
+  "filename": "ir-studio_0.3.10-1_arm64.deb",
+  "url": "https://github.com/igenexxx/packages/releases/download/czdev-buffer/ir-studio_0.3.10-1_arm64.deb",
+  "sha256": "7ad3a2c0038047c59dfd9532dd64acb24fe9700a6f3ba5bf38f258283d52bfa7",
+  "size": 2576354,
+  "package": "ir-studio",
+  "version": "0.3.10-1",
+  "architecture": "arm64",
+  "uploaded_by": "igenexxx",
+  "uploader_email": "igenexxx@users.noreply.github.com"
+}
