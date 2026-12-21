@@ -1,0 +1,11 @@
+{
+  "filename": "audio-studio_0.2.1-1_arm64.deb",
+  "url": "https://github.com/igenexxx/packages/releases/download/czdev-buffer/audio-studio_0.2.1-1_arm64.deb",
+  "sha256": "084fe8e29ca1e419b3978e4503606fee8c8898e37ae3cf90d0010f061d4b4ac9",
+  "size": 1494816,
+  "package": "audio-studio",
+  "version": "0.2.1-1",
+  "architecture": "arm64",
+  "uploaded_by": "igenexxx",
+  "uploader_email": "igenexxx@users.noreply.github.com"
+}
