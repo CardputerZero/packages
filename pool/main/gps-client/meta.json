@@ -1,0 +1,36 @@
+{
+  "title": "GPS Client",
+  "summary": "GPS and GNSS monitor: fix, sky view, signals, map with trail, GPX recording.",
+  "categories": [
+    "Hardware & IoT",
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/1-map.png",
+    "screenshots/2-fix.png",
+    "screenshots/3-fix-more.png",
+    "screenshots/4-sky.png",
+    "screenshots/5-signal.png",
+    "screenshots/6-log.png"
+  ],
+  "description": "GPS Client shows everything your GPS receiver knows. It works with the LoRa-1262/GPS Cap and switches the Cap's 5 V on while it runs and back off when you quit. It also finds USB GPS dongles by itself, or reads from gpsd.\n\nFIX: position in decimal and degrees-minutes-seconds, altitude, speed, course, satellites, DOP, accuracy, UTC, clock offset, Maidenhead locator, antenna state and track distance.\nSKY: where every satellite is, coloured by system (GPS, GLONASS, Galileo, BeiDou, QZSS, NavIC, SBAS).\nSIGNAL: signal level of each satellite.\nMAP: OpenStreetMap tiles with your trail. Tiles are kept for offline use.\nLOG: the raw NMEA as it comes in.\n\nPress R to record a GPX track and the raw NMEA to ~/gps-tracks.\n\nKeys: 1-5 or Tab for screens, F/X/Z/C as arrows to scroll and move the map, + and - to zoom, Enter to re-centre, Space to pause the log, C or Backspace to clear, A for About, Q or Esc to quit.",
+  "license": "GPL-2.0",
+  "source_repo": "https://github.com/ak-rex/gps-client",
+  "icon": "gps-client.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "GPSC",
+  "author": {
+    "github": "ak-rex",
+    "display_name": "AK-Rex"
+  },
+  "published_at": "2026-12-21T19:29:43+00:00",
+  "updated_at": "2026-12-21T19:29:43+00:00"
+}

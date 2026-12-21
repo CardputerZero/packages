@@ -1,0 +1,11 @@
+{
+  "filename": "gps-client_0.3_arm64.deb",
+  "url": "https://github.com/ak-rex/packages/releases/download/czdev-buffer/gps-client_0.3_arm64.deb",
+  "sha256": "6573f02764ce22a32904bae8a2fd53f7b199771e339388285bceec6b8a665811",
+  "size": 786892,
+  "package": "gps-client",
+  "version": "0.3",
+  "architecture": "arm64",
+  "uploaded_by": "ak-rex",
+  "uploader_email": "rex@linux.com"
+}
