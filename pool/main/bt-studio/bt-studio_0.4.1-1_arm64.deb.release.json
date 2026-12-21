@@ -1,0 +1,11 @@
+{
+  "filename": "bt-studio_0.4.1-1_arm64.deb",
+  "url": "https://github.com/igenexxx/packages/releases/download/czdev-buffer/bt-studio_0.4.1-1_arm64.deb",
+  "sha256": "d4e1e7a190f6fe60656293947d1fdcdaf64a956dc949ee4f39eb3c0a93f50ee3",
+  "size": 1932104,
+  "package": "bt-studio",
+  "version": "0.4.1-1",
+  "architecture": "arm64",
+  "uploaded_by": "igenexxx",
+  "uploader_email": "igenexxx@users.noreply.github.com"
+}
