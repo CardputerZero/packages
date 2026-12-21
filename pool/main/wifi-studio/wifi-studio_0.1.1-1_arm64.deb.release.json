@@ -1,0 +1,11 @@
+{
+  "filename": "wifi-studio_0.1.1-1_arm64.deb",
+  "url": "https://github.com/igenexxx/packages/releases/download/czdev-buffer/wifi-studio_0.1.1-1_arm64.deb",
+  "sha256": "5123d74739da435b79bcc85034555dbd86345df0c64aaafa75b4e240ba6ed294",
+  "size": 2681734,
+  "package": "wifi-studio",
+  "version": "0.1.1-1",
+  "architecture": "arm64",
+  "uploaded_by": "igenexxx",
+  "uploader_email": "igenexxx@users.noreply.github.com"
+}
