@@ -12,7 +12,7 @@
     "screenshots/5-search.png",
     "screenshots/6-equalizer.png"
   ],
-  "description": "Take your music collection anywhere with Music+, an enhanced version of the original CardputerZero Music player.\n\nBrowse album covers, tilt to scroll or shake to discover something new. Search your library, open playlists, and build a play queue that remembers where you left off. Enjoy gapless playback, synchronized lyrics, a 10-band equalizer and automatic volume levelling.\n\nMusic+ plays MP3, FLAC, WAV and Ogg Vorbis files. Just add songs to your Music folder and open Music+. Set a sleep timer or use the optional Wi-Fi battery saver when listening on the go. Music+ installs alongside the official Music app.\n\nBased on CardputerZero Music (https://github.com/CardputerZero/Music). Original Music+ contributions are MIT licensed. Inherited code and third-party assets retain their respective rights and license terms.\n\nUser guide (https://github.com/momo20261121/MusicPlus/blob/main/docs/USER_GUIDE.md)",
+  "description": "Take your music collection anywhere with Music+, an enhanced version of the original CardputerZero Music player.\n\nBrowse album covers, tilt to scroll or shake to discover something new. Search your library, open playlists, and build a play queue that remembers where you left off. Enjoy gapless playback, synchronized lyrics, a 10-band equalizer and automatic volume levelling.\n\nMusic+ plays MP3, FLAC, WAV and Ogg Vorbis files. Just add songs to your Music folder and open Music+. Set a sleep timer or use the optional Wi-Fi battery saver where device permissions allow. Music+ installs alongside the official Music app.\n\nBased on CardputerZero Music (https://github.com/CardputerZero/Music). Original Music+ contributions are MIT licensed. Inherited code and third-party assets retain their respective rights and license terms.\n\nUser guide (https://github.com/momo20261121/MusicPlus/blob/main/docs/USER_GUIDE.md)",
   "license": "MIT (Music+ contributions only)",
   "source_repo": "https://github.com/momo20261121/MusicPlus",
   "icon": "music-plus-icon.png",
@@ -31,5 +31,5 @@
     "github": "momo20261121"
   },
   "published_at": "2026-12-22T18:15:05+00:00",
-  "updated_at": "2026-12-22T18:15:05+00:00"
+  "updated_at": "2026-12-22T18:18:56+00:00"
 }
