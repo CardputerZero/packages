@@ -1,0 +1,11 @@
+{
+  "filename": "music-plus_0.2.0_arm64.deb",
+  "url": "https://github.com/momo20261121/packages/releases/download/czdev-buffer/music-plus_0.2.0_arm64.deb",
+  "sha256": "d302fe77139a5a30ae517bce2f036f38b226033119d1f40758ffafefdfdbf513",
+  "size": 16980448,
+  "package": "music-plus",
+  "version": "0.2.0",
+  "architecture": "arm64",
+  "uploaded_by": "momo20261121",
+  "uploader_email": "momo20261121@users.noreply.github.com"
+}
