@@ -1,0 +1,11 @@
+{
+  "filename": "ppk2-profiler_0.1.0-rev1_arm64.deb",
+  "url": "https://github.com/adwuard/packages/releases/download/czdev-buffer/ppk2-profiler_0.1.0-rev1_arm64.deb",
+  "sha256": "cbfb58b3105e9fdb77b46eb8efa456a739e42abfbeffa875021dd19a2d8c0943",
+  "size": 9294152,
+  "package": "ppk2-profiler",
+  "version": "0.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "adwuard",
+  "uploader_email": "hsuan.han.lai@gmail.com"
+}
