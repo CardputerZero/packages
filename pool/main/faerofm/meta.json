@@ -1,0 +1,46 @@
+{
+  "title": "FaeroFM",
+  "summary": "Listen to FaeroFM, request a song and turn your Zero into a bedside display.",
+  "categories": [
+    "Media",
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/player.png",
+    "screenshots/naod.png",
+    "screenshots/history.png",
+    "screenshots/list.png",
+    "screenshots/standby.png",
+    "screenshots/language.png"
+  ],
+  "description": "Unofficial FaeroFM client. Press Space for live radio, H for recent tracks or S to search the catalog. Rate songs, view the request queue and browse the weekly chart. NAOD dims the screen on charge and shows cover art, artist, clock and battery. English, Ukrainian and Russian interfaces. Requires Wi-Fi. Uses Cloudflare to check the IP region at launch and every 15 minutes. Unavailable in BY, BF, BI, CU, ER, IR, KP, ML, NE, NI, RU and SD or when the check fails. Playback starts only on request. System volume changes require confirmation.",
+  "locales": {
+    "uk": {
+      "title": "FaeroFM",
+      "summary": "Слухайте ефір, замовляйте пісні та стежте за історією треків на Zero."
+    },
+    "ru": {
+      "title": "FaeroFM",
+      "summary": "Слушайте эфир, заказывайте песни и следите за историей треков на Zero."
+    }
+  },
+  "license": "AGPL-3.0-only",
+  "source_repo": "https://github.com/AdvaScript/FaeroFM-Cardputer-Zero",
+  "icon": "store-icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "FAFM",
+  "author": {
+    "display_name": "AdvaScriptCC",
+    "github": "AdvaScript"
+  },
+  "published_at": "2026-12-22T23:41:33+00:00",
+  "updated_at": "2026-12-22T23:41:33+00:00"
+}
