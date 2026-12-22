@@ -1,0 +1,41 @@
+{
+  "title": "Rex Zero",
+  "summary": "Connect to remote Rex servers over Tailscale, HTTP, or SSH in TokyoNight",
+  "categories": [
+    "Development",
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/01-sessions.png",
+    "screenshots/02-terminal.png",
+    "screenshots/03-command-palette.png",
+    "screenshots/04-add-host.png"
+  ],
+  "description": "Rex Zero is a handheld Rex terminal multiplexer client for CardputerZero, modeled on Rex for iOS and built on libghostty-vt.\n\nCapabilities:\n- Remote Hosts Without Redundant VPN: Add Tailscale MagicDNS hosts (studio.tail.ts.net), plain HTTP listeners (http://100.x.y.z:7297), or SSH remotes (ssh://user@host) directly over your existing network or SingBox Zero tailnet.\n- Sessions & Activity Inbox: Browse persistent sessions across multiple Rex servers and press Tab to filter to sessions with OSC 7501 Program Status reports (Blocked for permission/question/auth, Working with progress, Done, or Error).\n- Live libghostty-vt Terminal & Split Minimap: Render 24-bit and 256-color TUIs in JetBrains Mono with CJK fallback, tab bar status dots, proportional split-pane minimap, and Ctrl+B multiplexer chords (new/switch tabs, split horizontal/vertical, directional pane focus, zoom, and undo close).\n- Compose Input & Scrollback Reader: Draft and edit commands in Compose Input before sending, or open Scrollback Reader to page through history on the 320x170 display.\n- TokyoNight Themes: Ships with TokyoNight Night, TokyoNight Storm, and TokyoNight Day palettes, syncing terminal colors to remote sessions, with English and Simplified Chinese UI.",
+  "locales": {
+    "zh-CN": {
+      "title": "Rex Zero",
+      "summary": "采用 TokyoNight 配色的掌上 Rex 远端终端与多路复用客户端",
+      "description": "Rex Zero 是面向 CardputerZero 的键盘优先掌上 Rex 客户端，参考 Rex 移动端交互并基于 libghostty-vt 构建。\n\n主要能力：\n- 直接连接远端主机：无需重复内置 Tailscale，直接通过现有网络或 SingBox Zero tailnet 添加 Tailscale 域名（studio.tail.ts.net）、HTTP 端口（http://100.x.y.z:7297）或 SSH 主机（ssh://user@host）。\n- 会话列表与动态筛选：跨多台 Rex 服务器浏览持久化会话，按 Tab 一键筛选报告了 OSC 7501 程序状态（等待审批/提问/认证、运行进度、已完成、出错）的活跃任务。\n- libghostty-vt 实时终端与分屏缩略图：使用 JetBrains Mono 与中日韩回退字体渲染全彩 TUI，顶部显示标签状态点与分屏比例缩略图，通过 Ctrl+B 前缀键完成新建/切换标签、水平/垂直分屏、切换焦点、最大化分屏与撤销关闭。\n- 编辑输入与历史阅读：通过 Compose Input 先编辑再发送，或打开历史滚动阅读器在 320x170 屏幕上翻阅长输出。\n- TokyoNight 主题与双语界面：内置 TokyoNight Night、Storm、Day 三套配色并自动同步远端终端调色板，支持中英双语。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/cdpath/rex-zero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "REX0",
+  "author": {
+    "github": "cdpath",
+    "display_name": "cdpath"
+  },
+  "published_at": "2026-12-22T07:33:39+00:00",
+  "updated_at": "2026-12-22T07:33:39+00:00"
+}

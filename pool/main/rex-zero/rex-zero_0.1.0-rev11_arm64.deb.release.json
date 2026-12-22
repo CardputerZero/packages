@@ -1,0 +1,11 @@
+{
+  "filename": "rex-zero_0.1.0-rev11_arm64.deb",
+  "url": "https://github.com/cdpath/packages/releases/download/czdev-buffer/rex-zero_0.1.0-rev11_arm64.deb",
+  "sha256": "2039597fca2bfc510a47041b605834d34912f2244ba201e8294e508312db5e77",
+  "size": 4398386,
+  "package": "rex-zero",
+  "version": "0.1.0-rev11",
+  "architecture": "arm64",
+  "uploaded_by": "cdpath",
+  "uploader_email": "cdpath@users.noreply.github.com"
+}
