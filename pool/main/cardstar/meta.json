@@ -6,10 +6,13 @@
   ],
   "screenshots": [
     "screenshots/launcher.png",
+    "screenshots/linked.png",
+    "screenshots/receiving.png",
+    "screenshots/transmitting.png",
     "screenshots/setup.png",
     "screenshots/connection-failed.png"
   ],
-  "description": "Connect to your own AllStar node over IAX2. Needs an IAX2 login on a server you are allowed to use, or a private node on an Ampersand hub (logs in by node number, no secret; off by default). Optional 16 kHz audio (slin16, off by default) with ulaw as fallback; the main screen shows your link's codec. Existing setups keep working unchanged. The secret is stored as plain text in a private file. Stop transmitting and quit with q: holding Esc/Home force-quits and can leave the node transmitting until the server times out. A valid amateur radio license is required to transmit. Not affiliated with AllStarLink.",
+  "description": "Connect to your own AllStar node over IAX2. Needs an IAX2 login on a server you are allowed to use, or a private node on an Ampersand hub (logs in by node number, no secret; off by default). Optional 16 kHz audio (slin16, off by default) with ulaw as fallback; the main screen shows your link's codec. Neon or minimal theme, sized to fit the screen. On Gh0st OS the call keeps going with the screen off when Runs in background is on for CardStar in Settings. Existing settings keep working. The secret is stored as plain text in a private file. Stop transmitting and quit with q: holding Esc/Home force-quits and can leave the node transmitting until the server times out. A valid amateur radio license is required to transmit. Not affiliated with AllStarLink.",
   "license": "GPL-2.0-only",
   "source_repo": "https://github.com/hammwl55-creator/cardstar",
   "icon": "icon_256.png",
@@ -19,7 +22,7 @@
     "imu": false,
     "network": true,
     "additional_hardware": false,
-    "background_service": false,
+    "background_service": true,
     "external_display": false
   },
   "share_code": "CSTR",
@@ -28,5 +31,5 @@
     "github": "hammwl55-creator"
   },
   "published_at": "2026-11-26T04:35:24+00:00",
-  "updated_at": "2026-12-07T16:18:22+00:00"
+  "updated_at": "2026-12-22T14:45:48+00:00"
 }
