@@ -1,0 +1,11 @@
+{
+  "filename": "ipdoit-for-cardputer-zero_0.4.0_arm64.deb",
+  "url": "https://github.com/Sudrien/packages/releases/download/czdev-buffer/ipdoit-for-cardputer-zero_0.4.0_arm64.deb",
+  "sha256": "627602c82d60e06165ef836eee9fbfe002a8c965fb91e8a9d87068b4cd0724a8",
+  "size": 3058088,
+  "package": "ipdoit-for-cardputer-zero",
+  "version": "0.4.0",
+  "architecture": "arm64",
+  "uploaded_by": "Sudrien",
+  "uploader_email": "Sudrien@users.noreply.github.com"
+}
