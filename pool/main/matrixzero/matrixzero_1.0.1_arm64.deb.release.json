@@ -1,0 +1,11 @@
+{
+  "filename": "matrixzero_1.0.1_arm64.deb",
+  "url": "https://github.com/Z3R0C1PH3R/packages/releases/download/czdev-buffer/matrixzero_1.0.1_arm64.deb",
+  "sha256": "c93eb0d25784360551e7841da67a0176d1cba29fa2885ed5c61e7f9236a8b151",
+  "size": 2387652,
+  "package": "matrixzero",
+  "version": "1.0.1",
+  "architecture": "arm64",
+  "uploaded_by": "Z3R0C1PH3R",
+  "uploader_email": "Z3R0C1PH3R@users.noreply.github.com"
+}
