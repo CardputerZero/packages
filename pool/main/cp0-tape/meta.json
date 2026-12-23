@@ -1,0 +1,41 @@
+{
+  "title": "TAPE",
+  "summary": "4-skin skeuomorphic retro cassette recorder with live VU & 3D tape rack.",
+  "description": "TAPE transforms CardputerZero into a tactile, hyper-skeuomorphic retro cassette and reel-to-reel studio tape recorder running at 60 FPS on the native 320x170 framebuffer.\n\nHighlights:\n- 4 Cohesive Physical Deck Skins (key 8, persisted across launches):\n  1. WALKMAN — Satin brushed silver aluminum Sony Walkman deck, smoked glass window with spinning dual hubs & brown oxide tape pack, warm cream backlit analog VU needle, glowing red REC LED, and classic Walkman orange accent stripe.\n  2. REEL — Oiled American walnut hardwood cheeks + champagne brushed aluminum Nagra/Revox faceplate, dual rotating precision 3-spoke metallic open reels with dynamically shifting tape-pack radii, warm amber backlit analog VU gauge, and rolling 4-digit mechanical drum tape counter.\n  3. TDK — Full-screen macro translucent smoky-clear TDK SA-90 cassette shell with exposed brown oxide coils, rotating white 6-tooth spoked hubs, textured cream paper index label, and 18-segment green-yellow-red LED VU bar with peak hold.\n  4. MCINTOSH — Glossy jet-black glass studio deck with brushed silver side rails, iconic dual glowing electric-blue backlit analog VU needle meters, emerald-trimmed cassette bay, and glowing cyan 7-segment digital timecode.\n- Skeuomorphic 3D Cassette Rack Library (key 7): browse recordings stored in ~/Recordings/cp0-tape/ as physical 3D J-card cassette spines inside a skin-matched carrying case / walnut cabinet / acrylic rack / studio drawer. The selected tape physically slides outward with a drop shadow; double-press 6 within 2 seconds for safe deletion.\n- Real Audio Recording & Playback: captures 24 kHz 16-bit mono PCM WAV via PipeWire (pw-cat) or ALSA (arecord/aplay) with real-time 20ms RMS/peak VU metering, ES8389-safe peak limiting (<= 0.80 playback, <= 0.22 mechanical deck clicks), pause/resume, +/-5s seek, and safe WAV header finalization on exit.\n- Natural Hardware Controls: 4 Rec, 5 Play, 6 Stop (Del in List), 7 List/Deck, 8 Skin, Space (Play/Pause), Enter (Record/Stop on Deck; Load & Play in List), Up/Down/W/S (switch tape / browse rack), Left/Right/Z/C (rewind/fast-forward -5s/+5s or page list), Esc/Q (back / clean exit).",
+  "locales": {
+    "ja": {
+      "description": "CardputerZero 向け 60 FPS ネイティブ Rust 製レトロカセット＆オープンリール録音機。Walkman シルバー・ウォールナット製オープンリール・TDK 透明カセット・McIntosh ブルー VU デッキの4スキンと、各スキンに調和する立体3Dカセット収納ラックを搭載。PipeWire / ALSA による 24kHz WAV 録音・再生とリアルタイム VU メーターに対応。",
+      "summary": "超スキューモーフィック4スキン・カセット録音機。リアルタイムVU＆3Dテープ棚付。",
+      "title": "TAPE"
+    },
+    "zh-CN": {
+      "description": "TAPE 将 CardputerZero 化身为 60 FPS 原生帧缓冲渲染的超拟物复古磁带与盘式录音机，提供 4 套全物理材质皮肤（8 键切换并持久化保存）：\n\n1. WALKMAN：拉丝航空银索尼随身听机身、烟熏玻璃磁带窗与旋转磁带盘、暖黄背光指针 VU 表、红色 REC 宝石灯与经典橙银条纹。\n2. REEL：油润胡桃木侧板 + 香槟金拉丝 Nagra/Revox 盘式机面板、随进度真实变化的双 3 辐金属开盘卷轴、暖琥珀背光模拟 VU 表与 4 位机械滚轮计数器。\n3. TDK：全屏微距半透明烟熏 TDK SA-90 磁带壳、深棕磁粉卷带与白色 6 齿卷轴、做旧米白纸质标签及顶部 18 段绿黄红峰值 LED 电平条。\n4. MCINTOSH：亮黑钢化玻璃与银铝侧轨麦景图工作室卡座、标志性双电光蓝背光模拟 VU 指针表、翠绿边框磁带窗与青绿 7 段数码时间码。\n\n按 7 键进入与当前皮肤材质完全一致的 3D 物理磁带收纳架，选中的磁带会向右拉出并带立体阴影；支持 PipeWire/ALSA 真实 24kHz WAV 录音与回放、实时电平表驱动、±5 秒快进快退与 6 键双击安全删除。",
+      "summary": "超拟物复古磁带录音机（Walkman/盘式/TDK/麦景图），实时VU与立体磁带架。",
+      "title": "TAPE"
+    }
+  },
+  "categories": [
+    "Media",
+    "Creative & Office"
+  ],
+  "license": "MIT",
+  "source_repo": "https://github.com/zhuzhe1983/cp0-TAPE",
+  "icon": "share/images/cp0-tape.png",
+  "screenshots": [
+    "store/screenshots/01_walkman_rec.png",
+    "store/screenshots/02_reel_play.png",
+    "store/screenshots/03_tdk_rec.png",
+    "store/screenshots/04_mcintosh_play.png",
+    "store/screenshots/05_list_walkman.png",
+    "store/screenshots/06_list_walnut.png"
+  ],
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": false
+  }
+}
