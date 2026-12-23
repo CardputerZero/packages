@@ -1,0 +1,11 @@
+{
+  "filename": "aamio-czero_0.1.6-10_arm64.deb",
+  "url": "https://github.com/aisenseapi/packages/releases/download/czdev-buffer/aamio-czero_0.1.6-10_arm64.deb",
+  "sha256": "a09cad3a1f6cb470d38e4064a7543625c9d6b18680754c91b766a15f521f7a91",
+  "size": 660588,
+  "package": "aamio-czero",
+  "version": "0.1.6-10",
+  "architecture": "arm64",
+  "uploaded_by": "aisenseapi",
+  "uploader_email": "aisenseapi@users.noreply.github.com"
+}
