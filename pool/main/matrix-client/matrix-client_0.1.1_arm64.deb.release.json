@@ -1,0 +1,11 @@
+{
+  "filename": "matrix-client_0.1.1_arm64.deb",
+  "url": "https://github.com/sl01220/packages/releases/download/czdev-buffer/matrix-client_0.1.1_arm64.deb",
+  "sha256": "abd518b477eb3cb909d140991b5ae1cc0198af2c74ab26291b57c630ed8b1f77",
+  "size": 11506086,
+  "package": "matrix-client",
+  "version": "0.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "sl01220",
+  "uploader_email": "sl01220@users.noreply.github.com"
+}
