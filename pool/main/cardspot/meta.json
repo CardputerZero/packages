@@ -12,7 +12,7 @@
     "screenshots/cardspot-status-light.png",
     "screenshots/cardspot-settings-light.png"
   ],
-  "description": "CardSpot turns your Cardputer Zero into a pocket digital voice hotspot. \r\n\r\nYou'll need an MMDVM_HS hat (simplex or duplex) on an ESP32-S3-BRIDGE board, plugged into the USB port, as the Cardputer can't transmit or receive on its own. \r\n\r\nDMR logs straight in to BrandMeister, TGIF or any Homebrew master. P25 links to P25 reflectors. POCSAG sends DAPNET pages as a registered transmitter. \r\n\r\nSee who is talking now, with their talkgroup, country and flag, and the last stations and pages heard. Set your callsign, DMR ID, frequencies, network and password, P25 NAC and talkgroup, and DAPNET key from the keyboard. \r\n\r\nThe hotspot runs while the app is open and stops when you exit. \r\n\r\nPress H any time for a key guide.\r\n\r\nTested on a BI7JTA duplex MMDVM_HS hat (Ver 2.0) run simplex, on an ESP32-S3 SuperMini bridge.\r\n\r\nYou need a valid amateur radio licence to transmit!",
+  "description": "CardSpot turns your Cardputer Zero into a pocket digital voice hotspot. \r\n\r\nYou'll need an MMDVM_HS hat (simplex or duplex) on an ESP32-S3-BRIDGE board, plugged into the USB port, as the Cardputer can't transmit or receive on its own. \r\n\r\nDMR logs straight in to BrandMeister, TGIF or any Homebrew master. P25 links to P25 reflectors. POCSAG sends DAPNET pages as a registered transmitter. \r\n\r\nSee who is talking now, with their talkgroup, country and flag, and the last stations and pages heard. Set your callsign, DMR ID, frequencies, network and password, P25 NAC and talkgroup, and DAPNET key from the keyboard. \r\n\r\nThe hotspot runs while the app is open and stops when you exit. \r\n\r\nPress H any time for a key guide.\r\n\r\nTested on a BI7JTA duplex MMDVM_HS hat (Ver 2.0) run simplex, on an ESP32-S3 SuperMini bridge on an mmdvm_hs_hat_bluetooth carrier board.\r\n\r\nHardware links:\r\n- ESP32-S3-BRIDGE firmware: https://github.com/marrold/ESP32-S3-BRIDGE\r\n- mmdvm_hs_hat_bluetooth carrier board: https://github.com/marrold/mmdvm_hs_hat_bluetooth\r\n- BI7JTA duplex MMDVM_HS hat: https://www.bi7jta.org/shop/duplex-mini-hotspot-board-with-ceramic-antenna-84\r\n- 3D-printable case: https://github.com/MrJoshMurray/CardSpot-Case\r\n\r\nYou need a valid amateur radio licence to transmit!",
   "locales": {
     "ja": {
       "summary": "Cardputer Zero 用の DMR・P25・DAPNET ページング ホットスポット。",
@@ -45,5 +45,5 @@
     "display_name": "MrJoshua"
   },
   "published_at": "2026-12-20T20:13:21+00:00",
-  "updated_at": "2026-12-20T20:13:21+00:00"
+  "updated_at": "2026-12-23T23:47:57+00:00"
 }
