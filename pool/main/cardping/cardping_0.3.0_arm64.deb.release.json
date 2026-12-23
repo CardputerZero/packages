@@ -1,0 +1,11 @@
+{
+  "filename": "cardping_0.3.0_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/cardping_0.3.0_arm64.deb",
+  "sha256": "a6aa83c0a86d08068b7487b29255238b7c34c38caea618c793d7a502ca9ff026",
+  "size": 458420,
+  "package": "cardping",
+  "version": "0.3.0",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "m9osama@gmail.com"
+}
