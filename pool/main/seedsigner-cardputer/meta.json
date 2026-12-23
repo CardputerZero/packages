@@ -1,0 +1,32 @@
+{
+  "title": "SeedSigner-Cardputer-Zero",
+  "summary": "SeedSigner is an experimental port of SeedSigner 0.8.8 for CardputerZero.",
+  "description": "SeedSigner is an experimental port of SeedSigner 0.8.8 for CardputerZero. Use the included public examples to try SeedQR scanning and backup, address verification, and Bitcoin transaction review. Use only public test data. Never enter, scan, or fund a real wallet with this build.",
+  "categories": [
+    "Security",
+    "Other"
+  ],
+  "license": "MIT",
+  "share_code": "SEED",
+  "source_repo": "https://github.com/Emzy/SeedSigner-Cardputer-Zero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": true,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Emzy",
+    "github": "Emzy"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png"
+  ],
+  "icon": "seedsigner-cardputer_icon.png",
+  "published_at": "2026-12-23T18:09:33+00:00",
+  "updated_at": "2026-12-23T18:09:33+00:00"
+}

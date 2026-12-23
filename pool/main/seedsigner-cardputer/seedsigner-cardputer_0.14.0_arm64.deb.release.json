@@ -1,0 +1,11 @@
+{
+  "filename": "seedsigner-cardputer_0.14.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Emzy-f9b53d4e-a0d5-4851-99e8-3d98c6d007ac__seedsigner-cardputer_0.14.0_arm64.deb",
+  "sha256": "5c1f5791044a39bc787662d77f58c737317cc0abbe4234648bb9d85e4f458978",
+  "size": 279244,
+  "package": "seedsigner-cardputer",
+  "version": "0.14.0",
+  "architecture": "arm64",
+  "uploaded_by": "Emzy",
+  "uploader_email": "emzy@users.noreply.github.com"
+}
