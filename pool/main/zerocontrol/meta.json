@@ -1,0 +1,32 @@
+{
+  "title": "ZeroControl",
+  "summary": "Use a gamepad as a keyboard on the Cardputer Zero",
+  "categories": [
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/settings.png",
+    "screenshots/controls.png",
+    "screenshots/options.png"
+  ],
+  "description": "ZeroControl reads a USB or Bluetooth gamepad and turns its buttons and stick into keyboard keys. The d-pad and left stick send the arrow keys, A sends Enter, B sends Escape, X sends Backspace, Y sends Menu, Select sends Back, and the shoulder buttons send Page Up and Page Down. It runs as a background service, repeats a held direction, and picks up a controller connected after start. Keys held when a pad disconnects are released. It points APPLaunch at its virtual keyboard and passes the built-in keypad through, so both the controller and the physical keyboard drive the launcher. The ZeroControl icon opens a settings screen: you can change the key for all 16 pad controls, adjust the dead zone, repeat delay, repeat interval, hold-to-repeat and left stick, or reset the defaults. Changes save at once and apply without a restart.",
+  "license": "MIT",
+  "source_repo": "https://github.com/einnovoeg/ZeroControl",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": true,
+    "external_display": false
+  },
+  "share_code": "ZCTL",
+  "author": {
+    "github": "Einnovoeg",
+    "display_name": "Einnovoeg"
+  },
+  "published_at": "2026-12-23T04:12:54+00:00",
+  "updated_at": "2026-12-23T04:12:54+00:00"
+}
