@@ -1,7 +1,7 @@
 {
   "title": "aamio",
-  "summary": "Message a friend, scan a contact or ask a question from your Cardputer Zero.",
-  "description": "Scan a QR code or exchange contacts by sound. Use Messages for a sealed chat, Ask AI to explain an error or History to check a Verifyum proof. Hold Tab on any screen for help.\r\n\r\nInternet access is needed for inbox messages, Ask AI, public invitations and online proof checks. The model operator can read your question. Publishing a Verifyum fingerprint requires your approval. Local history is on by default.\r\n\r\nFor short offline messages, use Earshot Link High with a nearby phone. Both devices need compatible speakers and microphones. Sound messages stay in this session. The phone page is at /usr/share/doc/aamio-czero/phone.html.\r\n\r\nLoRa chat and small files require a Cap LoRa-1262 on both devices. With a powered Cap you can review and send one GPS position. Bluetooth file transfer needs a separate aamio BT setup and a paired PC with a compatible modem.",
+  "summary": "Get live invitations, share keys with BT Cast and ask AI on Cardputer Zero.",
+  "description": "Hold Tab for help on any screen. Use 1 for Ask AI, 2 for Messages or 3 for My QR. The AI operator can read your question.\n\nFor Earshot, press 6 then Q. Scan the code with your phone or open app.aamio.at. Keep that tab open. On Zero, start Listen to phone before you tap Play contact. Press J for BT Cast. Anyone nearby can copy a shared public key. Compare all 11 groups before saving.\n\nLive alerts check invitations by public key prefix while aamio is open, unlocked and online. Press O then Y to open an inbox. Press N on Home to read alerts. Invitations rise in pitch, messages fall and two equal notes mean inbox checks stopped. Chat stays quiet while you read or type. Alerts can sound when the screen saver is on. Press Z then A to mute them.\n\nHistory is on by default. The startup lock leaves files unencrypted. Resetting a forgotten code erases your local profile and changes your key. Verifyum asks before publishing a fingerprint. LoRa requires extra hardware. Bluetooth file transfer needs separate setup.",
   "categories": [
     "Radio & Comms",
     "AI"
@@ -9,13 +9,13 @@
   "license": "MIT",
   "share_code": "AMIO",
   "permissions": {
+    "camera": true,
+    "microphone": true,
+    "imu": false,
+    "network": true,
     "additional_hardware": true,
     "background_service": false,
-    "camera": true,
-    "external_display": false,
-    "imu": false,
-    "microphone": true,
-    "network": true
+    "external_display": false
   },
   "author": {
     "display_name": "AI SENSE AS",
@@ -31,5 +31,5 @@
   ],
   "icon": "aamio-czero_icon.png",
   "published_at": "2026-12-18T14:52:30+00:00",
-  "updated_at": "2026-12-18T14:52:30+00:00"
+  "updated_at": "2026-12-23T16:42:14Z"
 }
