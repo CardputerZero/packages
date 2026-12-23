@@ -1,0 +1,35 @@
+{
+  "title": "Sol Ascent",
+  "summary": "Retro BBS-door RPG: portal from Mercury to Pluto and beyond on CardputerZero.",
+  "description": "Sol Ascent is a retro BBS-door text RPG for the M5Stack CardputerZero. Create a hero, rest at the Waystation, and portal outward from Mercury through the outer planets. Walk first-person dungeon corridors, spend a limited number of fights each day, face ASCII bosses, gather relics, and forge secret weapons. Progress saves on the device.",
+  "categories": [
+    "Games"
+  ],
+  "license": "MIT",
+  "share_code": "SOLA",
+  "source_repo": "https://github.com/Pickcurious/sol-ascent",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Patrick Danton (GitHub: Pickcurious)",
+    "github": "Pickcurious"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "sol-ascent_icon.png",
+  "published_at": "2026-12-22T18:44:39+00:00",
+  "updated_at": "2026-12-22T18:44:39+00:00"
+}
