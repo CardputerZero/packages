@@ -1,0 +1,11 @@
+{
+  "filename": "bench-zero_0.5.2_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/dagnazty-57136e32-ea8d-40f4-99c9-78ebad79ab30__bench-zero_0.5.2_all.deb",
+  "sha256": "479f5e2b99700336cc5b4dec3ca9012fabb428f1f7d8de681b9dcca7221d223f",
+  "size": 843820,
+  "package": "bench-zero",
+  "version": "0.5.2",
+  "architecture": "all",
+  "uploaded_by": "dagnazty",
+  "uploader_email": "dagnazty@users.noreply.github.com"
+}
