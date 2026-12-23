@@ -1,0 +1,41 @@
+{
+  "title": "M8CZ",
+  "summary": "M8C for CardputerZero - M8 Headless tracker display and controller",
+  "categories": [
+    "Media",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/01-main-hud.png",
+    "screenshots/02-keymap-settings.png",
+    "screenshots/03-display-settings.png",
+    "screenshots/04-audio-settings.png"
+  ],
+  "description": "M8CZ runs the Dirtywave M8 Headless client on CardputerZero with TermZero. A Teensy 4.1 running M8 Headless firmware and the TermZero base display plus Teensy Expansion modules are required. M8CZ mirrors the tracker on the external 320x240 ILI9341 display while the built-in 320x170 screen shows connection status, key mapping, display and audio controls, link diagnostics, and system settings. It automatically waits for and reconnects the Teensy, routes M8 audio through the ES8389, and restores the previous external-display owner on exit. M8CZ is not affiliated with or endorsed by Dirtywave.",
+  "locales": {
+    "zh-CN": {
+      "title": "M8CZ",
+      "summary": "面向 CardputerZero 的 M8 Headless 追踪器显示与控制客户端",
+      "description": "M8CZ 是运行在 TermZero 上的 CardputerZero 版 Dirtywave M8 Headless 客户端. 需要 Teensy 4.1 (已刷入 M8 Headless 固件), TermZero 基础显示模块和 Teensy Expansion 扩展模块.\n\nM8CZ 通过 320x240 的 ILI9341 外接屏幕镜像 M8 界面, 内置 320x170 屏幕用于显示连接状态, 键位映射, 显示和音频控制, 连接诊断及系统设置. 程序支持自动等待和重连 Teensy, 将 M8 音频路由至 ES8389, 并在退出时恢复此前占用外接屏幕的应用.\n\nM8CZ 与 Dirtywave 没有关联, 也未获得 Dirtywave 的认可."
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Prokuon/m8c-cardputerzero",
+  "icon": "m8cz.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "M8CZ",
+  "author": {
+    "github": "Prokuon",
+    "display_name": "Prokuon"
+  },
+  "published_at": "2026-12-20T10:39:34+00:00",
+  "updated_at": "2026-12-20T10:39:34+00:00"
+}

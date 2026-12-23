@@ -1,0 +1,11 @@
+{
+  "filename": "m8c-cardputerzero_0.3.28_arm64.deb",
+  "url": "https://github.com/Prokuon/CardputerZero_packages/releases/download/czdev-buffer/m8c-cardputerzero_0.3.28_arm64.deb",
+  "sha256": "5c9f4e98801a9b8c83f2760851da1a4e6ba90d05e3ffb9910d21c447dd028aea",
+  "size": 63142,
+  "package": "m8c-cardputerzero",
+  "version": "0.3.28",
+  "architecture": "arm64",
+  "uploaded_by": "Prokuon",
+  "uploader_email": "Prokuon@users.noreply.github.com"
+}
