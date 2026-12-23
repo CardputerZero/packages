@@ -1,0 +1,42 @@
+{
+  "title": "goHeadache",
+  "summary": "Headache risk from falling air pressure, with hourly weather",
+  "categories": [
+    "Lifestyle"
+  ],
+  "screenshots": [
+    "screenshots/today.png",
+    "screenshots/levels.png",
+    "screenshots/place.png"
+  ],
+  "description": "See when falling air pressure may bring a headache.\n\ngoHeadache shows hourly weather, temperature and air pressure from yesterday to the day after tomorrow, with a level for each hour: Normal, Slight, Caution or Warning. The level is how much more the pressure fell in 6 hours than it usually does at that place and time of day.\n\nJapan: type a municipality code (13101) or name. Elsewhere: type a city, such as New York or \"San Jose, Costa Rica\". The last place is remembered on the device.\n\nKeys: arrows, hjkl or WASD to scroll and switch days, p to change the place, q to quit.\n\nThe level is a rough estimate, not medical advice, and its thresholds are not a medical standard. The place you type is sent to GSI (Japan) or Open-Meteo to look it up, and its coordinates to Open-Meteo for the weather. There is no account or tracking.\n\nWeather data by Open-Meteo.com (CC BY 4.0). Place names from GSI and GeoNames.",
+  "locales": {
+    "zh-CN": {
+      "title": "goHeadache",
+      "summary": "根据气压下降估算头痛风险，附每小时天气"
+    },
+    "ja": {
+      "title": "goHeadache",
+      "summary": "気圧の低下から頭痛リスクの目安を表示、1時間ごとの天気つき"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/arsk-dev/goHeadache",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ACHE",
+  "author": {
+    "github": "arsk-dev",
+    "display_name": "arsk-dev"
+  },
+  "published_at": "2026-12-20T14:20:56+00:00",
+  "updated_at": "2026-12-20T14:20:56+00:00"
+}
