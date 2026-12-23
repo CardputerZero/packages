@@ -1,0 +1,11 @@
+{
+  "filename": "babyblue_0.1.1_all.deb",
+  "url": "https://github.com/kanitawa/packages/releases/download/czdev-buffer/babyblue_0.1.1_all.deb",
+  "sha256": "976c78dd236fb56872103243843f43470e2067c6244f9f9e624b8ce0b24a6233",
+  "size": 35488,
+  "package": "babyblue",
+  "version": "0.1.1",
+  "architecture": "all",
+  "uploaded_by": "kanitawa",
+  "uploader_email": "kanitawa@gmail.com"
+}
