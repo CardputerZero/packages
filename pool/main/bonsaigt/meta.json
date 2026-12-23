@@ -1,0 +1,47 @@
+{
+  "title": "Bonsai GTD",
+  "summary": "Bonsai 式大纲 GTD：五笔/拼音/英文输入，AI 助手，Markdown 知识库",
+  "categories": [
+    "Creative & Office",
+    "AI"
+  ],
+  "screenshots": [
+    "screenshots/01-outline.png",
+    "screenshots/02-detail.png",
+    "screenshots/03-ime-wubi.png",
+    "screenshots/04-ai-chat.png"
+  ],
+  "description": "Palm OS Bonsai 风格的大纲式 GTD 应用，适配 M5Stack CardputerZero 320x170；支持项目/任务/下一步行动、视图与等待清单、收件箱分诊（邮件/笔记桥接）、内置五笔 86 与拼音输入、Markdown 知识库，以及 OpenAI/Anthropic/Gemini 兼容接口（含本地 Ollama/LM Studio/vLLM）的 AI 对话与 GTD 汇总。0.2.0 新增 CardputerZero 内置键盘键位适配（Fn 方向键、符号、CapsLock、连发）与 5 套主题（北欧/国风/现代/科技/Citypop）及昼夜自动明暗切换。0.3.0 新增黑体/文楷/宋体 3 种字体族与小/标准/大 3 档字号即时切换（4bpp 抗锯齿）、AI 对话后台线程 + SSE 流式输出与 Esc 取消、界面渲染优化（主题背景缓存）。",
+  "locales": {
+    "en": {
+      "title": "Bonsai GTD",
+      "summary": "Bonsai-style outline GTD with Wubi/Pinyin IME, AI assistant and Markdown notes"
+    },
+    "zh-CN": {
+      "title": "Bonsai GTD",
+      "summary": "Bonsai 式大纲 GTD：五笔/拼音/英文输入，AI 助手，Markdown 知识库"
+    },
+    "ja": {
+      "title": "Bonsai GTD",
+      "summary": "Bonsai風アウトラインGTD：五筆/ピンイン入力、AIアシスタント、Markdownノート"
+    }
+  },
+  "license": "MIT",
+  "icon": "bonsaigt.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "BGTD",
+  "author": {
+    "github": "sipjjeo",
+    "display_name": "Bonsai GTD"
+  },
+  "published_at": "2026-12-20T06:13:45+00:00",
+  "updated_at": "2026-12-20T06:13:45+00:00"
+}
