@@ -1,0 +1,42 @@
+{
+  "title": "ZeroLink",
+  "summary": "Pair your Android phone: Wi-Fi setup, app installs, files and device info.",
+  "categories": [
+    "System Tools",
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/02-info.png",
+    "screenshots/01-pair.png"
+  ],
+  "description": "ZeroLink connects the Cardputer Zero to its Android companion app.\n\nOpen ZeroLink on the device and scan the code on its screen with the ZeroLink app on your phone. Then, from the phone:\n\n- Set up Wi-Fi over Bluetooth, without typing the password on the small keyboard\n- Browse the store, and install, update and remove apps\n- Send files and .deb packages from any app's share menu\n- Install .deb files from your own GitHub repositories\n- See processor, memory, storage, battery, temperature and network\n\nOn the device itself an info screen shows the installed packages and apps, storage, memory, swap, processor and temperature.\n\nKeys on the device: left and right change the page, up and down choose a paired phone, DEL removes it. Hold ESC for 3 seconds to close ZeroLink completely, with its background service, until you open it again. Press ESC and then ENTER to leave the screen only, so that the phone can still connect.\n\nThe connection is encrypted end to end between phone and device, and nothing goes through a server. A small background service runs as the normal user, never as root. Steps that need root, such as installing an app, ask for the password of the device's user.\n\nThe Android app is needed: https://github.com/Moo93egy/cardputer-zero-apps/raw/main/dist/ZeroLink.apk",
+  "locales": {
+    "ar": {
+      "title": "ZeroLink",
+      "summary": "اربط هاتفك الأندرويد: إعداد الواي فاي وتثبيت التطبيقات والملفات ومعلومات الجهاز"
+    },
+    "zh-CN": {
+      "title": "ZeroLink",
+      "summary": "连接安卓手机：蓝牙配网、安装应用、传文件、查看设备信息"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+  "icon": "zerolink-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": true,
+    "external_display": false
+  },
+  "share_code": "ZLNK",
+  "author": {
+    "github": "Moo93egy",
+    "display_name": "Osama"
+  },
+  "published_at": "2026-12-23T09:18:33+00:00",
+  "updated_at": "2026-12-23T09:18:33+00:00"
+}
