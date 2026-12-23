@@ -1,0 +1,43 @@
+{
+  "title": "Nova Patrol",
+  "summary": "Plan a route, then fight raiders in 3D by typing commands. No reflexes needed.",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/title.png",
+    "screenshots/brief.png",
+    "screenshots/map.png",
+    "screenshots/battle1.png",
+    "screenshots/battle2.png",
+    "screenshots/result.png"
+  ],
+  "description": "Clear a 6x6 galaxy of raiders before the deadline (30 days on Normal). Pick a sector on the map, spend energy to warp, and fight turn by turn in a 3D view by typing commands: PHA (phasers), TOR (torpedoes), SHD (shields), EVA (evade), DC (damage control), RET (retreat). Number keys 4-8 are shortcuts. Starbases have limited supplies and can be besieged, so choose where to fight. Random events, ambushes, and a warbird flagship that warns before a heavy attack keep every run different. Available in English and Japanese. Includes three difficulty levels with ranks, medals and saved best scores, a tutorial and an autoplay demo.",
+  "locales": {
+    "ja": {
+      "summary": "銀河を進路計画で巡り、3Dの戦闘はコマンドを打って戦う。素早い操作は不要。"
+    },
+    "zh-CN": {
+      "summary": "在银河中规划航线,用输入指令的方式进行3D战斗。无需快速操作。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/lafine1211/nova-patrol",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "NPTL",
+  "author": {
+    "github": "lafine1211",
+    "display_name": "lafine1211"
+  },
+  "published_at": "2026-12-20T16:35:22+00:00",
+  "updated_at": "2026-12-20T16:35:22+00:00"
+}
