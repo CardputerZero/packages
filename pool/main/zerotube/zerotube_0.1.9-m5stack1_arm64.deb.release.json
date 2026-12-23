@@ -1,0 +1,11 @@
+{
+  "filename": "zerotube_0.1.9-m5stack1_arm64.deb",
+  "url": "https://github.com/shrimpapplepro/packages/releases/download/czdev-buffer/zerotube_0.1.9-m5stack1_arm64.deb",
+  "sha256": "427b8c1613d5232ef3be4223c26fab422c725db08b91c79971e02276c7c08798",
+  "size": 2807588,
+  "package": "zerotube",
+  "version": "0.1.9-m5stack1",
+  "architecture": "arm64",
+  "uploaded_by": "shrimpapplepro",
+  "uploader_email": "shrimpapplepro@users.noreply.github.com"
+}
