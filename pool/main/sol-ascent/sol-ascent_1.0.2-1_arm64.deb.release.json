@@ -1,0 +1,11 @@
+{
+  "filename": "sol-ascent_1.0.2-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Pickcurious-59e9c7b9-eccd-4620-90e6-a9accbabd3f5__sol-ascent_1.0.2-1_arm64.deb",
+  "sha256": "eba41852908fdff3f6544699fe5d278ad83f5032ecace9eb7bbeaf551f1ee088",
+  "size": 46238,
+  "package": "sol-ascent",
+  "version": "1.0.2-1",
+  "architecture": "arm64",
+  "uploaded_by": "Pickcurious",
+  "uploader_email": "pickcurious@users.noreply.github.com"
+}
