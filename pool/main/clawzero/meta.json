@@ -1,0 +1,33 @@
+{
+  "title": "ClawZero",
+  "summary": "Lightweight OpenClaw AI companion node with IMX219 camera & telemetry.",
+  "description": "ClawZero turns your M5Stack Cardputer Zero into a lightweight, always-on OpenClaw AI companion node written in Rust (~4 MB RAM footprint). It pairs cleanly with your OpenClaw Gateway so your AI agents can inspect live hardware telemetry and—when explicitly enabled—capture on-demand snapshots from the onboard IMX219 camera.\r\n\r\nKey Features\r\n- Live Hardware Telemetry: Reports battery, system, and device status (device.status and device.info) to your OpenClaw Gateway over a persistent WebSocket connection.\r\n- Opt-In IMX219 Camera (camera.snap): Disabled by default for privacy and toggleable anytime from the Capabilities tab or CLI, pre-calibrated for the Cardputer Zero's upright camera orientation.\r\n- Effortless Pairing: Scan an `openclaw qr` code directly with the smooth live IMX219 viewfinder, browse LAN gateways via hardened mDNS discovery (_openclaw-gw._tcp.local.), or enter a Gateway URL manually.\r\n- Native 320x170 Framebuffer UI: Fast three-tab interface (Status, Connect, Capabilities) with no-Fn navigation (Z/C switch tabs, F/X move, 1/2/3 jump to tabs, Enter select, ESC exit).\r\n- Security-First Architecture: Runs as a dedicated non-root systemd background daemon (`clawzero`) with Ed25519 device identity, TLS pin protection, hardened SRV/A mDNS routing, and zero secrets logged.\r\n\r\nRequirements & Quick Start\r\n1. Run an OpenClaw Gateway (2026.12.17+) with Linux node commands allowed (`device.status`, `device.info`, `camera.snap`).\r\n2. Launch ClawZero from APPLaunch, open the Connect tab, and scan a QR code from `openclaw qr --url wss://<your-gateway>` (or select Discover LAN / Manual URL).\r\n3. Approve the pending pairing request on your OpenClaw Gateway—the background daemon stays connected even after you exit the UI.",
+  "categories": [
+    "Hardware & IoT",
+    "AI"
+  ],
+  "license": "MIT",
+  "share_code": "CLW0",
+  "source_repo": "https://github.com/johngreenfield/clawzero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": true,
+    "camera": true,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "John Greenfield",
+    "github": "johngreenfield"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "clawzero_icon.png",
+  "published_at": "2026-12-23T10:51:26+00:00",
+  "updated_at": "2026-12-23T10:51:26+00:00"
+}
