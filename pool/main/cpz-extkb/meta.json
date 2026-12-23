@@ -1,0 +1,40 @@
+{
+  "title": "ExtKB",
+  "summary": "Use external USB/Bluetooth keyboards seamlessly in APPLaunch and built-in CLI",
+  "categories": [
+    "System Tools",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/main.png",
+    "screenshots/custom_map.png",
+    "screenshots/devices_test.png"
+  ],
+  "description": "ExtKB merges the built-in CardputerZero keyboard and external USB or Bluetooth keyboards into a single virtual input device for APPLaunch and its built-in CLI. Includes JP (JIS 109) / US (ANSI 104) symbol remapping matching the built-in keymap, numpad and NumLock LED synchronization, custom per-key remapping/suppression with live key capture, HDMI pass-through toggle, and Safe Mode recovery. After installation, open ExtKB and switch Ext KB Mode to APPLaunch (Excl) to enable the per-user APPLaunch drop-in.",
+  "locales": {
+    "ja": {
+      "title": "ExtKB",
+      "summary": "有線USB・Bluetooth外付けキーボードをAPPLaunchと内蔵CLIで利用可能にする入力統合ツール",
+      "description": "本体内蔵キーボードの操作性を維持したまま、有線USBキーボードおよびBluetoothキーボードをAPPLaunchや内蔵CLIで利用可能にする入力統合ブリッジと管理TUIアプリです。内蔵キーマップに合わせたJP（JIS 109）／US（ANSI 104）記号変換、テンキーおよびNumLock LED同期、実押下キャプチャ対応のカスタムキーマッピング、HDMIデスクトップ側への入力返還（OFF）、Safe Modeによる内蔵直結復帰を備えています。インストール後にExtKBを起動し、Ext KB ModeをAPPLaunch (Excl)へ切り替えることでユーザー単位の設定が有効化されます。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/kanitawa/CpZ_ExtKB",
+  "icon": "cpz_extkb_256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": true,
+    "external_display": false
+  },
+  "share_code": "EXKB",
+  "author": {
+    "github": "kanitawa",
+    "display_name": "kanitawa"
+  },
+  "published_at": "2026-12-23T07:40:20+00:00",
+  "updated_at": "2026-12-23T07:40:20+00:00"
+}

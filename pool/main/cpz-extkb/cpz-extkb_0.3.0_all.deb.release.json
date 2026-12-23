@@ -1,0 +1,11 @@
+{
+  "filename": "cpz-extkb_0.3.0_all.deb",
+  "url": "https://github.com/kanitawa/packages/releases/download/czdev-buffer/cpz-extkb_0.3.0_all.deb",
+  "sha256": "32f8f0552e64bdec701eafdb36fabe6c7e1aab7cda44f1a1efcb5d3d11e946bb",
+  "size": 22116,
+  "package": "cpz-extkb",
+  "version": "0.3.0",
+  "architecture": "all",
+  "uploaded_by": "kanitawa",
+  "uploader_email": "kanitawa@gmail.com"
+}
