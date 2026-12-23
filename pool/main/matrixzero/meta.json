@@ -13,7 +13,7 @@
     "screenshots/5-verify.png",
     "screenshots/6-settings.png"
   ],
-  "description": "MatrixZero is a full Matrix client for the Cardputer Zero. Sign in to matrix.org or your own homeserver and chat straight from the keyboard.\n\nWhat it can do:\n- Rooms, direct messages and invites, with unread counts, pinning and search\n- End-to-end encryption, the same as Element and FluffyChat\n- Verify this device from your phone by comparing emoji\n- Unlock older encrypted messages with your recovery key\n- Reply, edit, delete and react\n- Take a photo with the camera and send it, and view images full screen\n- Record and send voice messages, and play audio in the chat\n- File names on photos, audio and documents\n- Emoji in names and messages\n- Rooms and messages are saved, so it opens fast\n\nKeys: 4 Menu, 5 React (Pin on the room list), 6 Reply (Find on the room list), 7 Help, 8 Settings. f z x c move around. Fn+H shows every key. Hold Esc to quit.\n\nYour session and keys stay on the device in ~/.local/share/matrixzero.",
+  "description": "MatrixZero is a full Matrix client for the Cardputer Zero. Sign in to matrix.org or your own homeserver and chat straight from the keyboard.\n\nWhat it can do:\n- Sign in with a password, or approve the sign-in on your phone with a QR code\n- Rooms, direct messages and invites, with unread counts, pinning and search\n- End-to-end encryption, the same as Element and FluffyChat\n- Verify this device from your phone by comparing emoji\n- Unlock older encrypted messages with your recovery key\n- Reply, edit, delete and react\n- Take a photo with the camera and send it, and view images full screen\n- Record and send voice messages, and play audio in the chat\n- File names on photos, audio and documents\n- Emoji in names and messages\n- Rooms and messages are saved, so it opens fast\n\nKeys: 4 Menu, 5 React (Pin on the room list), 6 Reply (Find on the room list), 7 Help, 8 Settings. f z x c move around. Fn+H shows every key. Hold Esc to quit.\n\nYour session and keys stay on the device in ~/.local/share/matrixzero.",
   "license": "GPL-3.0-only",
   "source_repo": "https://github.com/Z3R0C1PH3R/MatrixZero",
   "icon": "store-icon.png",
@@ -32,5 +32,5 @@
     "github": "Z3R0C1PH3R"
   },
   "published_at": "2026-11-22T15:41:14+00:00",
-  "updated_at": "2026-12-23T19:22:35+00:00"
+  "updated_at": "2026-12-23T20:11:40+00:00"
 }
