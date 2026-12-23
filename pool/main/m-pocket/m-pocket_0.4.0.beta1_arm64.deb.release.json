@@ -1,0 +1,11 @@
+{
+  "filename": "m-pocket_0.4.0.beta1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/DavisW9-969d3c6e-6e0e-49c2-9143-5bcbd5026937__m-pocket_0.4.0.beta1_arm64.deb",
+  "sha256": "25f83e2723b51902ce2f11105921f145617dfb03f22677705a7ecdf14bda7204",
+  "size": 834170,
+  "package": "m-pocket",
+  "version": "0.4.0~beta1",
+  "architecture": "arm64",
+  "uploaded_by": "DavisW9",
+  "uploader_email": "davisw9@users.noreply.github.com"
+}
