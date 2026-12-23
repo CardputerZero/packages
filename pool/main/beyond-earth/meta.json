@@ -1,0 +1,45 @@
+{
+  "title": "Beyond Earth",
+  "summary": "Lead a living pixel-art civilization from its first towns to Mars.",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/04-map.png",
+    "screenshots/05-town.png",
+    "screenshots/08-person-menu.png",
+    "screenshots/18-mars.png",
+    "screenshots/22-dragons.png",
+    "screenshots/31-works.png"
+  ],
+  "description": "Beyond Earth is a civilization game about a living world you can zoom into, down to one person.\n\nThe pixel-art map shows four nations with their borders, roads, boats and cities. Day turns to night across the map, and the cities light up. Open a city to watch the town: weather, seasons, traffic, and people who walk between home and work. Meet them one by one, help them, follow their families, send them to the academy or to space, or make them governor.\n\nCities run themselves. You choose what each one works on, build what you want sooner, pick the science to aim for, pass laws, race your rivals to eight great works, answer the events that need a ruler, deal with three rivals (gifts, trade pacts, war and peace) and take one goal at a time: discover Rocketry, launch a satellite, build a Moon base, land a crew on Mars, and found a Mars base that lives on its own.\n\nFour eras play and look differently: Space Age, Age of Dragons, Age of Sail and After the Fall, each with its own words, raids and four-chapter story. Choose the map (continents, islands, one land, ice age) and the kind of rivals. 28 achievements.\n\nMade for the keyboard: arrows (or F X Z C) move, Enter opens, Esc goes back, Space pauses, 1 2 3 set the speed, R opens your realm, H shows help. The game saves itself every minute and when you leave.\n\nNo network, no accounts. In English.",
+  "locales": {
+    "zh-CN": {
+      "title": "Beyond Earth",
+      "summary": "带领一个鲜活的像素文明，从最初的城镇走向火星"
+    },
+    "ar": {
+      "title": "Beyond Earth",
+      "summary": "قُد حضارة حيّة برسوم البكسل من مدنها الأولى إلى المريخ"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+  "icon": "beyond-earth-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "BYND",
+  "author": {
+    "github": "Moo93egy",
+    "display_name": "Osama"
+  },
+  "published_at": "2026-12-23T09:18:10+00:00",
+  "updated_at": "2026-12-23T09:18:10+00:00"
+}
