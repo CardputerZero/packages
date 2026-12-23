@@ -1,0 +1,38 @@
+{
+  "title": "Calculator Classic",
+  "summary": "Classic 44-key scientific calculator with trig/log functions & key sounds.",
+  "description": "Calculator Classic preserves the original full-keypad scientific calculator edition for M5Stack CardputerZero.\n\nHighlights:\n- Full Visual 44-Key Scientific Grid: iOS-inspired dark charcoal & bright orange accent buttons displaying numbers, operators, parentheses, trig (sin/cos/tan/asin/acos/atan/sinh/cosh/tanh), logarithms (ln/log), powers (x^2/x^3/x^y/10^x/e^x), sqrt, 1/x, factorial (!), abs, pi, e, Rand, Ans, and 2nd-function shift.\n- Native CardputerZero Hardware Keyboard Support: direct numeric & operator entry with dynamic TCA8418 keymap loading (/usr/share/keymaps/tca8418_keypad_m5stack_keymap.map), directional navigation across the on-screen button matrix, short Backspace to delete, long Backspace to clear.\n- Melodic Key Feedback: subtle musical tone cues per digit and operator key.\n- Coexists cleanly alongside the built-in minimal Calculator without package or file conflicts.",
+  "locales": {
+    "ja": {
+      "description": "CardputerZero 初期のフルキーパッド関数電卓を最新ファームウェア（panel-mipi-dbid / TCA8418）対応で復活させたクラシック版。三角・対数・べき乗・階乗・Ans・2nd シフトに対応します。",
+      "summary": "クラシック44キー関数電卓。三角関数・対数・べき乗・TCA8418キーマップ対応。",
+      "title": "Calculator Classic"
+    },
+    "zh-CN": {
+      "description": "经典科学计算器（Calculator Classic）保留并升级了 CardputerZero 最早期的满屏 44 键科学计算器版本，并与系统极简版计算器独立共存、互不冲突。\n\n主要特性：\n- 经典 iOS 风格 4×11 可视化按键矩阵：深灰与橙色高对比功能键，支持三角/反三角/双曲函数、ln/log 对数、平方/立方/任意幂、阶乘、倒数、绝对值、π/e、随机数 Rand、Ans 上次结果及 2nd 切换。\n- 完整适配 CardputerZero 实体键盘：支持数字与运算符直接输入、自动加载 TCA8418 符号键位映射、方向键在虚拟按键间移动高亮选中、短按退格删除、长按清空。\n- 轻脆音阶按键反馈：数字键与功能键配有柔和提示音。",
+      "summary": "经典 44 键可视化科学计算器：三角/对数/幂运算、Deg/Rad 与按键音效。",
+      "title": "经典科学计算器"
+    }
+  },
+  "categories": [
+    "System Tools",
+    "Education"
+  ],
+  "license": "MIT",
+  "source_repo": "https://github.com/zhuzhe1983/cp0-Calculator0",
+  "icon": "share/images/cp0-calculator0.png",
+  "screenshots": [
+    "store/screenshots/01-idle.png",
+    "store/screenshots/02-sin30.png",
+    "store/screenshots/03-formula.png"
+  ],
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  }
+}
