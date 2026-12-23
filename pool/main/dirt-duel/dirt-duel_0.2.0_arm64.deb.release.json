@@ -1,0 +1,11 @@
+{
+  "filename": "dirt-duel_0.2.0_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/dirt-duel_0.2.0_arm64.deb",
+  "sha256": "3647f7ef7b5c4378748147d552a72c0a5c09acde3dc194c887e101716627a29f",
+  "size": 515062,
+  "package": "dirt-duel",
+  "version": "0.2.0",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "m9osama@gmail.com"
+}
