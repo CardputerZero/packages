@@ -1,0 +1,11 @@
+{
+  "filename": "adsb-radar_0.9_arm64.deb",
+  "url": "https://github.com/ak-rex/packages/releases/download/czdev-buffer/adsb-radar_0.9_arm64.deb",
+  "sha256": "9cd8b0c97318567e38c1e421b4de97fa71b4822eca9f6d343fdbbeb83be06b15",
+  "size": 754896,
+  "package": "adsb-radar",
+  "version": "0.9",
+  "architecture": "arm64",
+  "uploaded_by": "ak-rex",
+  "uploader_email": "rex@linux.com"
+}
