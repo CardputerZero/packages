@@ -1,0 +1,11 @@
+{
+  "filename": "cardputer-kbd_1.0.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/CharlexH-c17687dc-4cc4-44ba-a44f-5100836e8770__cardputer-kbd_1.0.0_arm64.deb",
+  "sha256": "89a3390376be3c2ffd009c6ab78ffdeaa44e2fb72dbea379d6b4bb266eadafd2",
+  "size": 100892,
+  "package": "cardputer-kbd",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "CharlexH",
+  "uploader_email": "charlexh@users.noreply.github.com"
+}

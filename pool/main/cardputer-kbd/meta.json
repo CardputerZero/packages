@@ -1,0 +1,36 @@
+{
+  "title": "Pocket Keyboard",
+  "summary": "USB & Bluetooth keyboard with voice input and Hold-TAB lock",
+  "description": "Turn M5Stack CardputerZero into a plug-and-play USB HID + Bluetooth LE (HOGP) keyboard and voice input terminal for car head units, smart TVs, game consoles, headless Linux servers, Mac, iPad, iPhone, Windows, and Android — with zero client-side companion software required.\\n\\nHighlights:\\n- Dual-mode USB HID (Boot Keyboard + Consumer Media Keys) & BLE HOGP (multi-device bonding, fast auto-reconnect, FN+J cycling)\\n- Pure-HID Voice Input (single-tap CTRL Mod-Tap, configurable): onboard mic -> cloud ASR -> offline 20,992-char Chinese-to-Pinyin + auto-Space commit. Built-in QR Web Setup (FN+H -> Voice Setup) lets you configure a free SiliconFlow (FunAudioLLM/SenseVoiceSmall), Groq, or OpenAI-compatible API key right from your phone without SSH.\\n- Complete 3-layer CardputerZero mapping (Normal / 32 SYM symbols / FN F-keys, arrows & media), automatic Apple/PC Alt-key mapping, and Hold-TAB 3s screen lock keeping USB/BLE alive.",
+  "categories": [
+    "System Tools",
+    "Hardware & IoT"
+  ],
+  "license": "Apache-2.0",
+  "share_code": "CKBD",
+  "source_repo": "https://github.com/CharlexH/cardputer-kbd",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": true
+  },
+  "author": {
+    "display_name": "Charlex",
+    "github": "CharlexH"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "cardputer-kbd_icon.png",
+  "published_at": "2026-12-23T06:08:15+00:00",
+  "updated_at": "2026-12-23T06:08:15+00:00"
+}
