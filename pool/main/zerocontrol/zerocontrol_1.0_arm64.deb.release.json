@@ -1,0 +1,11 @@
+{
+  "filename": "zerocontrol_1.0_arm64.deb",
+  "url": "https://github.com/Einnovoeg/packages/releases/download/czdev-buffer/zerocontrol_1.0_arm64.deb",
+  "sha256": "5695e7d6fa64f13e10225f0e517ba0d55520e57c95d4ae4f25e8a08f5152563e",
+  "size": 25690,
+  "package": "zerocontrol",
+  "version": "1.0",
+  "architecture": "arm64",
+  "uploaded_by": "Einnovoeg",
+  "uploader_email": "Einnovoeg@users.noreply.github.com"
+}
