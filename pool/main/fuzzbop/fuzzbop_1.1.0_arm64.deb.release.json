@@ -1,0 +1,11 @@
+{
+  "filename": "fuzzbop_1.1.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/ssdjmjro-b4e8e200-0cba-49d0-b910-746c039f0d21__fuzzbop_1.1.0_arm64.deb",
+  "sha256": "9954631a8d0b9c536d84356633cf2f05523746eda8babc1d6db9cf9f12c343d6",
+  "size": 77324,
+  "package": "fuzzbop",
+  "version": "1.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "ssdjmjro",
+  "uploader_email": "ssdjmjro@users.noreply.github.com"
+}
