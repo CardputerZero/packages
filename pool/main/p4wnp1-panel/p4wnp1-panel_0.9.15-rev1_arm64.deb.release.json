@@ -1,0 +1,11 @@
+{
+  "filename": "p4wnp1-panel_0.9.15-rev1_arm64.deb",
+  "url": "https://github.com/at0m-b0mb/packages/releases/download/czdev-buffer/p4wnp1-panel_0.9.15-rev1_arm64.deb",
+  "sha256": "a8f9c9053af12b14767e15faae35477270d427447ffbc2000574752e2a4c2ebe",
+  "size": 13390134,
+  "package": "p4wnp1-panel",
+  "version": "0.9.15-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "at0m-b0mb",
+  "uploader_email": "at0m-b0mb@users.noreply.github.com"
+}
