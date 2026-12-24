@@ -1,0 +1,33 @@
+{
+  "title": "0lab",
+  "summary": "Write grooves and arrange songs on CardputerZero.",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/seq-poly.png",
+    "screenshots/eng-synth.png",
+    "screenshots/track-type.png",
+    "screenshots/mixer.png"
+  ],
+  "description": "A keyboard-controlled groovebox with up to 32 tracks for AMY synths, Schwung drums, installed LV2 instruments and external MIDI. Arrange independent patterns and chains into songs, automate controls, sync external gear and record stereo WAV.",
+  "license": "GPL-3.0-only",
+  "source_repo": "https://github.com/areichow/0lab",
+  "icon": "0lab.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "0lab",
+  "author": {
+    "display_name": "Aaron Reichow",
+    "github": "areichow"
+  },
+  "published_at": "2026-12-24T17:00:12+00:00",
+  "updated_at": "2026-12-24T17:00:12+00:00"
+}
