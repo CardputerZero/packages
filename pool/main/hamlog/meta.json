@@ -10,7 +10,7 @@
     "screenshots/3.png",
     "screenshots/4.png"
   ],
-  "description": "Portable Ham Radio QSO logger for Cardputer Zero with ADIF export, band statistics, multi-language UI, country flags, and HamDB/QRZ callsign lookup.",
+  "description": "Portable Ham Radio QSO logger for Cardputer Zero with ADIF export, band statistics, multi-language UI, country flags, and HamDB/QRZ callsign lookup. SOTA, POTA and contest modes with dupe check per band and mode. New in 0.1.2: battery saving with automatic display off, status bar with clock and battery level, cleaner layout with last QSO and today's count, standard ADIF modes and submodes, more bands, and many fixes so no QSO gets lost. Existing logs keep working.",
   "locales": {
     "de": {
       "summary": "Amateurfunk-Logger mit ADIF-Export und Rufzeichenabfrage"
@@ -40,5 +40,5 @@
     "display_name": "Gurkenwerfer"
   },
   "published_at": "2026-11-19T23:54:06+00:00",
-  "updated_at": "2026-11-20T22:40:50+00:00"
+  "updated_at": "2026-12-24T12:45:13+00:00"
 }
