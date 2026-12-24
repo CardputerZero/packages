@@ -12,7 +12,7 @@
     "screenshots/12-movies.png",
     "screenshots/16-show.png"
   ],
-  "description": "IPTV SmartZeros is an IPTV player made for the 320x170 screen and the keyboard of the Cardputer Zero. Add your provider as an Xtream Codes login (server, user name, password) or an M3U / M3U8 playlist link with an optional XMLTV guide, and keep as many profiles as you like.\n\nLive TV shows categories, channel logos and what is on now and next, with a full programme guide and catch-up for channels that keep an archive. Zap with Up/Down, jump to a channel by number, and go back to the last channel with Backspace. Movies and Series come as poster walls with plot, cast, rating and runtime, seasons and episodes, resume points and autoplay of the next episode. Favorites, recently watched and search work across live TV, movies and series.\n\nVideos play on the built-in screen or, with a monitor on the HDMI port, full screen with sound on the monitor or the Cardputer.\n\nSmartZeros provides no channels or content: you need a subscription or playlist from your own provider. Try it without one: start with SMARTZEROS_DEMO=1 for a demo provider. SmartZeros is an unofficial app, not affiliated with or endorsed by IPTV Smarters or any IPTV provider.",
+  "description": "IPTV SmartZeros is an IPTV player made for the 320x170 screen and the keyboard of the Cardputer Zero. Add your provider as an Xtream Codes login (server, user name, password) or an M3U / M3U8 playlist link with an optional XMLTV guide, and keep as many profiles as you like.\n\nLive TV shows categories, channel logos and what is on now and next, with a full programme guide and catch-up for channels that keep an archive. Zap with Up/Down, jump to a channel by number, and go back to the last channel with Backspace. Movies and Series come as poster walls with plot, cast, rating and runtime, seasons and episodes, resume points and autoplay of the next episode. Favorites, recently watched and search work across live TV, movies and series; press / to search inside one category and R to refresh the lists from your provider.\n\nVideos play on the built-in screen or, with a monitor on the HDMI port, full screen with sound on the monitor or the Cardputer, and the monitor stays with the app while you change channels.\n\nSmartZeros provides no channels or content: you need a subscription or playlist from your own provider. Try it without one: start with SMARTZEROS_DEMO=1 for a demo provider. SmartZeros is an unofficial app, not affiliated with or endorsed by IPTV Smarters or any IPTV provider.",
   "locales": {
     "zh-CN": {
       "title": "IPTV SmartZeros",
@@ -41,5 +41,5 @@
     "display_name": "Osama"
   },
   "published_at": "2026-12-14T11:16:27+00:00",
-  "updated_at": "2026-12-14T11:16:27+00:00"
+  "updated_at": "2026-12-24T22:19:31+00:00"
 }
