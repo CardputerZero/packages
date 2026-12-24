@@ -1,0 +1,11 @@
+{
+  "filename": "seesay_1.1.0-rev1_arm64.deb",
+  "url": "https://github.com/xnppnx/packages/releases/download/czdev-buffer/seesay_1.1.0-rev1_arm64.deb",
+  "sha256": "96fdf330f773e9d638515f734faa311b2156f6ced7beb1dc1d9c591912b9e92c",
+  "size": 191649408,
+  "package": "seesay",
+  "version": "1.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "xnppnx",
+  "uploader_email": "xnppnx@users.noreply.github.com"
+}
