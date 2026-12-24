@@ -10,7 +10,7 @@
     "screenshots/seesay-result.png",
     "screenshots/seesay-keys.png"
   ],
-  "description": "SeeSay is a completely offline visual assistant for blind and low-vision users. Point the camera, press one button, and hear what is in front of you plus any text you are facing. No account, no internet, no recording. Just point, shoot, and listen.",
+  "description": "SeeSay is a completely offline visual assistant for blind and low-vision users. Point the camera, press one button, and hear a consistent, natural female voice describe what is in front of you plus any text you are facing - with especially natural Chinese speech. No account, no internet, no recording. Just point, shoot, and listen.",
   "license": "Apache-2.0",
   "source_repo": "https://github.com/xnppnx/seesay",
   "icon": "seesay.png",
@@ -30,5 +30,5 @@
     "email": "xnppnx@126.com"
   },
   "published_at": "2026-11-21T11:54:55+00:00",
-  "updated_at": "2026-11-21T11:54:55+00:00"
+  "updated_at": "2026-12-24T14:20:00+00:00"
 }
