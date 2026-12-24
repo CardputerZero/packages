@@ -1,0 +1,11 @@
+{
+  "filename": "cardspot_0.2.0-1_arm64.deb",
+  "url": "https://github.com/MrJoshMurray/packages/releases/download/czdev-buffer/cardspot_0.2.0-1_arm64.deb",
+  "sha256": "89f306aeed6a170107849762da7de2786ebb79d3b57bd8aa3d239ac9ff4d68ef",
+  "size": 4134222,
+  "package": "cardspot",
+  "version": "0.2.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "MrJoshMurray",
+  "uploader_email": "MrJoshMurray@users.noreply.github.com"
+}
