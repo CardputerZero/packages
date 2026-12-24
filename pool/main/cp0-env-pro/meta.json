@@ -1,0 +1,31 @@
+{
+  "title": "ENV Pro",
+  "summary": "Native GUI Air Quality, VOC & Weather Monitor with Live Graphs for Unit ENV-Pro",
+  "description": "ENV Pro is a native framebuffer graphical dashboard (320x170) built specifically for M5Stack CardputerZero and the Unit ENV-Pro environmental sensor (Bosch BME688).\r\n\r\nKEY FEATURES\r\n- Dual-Port Auto-Detection: Automatically scans all I2C buses and switches the Grove multiplexer so Unit ENV-Pro works out of the box on both the Cap CC1101 Grove port and the side CardputerZero Grove port.\r\n- Smart Power Management: Automatically enables the 5V external power rail on startup and turns it off on exit to save battery life.\r\n- Three Interactive Views:\r\n  1. Dashboard: Real-time temperature, relative humidity, barometric pressure, estimated altitude, Indoor Air Quality (IAQ %) score, gas resistance (kOhm), and live sparklines.\r\n  2. Temperature Trend Graph: Full-screen line chart with automatic min/max scaling.\r\n  3. Air Quality / VOC Graph: Full-screen 0–100% IAQ history chart for tracking air purity and volatile organic compounds.\r\n- Ergonomic Soft-Key Bar: Bottom UI pills aligned directly above physical keys [4], [5], [6], [7], and [8] (+ ESC):\r\n  * [4] Switch Views (Dashboard / Temp Graph / Air Graph)\r\n  * [5] Toggle Audible & Visual VOC Alert (triggers when IAQ drops below 40%)\r\n  * [6] Toggle CSV Data Logging (saves timestamped readings to ~/env_pro_log.csv)\r\n  * [7] Calibrate Clean-Air Baseline (or Retry 5V & Rescan I2C)\r\n  * [8] / [ESC] Instant exit back to APPLaunch\r\n\r\nHARDWARE REQUIREMENTS\r\n- M5Stack CardputerZero\r\n- M5Stack Unit ENV-Pro (Bosch BME688, I2C address 0x77 / 0x76) connected to either the Cap CC1101 Grove port or the side Grove port.",
+  "categories": [
+    "Hardware & IoT"
+  ],
+  "license": "MIT",
+  "share_code": "ENVP",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "ViFi",
+    "github": "ViiFii"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "cp0-env-pro_icon.png",
+  "published_at": "2026-12-24T11:15:37+00:00",
+  "updated_at": "2026-12-24T11:15:37+00:00"
+}

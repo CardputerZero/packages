@@ -1,0 +1,11 @@
+{
+  "filename": "cp0-env-pro_2.3.1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/ViiFii-5f335c50-ceff-4a9c-9c32-a1553a894055__cp0-env-pro_2.3.1_arm64.deb",
+  "sha256": "c1ccc6903b76b723255e1cacf4b2b9bc758b9647de7f0919e9ba6a20092dfe44",
+  "size": 8986,
+  "package": "cp0-env-pro",
+  "version": "2.3.1",
+  "architecture": "arm64",
+  "uploaded_by": "ViiFii",
+  "uploader_email": "viifii@users.noreply.github.com"
+}
