@@ -1,0 +1,35 @@
+{
+  "title": "DabTimer Zero",
+  "summary": "Three-phase timer for CardputerZero with spoken countdown and OBS link",
+  "description": "DabTimer Zero is a three-phase heat, cool, and dab timer for the M5Stack CardputerZero running Linux with APPLaunch. Choose Low & Slow, Balanced, or Big Clouds, or set each phase from 0 to 999 seconds. Start, pause, resume, and reset from the built-in keyboard.\r\n\r\nWith sound enabled, DabTimer Zero speaks the last five seconds of each phase. Longer phases play a start cue, and the timer plays a completion cue. Press M to mute. The current timer is saved locally and restored after a restart.\r\n\r\nThe optional local link lets a paired phone or browser control the same timer. Pair with a QR code or six-digit code, and add a read-only timer overlay to OBS. The timer works offline; OBS is optional.\r\n\r\nRequires a Linux CardputerZero with APPLaunch. Audio uses aplay from alsa-utils. The original ESP32 Cardputer and Cardputer ADV use a different platform.",
+  "categories": [
+    "Creative & Office",
+    "Lifestyle"
+  ],
+  "license": "MIT",
+  "share_code": "DABZ",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "dag nazty",
+    "github": "dagnazty"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "dabtimer-zero_icon.png",
+  "published_at": "2026-12-24T06:57:27+00:00",
+  "updated_at": "2026-12-24T06:57:27+00:00"
+}
