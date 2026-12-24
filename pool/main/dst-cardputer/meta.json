@@ -12,11 +12,11 @@
     "screenshots/4-voice.png",
     "screenshots/5-commands.png"
   ],
-  "description": "A terminal AI agent for the 53x12 Cardputer Zero panel, a fork of MarsTechHAN/deepseek-harness-tui-cardputer. Bring your own DeepSeek (or OpenAI-compatible) API key. Shell, file editing, web and device tools with Claude-Code-style permissions and plan mode; task sub-agents; multiple-choice questions; hold-Tab voice input; camera, IR and IMU tools. Keeps running in the background when you go home and chimes when it needs you. Unofficial: not affiliated with DeepSeek or M5Stack. GPL-3.0.",
+  "description": "A terminal AI agent for the 53x12 Cardputer Zero panel, a fork of MarsTechHAN/deepseek-harness-tui-cardputer. Bring your own DeepSeek (or OpenAI-compatible) API key. Shell, file editing, web and device tools with Claude-Code-style permissions and plan mode; parallel task sub-agents; multiple-choice questions with multi-select; built-in Chinese pinyin input (Ctrl+G); hold-Tab voice input; camera, IR and IMU tools. Keeps running in the background when you go home and chimes when it needs you. Unofficial: not affiliated with DeepSeek or M5Stack. GPL-3.0.",
   "locales": {
     "zh-CN": {
       "title": "DeepSeek TUI",
-      "summary": "DeepSeek Harness (DSH) 的 Cardputer Zero 终端版（非官方）"
+      "summary": "DeepSeek Harness (DSH) 的 Cardputer Zero 终端版，内置拼音输入法（非官方）"
     }
   },
   "license": "GPL-3.0-only",
@@ -37,5 +37,5 @@
     "display_name": "v0id-byte"
   },
   "published_at": "2026-12-14T13:50:35+00:00",
-  "updated_at": "2026-12-14T13:50:35+00:00"
+  "updated_at": "2026-12-24T02:25:28+00:00"
 }
