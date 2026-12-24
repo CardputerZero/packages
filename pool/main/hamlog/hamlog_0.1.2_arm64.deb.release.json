@@ -1,0 +1,11 @@
+{
+  "filename": "hamlog_0.1.2_arm64.deb",
+  "url": "https://github.com/stefexec/packages/releases/download/czdev-buffer/hamlog_0.1.2_arm64.deb",
+  "sha256": "e7661d0968177b5ece6517070ac26e468b05234f1ce0970be7755543787ca44b",
+  "size": 2232764,
+  "package": "hamlog",
+  "version": "0.1.2",
+  "architecture": "arm64",
+  "uploaded_by": "stefexec",
+  "uploader_email": "stefexec@users.noreply.github.com"
+}
