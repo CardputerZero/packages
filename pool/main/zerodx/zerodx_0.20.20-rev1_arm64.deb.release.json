@@ -1,0 +1,11 @@
+{
+  "filename": "zerodx_0.20.20-rev1_arm64.deb",
+  "url": "https://github.com/bizkut/packages/releases/download/czdev-buffer/zerodx_0.20.20-rev1_arm64.deb",
+  "sha256": "b794cbdfd258f14d9b2b5a0fd450ad1b456bb41ce7eb237d42dc6aff88de3245",
+  "size": 12119528,
+  "package": "zerodx",
+  "version": "0.20.20-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "bizkut",
+  "uploader_email": "hasanuddin.abakar@gmail.com"
+}
