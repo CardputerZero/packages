@@ -1,0 +1,11 @@
+{
+  "filename": "quadtop_0.1.2_all.deb",
+  "url": "https://github.com/mattjoyce/quadtop/releases/download/v0.1.2/quadtop_0.1.2_all.deb",
+  "sha256": "603fcfd855f78d8c6cfe08691e69a21f27a1a822091b9a533488d55dec102dd1",
+  "size": 38864,
+  "package": "quadtop",
+  "version": "0.1.2",
+  "architecture": "all",
+  "uploaded_by": "mattjoyce",
+  "uploader_email": "mattjoyce@users.noreply.github.com"
+}
