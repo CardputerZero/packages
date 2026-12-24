@@ -1,0 +1,11 @@
+{
+  "filename": "meshcore-companion_1.19.0.gui0.3.4_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/narcolo-35c2c9d6-6a76-4df5-8293-ef7d26cf7400__meshcore-companion_1.19.0.gui0.3.4_arm64.deb",
+  "sha256": "e2eeb43bbf6cff23b2210046edde978f4b98d6d328fb3abfd10df86c0b298dc3",
+  "size": 1381106,
+  "package": "meshcore-companion",
+  "version": "1.19.0.gui0.3.4",
+  "architecture": "arm64",
+  "uploaded_by": "narcolo",
+  "uploader_email": "narcolo@users.noreply.github.com"
+}
