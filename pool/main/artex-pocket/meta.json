@@ -1,0 +1,34 @@
+{
+  "title": "ARTEX Pocket",
+  "summary": "Full ARTEX pentest control from Cardputer Zero",
+  "categories": [
+    "Security",
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/01-dashboard.png",
+    "screenshots/02-task.png",
+    "screenshots/03-approval.png",
+    "screenshots/04-finding.png"
+  ],
+  "description": "Operator console for a self-hosted ARTEX server: tasks, live activity, approval gate, findings and evidence, traffic, chat and reports, with field capture tools.",
+  "license": "AGPL-3.0-only",
+  "source_repo": "https://github.com/NaustudentX18/artex-pocket",
+  "icon": "artex-pocket.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ARTX",
+  "author": {
+    "github": "NaustudentX18",
+    "display_name": "NaustudentX18"
+  },
+  "published_at": "2026-12-24T02:46:59+00:00",
+  "updated_at": "2026-12-24T02:46:59+00:00"
+}

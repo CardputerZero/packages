@@ -1,0 +1,11 @@
+{
+  "filename": "artex-pocket_0.1.0-rev1_arm64.deb",
+  "url": "https://github.com/NaustudentX18/packages/releases/download/czdev-buffer/artex-pocket_0.1.0-rev1_arm64.deb",
+  "sha256": "7c863ab1128fa39cbd0eb4bb88e9b526d5d23d130eed092f319ad72d473838f5",
+  "size": 1805276,
+  "package": "artex-pocket",
+  "version": "0.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "NaustudentX18",
+  "uploader_email": "NaustudentX18@users.noreply.github.com"
+}
