@@ -1,0 +1,11 @@
+{
+  "filename": "phimtho_0.1.9-rev1_arm64.deb",
+  "url": "https://github.com/shrimpapplepro/packages/releases/download/czdev-buffer/phimtho_0.1.9-rev1_arm64.deb",
+  "sha256": "9cb3c70148388f9c3996c7b7b6071aa03220f70154541d84d8ae53073fc37f8f",
+  "size": 1790910,
+  "package": "phimtho",
+  "version": "0.1.9-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "shrimpapplepro",
+  "uploader_email": "shrimpapplepro@users.noreply.github.com"
+}
