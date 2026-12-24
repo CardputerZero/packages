@@ -1,0 +1,11 @@
+{
+  "filename": "c0-video-remote_0.2.1_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/BrathonBai-4164d5ec-8f76-4009-9e40-f93bf927793b__c0-video-remote_0.2.1_all.deb",
+  "sha256": "759420d264f2bbeed1c6e0268402a5fe8ddfe468322e65a796bf21dd3eeb77ae",
+  "size": 134440,
+  "package": "c0-video-remote",
+  "version": "0.2.1",
+  "architecture": "all",
+  "uploaded_by": "BrathonBai",
+  "uploader_email": "brathonbai@users.noreply.github.com"
+}
