@@ -1,0 +1,11 @@
+{
+  "filename": "iptv-smartzeros_0.3.1_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/iptv-smartzeros_0.3.1_arm64.deb",
+  "sha256": "1e3b001d51e91e612c10f23a331856278cb5ad772e57d76ee2b7eade1bb7aba3",
+  "size": 1952522,
+  "package": "iptv-smartzeros",
+  "version": "0.3.1",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "Moo93egy@users.noreply.github.com"
+}
