@@ -1,0 +1,48 @@
+{
+  "title": "ZeroLab",
+  "summary": "Pi-hole, Proxmox, Docker, TrueNAS, Home Assistant and more as coloured tiles",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/dashboard-en.png",
+    "screenshots/dashboard-page2-fr.png",
+    "screenshots/detail-en.png",
+    "screenshots/services-en.png",
+    "screenshots/picker-fr.png"
+  ],
+  "description": "ZeroLab is a homelab dashboard for the CardputerZero. Each service is a coloured tile: its state, a key figure and a short line of detail, refreshed in the background. Tiles are shown in a grid of 6 per page on the built-in screen (9 per page on the external 320x240 screen of the flip-up display kit), or as a list.\n\nWidgets cover Pi-hole (v5 and v6), AdGuard Home, Docker (TCP or unix socket), Uptime Kuma, Proxmox VE, Home Assistant, TrueNAS, Speedtest Tracker, TLS certificate expiry, Sonarr, Radarr, Lidarr, Readarr, Prowlarr, qBittorrent, Jellyseerr and Overseerr, plus generic HTTP and TCP checks. Pi-hole can be paused from the tile; Home Assistant entities can be picked from a list.\n\nServices are described in a JSON file (comments allowed), or added on the device with the Services screen (S): Proxmox, Home Assistant and TrueNAS sign-in creates a token for ZeroLab, and the token is kept in a file readable only by you. Press H for the help, K to test a connection, F2 to change the language, T for the light theme.\n\nInterface in English, French, Japanese and Simplified Chinese.",
+  "locales": {
+    "fr": {
+      "title": "ZeroLab",
+      "summary": "Pi-hole, Proxmox, Docker, TrueNAS, Home Assistant et plus, en tuiles colorées"
+    },
+    "ja": {
+      "title": "ZeroLab",
+      "summary": "Pi-hole、Proxmox、Docker、TrueNAS、Home Assistant など、カラフルなタイルで表示するホームラボ・ダッシュボード"
+    },
+    "zh-CN": {
+      "title": "ZeroLab",
+      "summary": "Pi-hole、Proxmox、Docker、TrueNAS、Home Assistant 等服务，以彩色方块显示"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/sukoshi1507/ZeroLab",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "ZLAB",
+  "author": {
+    "github": "sukoshi1507",
+    "display_name": "sukoshi1507"
+  },
+  "published_at": "2026-12-25T20:30:42+00:00",
+  "updated_at": "2026-12-25T20:30:42+00:00"
+}
