@@ -1,0 +1,34 @@
+{
+  "title": "Honeypot",
+  "summary": "Poses as weak devices and catches intruders inside your network.",
+  "categories": [
+    "Security"
+  ],
+  "screenshots": [
+    "screenshots/home.png",
+    "screenshots/attacker.png",
+    "screenshots/log.png",
+    "screenshots/settings.png",
+    "screenshots/start.png"
+  ],
+  "description": "Is something inside your network compromised? Honeypot poses as a file server, a database or a camera, under a name worth attacking. Nobody at home has a reason to log in to it, so whoever does is worth a look. It names the device, logs every login, query and command, and tells you on the screen and by Telegram.\n\nIt also sees port scans, network sweeps and a device that poses as your router. Use it only on a network you own or may test.\n\nGh0st OS is recommended for the best performance.",
+  "license": "MIT",
+  "source_repo": "https://github.com/therezor/cardputer-honeypot",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": true,
+    "external_display": true
+  },
+  "share_code": "HNYP",
+  "author": {
+    "github": "therezor",
+    "display_name": "therezor"
+  },
+  "published_at": "2026-12-25T21:44:05+00:00",
+  "updated_at": "2026-12-25T21:44:05+00:00"
+}
