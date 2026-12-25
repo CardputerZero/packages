@@ -1,0 +1,49 @@
+{
+  "title": "Zero Punch",
+  "summary": "Punch the air. Rex the boxer scores it, then insults you out loud.",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/1-home.png",
+    "screenshots/2-hit-me.png",
+    "screenshots/3-pow.png",
+    "screenshots/4-brutal.png",
+    "screenshots/5-stats.png",
+    "screenshots/6-warning.png"
+  ],
+  "description": "Hold your CardputerZero tight, punch the air, and find out what Rex thinks of it. The motion sensor estimates how fast your hand was, and Rex, your very rude sparring partner, takes it from there.\n\n- A score from 0 to 999 for every punch, from Pathetic to Brutal.\n- Rex yawns, laughs, flinches, sees stars or goes down, and always has something to say: 66 spoken lines.\n- Stats: speed, push, brake, reach, time to top speed, wrist twist and a speed graph.\n- Top 5 with three-letter names, kept on the device. Beat Rex, or at least Mum.\n- Throw it and he notices. Zero points.\n\nSafety first: DON'T THROW IT. Hold tight, use a wrist strap, unplug every cable, keep 2 m clear around you, and punch only air. Stop if anything hurts. You use it at your own risk: if you fling it, that is on you. The warning screen changes colour slowly.\n\nGood to know: the numbers are estimates for fun, not a real measurement of force. Fast punches go past what the sensor can read; those numbers get a +.\n\nNeeds the motion sensor, so it does not work on the CardputerZero-Lite. No network, no background service, no root. Rex's voice was made with AI (Qwen3-TTS).\n\nKeys: Enter punch, Tab scores or stats, M mute, Esc back or quit.",
+  "locales": {
+    "zh-CN": {
+      "title": "Zero Punch",
+      "summary": "对着空气出拳，拳击手 Rex 给你打分，还会开口损你。"
+    },
+    "zh-TW": {
+      "title": "Zero Punch",
+      "summary": "對著空氣出拳，拳擊手 Rex 幫你打分數，還會開口嗆你。"
+    },
+    "ja": {
+      "title": "Zero Punch",
+      "summary": "空気にパンチ。ボクサーのレックスが採点して、声で煽ってくる。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/sl01220/zero-punch",
+  "icon": "icon-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": true,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "PNCH",
+  "author": {
+    "github": "sl01220",
+    "display_name": "sl01220"
+  },
+  "published_at": "2026-12-25T01:31:37+00:00",
+  "updated_at": "2026-12-25T01:31:37+00:00"
+}
