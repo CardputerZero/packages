@@ -1,0 +1,49 @@
+{
+  "title": "ZeroTorrent",
+  "summary": "Light BitTorrent client: magnets, LocalSend, watched folder, runs screen off",
+  "categories": [
+    "Media",
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/list-en.png",
+    "screenshots/incoming-en.png",
+    "screenshots/detail-en.png",
+    "screenshots/help-title-en.png",
+    "screenshots/help-swarm-en.png"
+  ],
+  "description": "Download and share torrents on the CardputerZero, from its keyboard or from your phone: type a magnet link, drop a .torrent file in ~/Downloads/torrents/watch, share a .torrent or a magnet link with LocalSend (each transfer is asked on screen), or use the phone page in your browser (off by default, protected by a code).\n\nTransfers go on with the screen off or behind another app. The list shows progress, speeds, peers and time left; the detail screen tells everything about a torrent. Settings: download folder, speed limits (applied at once), peers per torrent, port, UPnP, LocalSend, phone page. Seeding goes on after 100 %. About 16 MB of memory.\n\nThe help is a little demo with the CardputerZero in 3D and its own chiptune. Arrows also without Fn (f x z c). Interface in French, English, Japanese and Simplified Chinese (F2). Engine: librqbit.\n\nMeant for free and legal content, such as Linux images and Creative Commons films.",
+  "locales": {
+    "fr": {
+      "title": "ZeroTorrent",
+      "summary": "Client BitTorrent léger : magnets, LocalSend, dossier surveillé, écran éteint"
+    },
+    "ja": {
+      "title": "ZeroTorrent",
+      "summary": "軽量 BitTorrent クライアント：マグネット、LocalSend、監視フォルダ、画面オフでも継続"
+    },
+    "zh-CN": {
+      "title": "ZeroTorrent",
+      "summary": "轻量 BitTorrent 客户端：磁力链接、LocalSend、监视文件夹，熄屏继续下载"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/sukoshi1507/zerotorrent",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": true,
+    "external_display": false
+  },
+  "share_code": "ZTOR",
+  "author": {
+    "github": "sukoshi1507",
+    "display_name": "sukoshi1507"
+  },
+  "published_at": "2026-12-25T20:30:32+00:00",
+  "updated_at": "2026-12-25T20:30:32+00:00"
+}
