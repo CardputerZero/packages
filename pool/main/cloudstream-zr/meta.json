@@ -1,0 +1,45 @@
+{
+  "title": "CloudStream ZR",
+  "summary": "Films and series from sources you choose, on screen or HDMI (unofficial)",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/02-home-rows.png",
+    "screenshots/03-film.png",
+    "screenshots/06-search.png",
+    "screenshots/16-extension-series.png",
+    "screenshots/10-repository.png",
+    "screenshots/17-library.png"
+  ],
+  "description": "CloudStream ZR is an unofficial app: it is not made, endorsed by or affiliated with the CloudStream project.\n\nCloudStream ZR brings a phone style streaming app to the 320x170 screen and the keyboard of the Cardputer Zero: rows of posters on the home page, one search over all your sources, pages with plot, rating, seasons and episodes, and a library that remembers where you stopped.\n\nIt comes with one source: films in the public domain from the Internet Archive. You can add more with the address of a repository made for the CloudStream app, typed on the Zero or sent from your phone through a QR code. Extensions whose authors also built them for other systems than Android run on the Zero, closed off from your files; Android-only ones are listed but cannot run. CloudStream ZR ships with no repositories and recommends none. Only use sources that are allowed to share what they show.\n\nVideos play on the built-in screen or, with a monitor on the HDMI port, full screen with sound on the monitor or the Cardputer. Subtitles, several links per title and autoplay of the next episode are included.",
+  "locales": {
+    "zh-CN": {
+      "title": "CloudStream ZR",
+      "summary": "从你选择的来源观看电影和剧集，支持内置屏幕或 HDMI（非官方应用）"
+    },
+    "ar": {
+      "title": "CloudStream ZR",
+      "summary": "أفلام ومسلسلات من المصادر التي تختارها، على الشاشة أو HDMI (تطبيق غير رسمي)"
+    }
+  },
+  "license": "MIT AND GPL-3.0-only",
+  "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+  "icon": "cloudstream-zr-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "CSZR",
+  "author": {
+    "github": "Moo93egy",
+    "display_name": "Osama"
+  },
+  "published_at": "2026-12-25T19:10:14+00:00",
+  "updated_at": "2026-12-25T19:10:14+00:00"
+}

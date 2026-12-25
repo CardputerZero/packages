@@ -1,0 +1,11 @@
+{
+  "filename": "cloudstream-zr_0.4.0_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/cloudstream-zr_0.4.0_arm64.deb",
+  "sha256": "4a00ff8960fb82df99d618302b7e3721cf00343325e2fe2b6592e386bc384210",
+  "size": 20655432,
+  "package": "cloudstream-zr",
+  "version": "0.4.0",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "Moo93egy@users.noreply.github.com"
+}
