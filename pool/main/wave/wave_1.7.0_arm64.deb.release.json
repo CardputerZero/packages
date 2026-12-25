@@ -1,0 +1,11 @@
+{
+  "filename": "wave_1.7.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/ssdjmjro-f0d6666c-7c61-4af2-a413-9271eff4df55__wave_1.7.0_arm64.deb",
+  "sha256": "cf65bdf2bdea33ed3f0f8f1e82b9dbd16664750afe76be6ca62b6a8de1b881c0",
+  "size": 5892756,
+  "package": "wave",
+  "version": "1.7.0",
+  "architecture": "arm64",
+  "uploaded_by": "ssdjmjro",
+  "uploader_email": "ssdjmjro@users.noreply.github.com"
+}

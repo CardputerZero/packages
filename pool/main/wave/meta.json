@@ -1,0 +1,34 @@
+{
+  "title": "WaveOS",
+  "summary": "a better look of iso",
+  "description": "a better look of iso with Claude code, Gemini, and other better version of m5stack preset apps",
+  "categories": [
+    "System Tools"
+  ],
+  "license": "MIT",
+  "share_code": "WAVE",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": true,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": true
+  },
+  "author": {
+    "display_name": "ssdjmjro",
+    "github": "ssdjmjro"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "wave_icon.png",
+  "published_at": "2026-12-25T05:12:57+00:00",
+  "updated_at": "2026-12-25T05:12:57+00:00"
+}
