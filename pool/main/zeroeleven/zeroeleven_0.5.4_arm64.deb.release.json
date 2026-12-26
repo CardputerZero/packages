@@ -1,0 +1,11 @@
+{
+  "filename": "zeroeleven_0.5.4_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/zeroeleven_0.5.4_arm64.deb",
+  "sha256": "d0a5971c76b6b4bf9e6f12c3a69bbabc8ada94bf7d7760a8096ca1119f8b46fd",
+  "size": 881294,
+  "package": "zeroeleven",
+  "version": "0.5.4",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "Moo93egy@users.noreply.github.com"
+}
