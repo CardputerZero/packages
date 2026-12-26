@@ -1,0 +1,36 @@
+{
+  "title": "MicroTheft",
+  "summary": "A tiny open-world driving game for CardputerZero.",
+  "description": "# Micro Theft Zero\r\n\r\nA tiny open city, now running on CardputerZero!\r\n\r\n**Micro Theft Zero** brings the original Micro Theft ESP32 game to CardputerZero, transforming a small open-city driving game into a native application for the device's 320×170 display and built-in keyboard.\r\n\r\nOriginally developed for an ESP32-C3 with a round 240×240 display and rotary encoder, this port preserves the original gameplay, artwork, menus, city environments, and road layouts while replacing the Arduino hardware layer with native CardputerZero controls, display rendering, and persistent storage.\r\n\r\nExplore the city, cruise the streets, navigate menus, and switch between different driving views. It's a surprisingly big little city for such a small device!\r\n\r\n## Features\r\n\r\n- **Open City Exploration:** Explore a freely rendered city featuring buildings, roads, sky, ground, and an interactive HUD.\r\n- **Native Widescreen Graphics:** City environments, maps, menus, and overlays redesigned for the CardputerZero's 320×170 display.\r\n- **Multiple Driving Views:** Includes 2D and 3D road cameras, city views, and a full-screen map.\r\n- **Keyboard Controls:** Native CardputerZero keyboard support with familiar directional controls.\r\n- **Performance Optimized:** City gameplay runs at 30 FPS, while road gameplay runs at 60 FPS.\r\n- **Battery Indicator:** Displays device battery status directly in the main menu.\r\n- **Persistent Settings:** Game preferences are saved locally and retained between sessions.\r\n- **Desktop Emulator Support:** SDL keyboard support makes it possible to run and test the game on a desktop as well.\r\n\r\n## Controls\r\n\r\n| Action | Keys |\r\n|---|---|\r\n| Move / Steer / Change Lanes | Arrow Keys, A / D, W / S |\r\n| Select / Pause / Confirm | Enter or Space |\r\n| Back / Resume / Quit | Esc or Backspace |\r\n\r\n**Additional Controls:** Holding directional keys repeats inputs for menu navigation and steering. Esc pauses while driving, navigates backward through menus, resumes paused games, and exits from the main menu or intro.\r\n\r\nA complete little city adventure, rebuilt for CardputerZero!\r\nOriginal source code by mtesp32",
+  "categories": [
+    "Games",
+    "Emulators"
+  ],
+  "license": "MIT",
+  "share_code": "MTHF",
+  "source_repo": "https://github.com/Coreymillia/MicroTheftZero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "coreymillia",
+    "github": "Coreymillia"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "microtheft_icon.png",
+  "published_at": "2026-12-26T09:36:16+00:00",
+  "updated_at": "2026-12-26T09:36:16+00:00"
+}
