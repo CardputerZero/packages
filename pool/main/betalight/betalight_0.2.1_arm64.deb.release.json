@@ -1,0 +1,11 @@
+{
+  "filename": "betalight_0.2.1_arm64.deb",
+  "url": "https://github.com/sativalius/packages/releases/download/czdev-buffer/betalight_0.2.1_arm64.deb",
+  "sha256": "55e937e542c1fb86e55c907611ff5a506360ff178e7a6c20efe443b449af5c4b",
+  "size": 251344,
+  "package": "betalight",
+  "version": "0.2.1",
+  "architecture": "arm64",
+  "uploaded_by": "sativalius",
+  "uploader_email": "168334633+sativalius@users.noreply.github.com"
+}

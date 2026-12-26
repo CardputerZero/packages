@@ -1,0 +1,43 @@
+{
+  "summary": "Tune Betaflight rates, calibrate sensors and edit OSD layouts over USB.",
+  "description": "Use the 3D view to check orientation or preview your OSD over the local camera. Press M for a demo. Remove props and disconnect the flight battery before connecting a drone.",
+  "categories": [
+    "Hardware & IoT"
+  ],
+  "icon": "betalight.png",
+  "screenshots": [
+    "screenshots/home.png",
+    "screenshots/orientation.png",
+    "screenshots/rates.png",
+    "screenshots/osd.png"
+  ],
+  "license": "MIT",
+  "source_repo": "https://github.com/sativalius/betalight",
+  "author": {
+    "github": "sativalius",
+    "display_name": "sativalius"
+  },
+  "share_code": "BLFP",
+  "permissions": {
+    "camera": true,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "Betalight",
+      "summary": "通过 USB 调整 Betaflight 速率、校准传感器并编辑 OSD 布局。"
+    },
+    "ja": {
+      "title": "Betalight",
+      "summary": "USB 経由で Betaflight のレート調整、センサー校正、OSD 配置の編集ができます。"
+    }
+  },
+  "title": "Betalight",
+  "published_at": "2026-12-26T20:31:58+00:00",
+  "updated_at": "2026-12-26T20:31:58+00:00"
+}
