@@ -1,0 +1,11 @@
+{
+  "filename": "zerolab_0.1.0-rev5_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zerolab_0.1.0-rev5_arm64.deb",
+  "sha256": "a67bd80bd9b8dc783f5480cd97c6b242bb7454b0b45599917e341ba419bef07d",
+  "size": 982508,
+  "package": "zerolab",
+  "version": "0.1.0-rev5",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
