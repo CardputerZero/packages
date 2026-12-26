@@ -1,0 +1,11 @@
+{
+  "filename": "origenesis_1.0.0_arm64.deb",
+  "url": "https://github.com/oldtokage-collab/packages/releases/download/czdev-buffer/origenesis_1.0.0_arm64.deb",
+  "sha256": "b00688d870c73f66a00b81e07b20618387b199fb69d89f10490f744d042d5502",
+  "size": 26098768,
+  "package": "origenesis",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "oldtokage-collab",
+  "uploader_email": "oldtokage-collab@users.noreply.github.com"
+}
