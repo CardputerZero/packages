@@ -1,0 +1,11 @@
+{
+  "filename": "zerotorrent_0.1.0-rev3_arm64.deb",
+  "url": "https://github.com/sukoshi1507/packages/releases/download/czdev-buffer/zerotorrent_0.1.0-rev3_arm64.deb",
+  "sha256": "8d14597ece1681304074c92853fd3ef74afafcb01b522fce797179f2c6dba441",
+  "size": 3215844,
+  "package": "zerotorrent",
+  "version": "0.1.0-rev3",
+  "architecture": "arm64",
+  "uploaded_by": "sukoshi1507",
+  "uploader_email": "sukoshi1507@users.noreply.github.com"
+}
