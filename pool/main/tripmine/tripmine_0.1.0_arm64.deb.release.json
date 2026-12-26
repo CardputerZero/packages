@@ -1,0 +1,11 @@
+{
+  "filename": "tripmine_0.1.0_arm64.deb",
+  "url": "https://github.com/sl01220/packages/releases/download/czdev-buffer/tripmine_0.1.0_arm64.deb",
+  "sha256": "1cb3304d9b21f10e49a5f2140aca2374c626fb7acd53d8ee7b63cda576e970b9",
+  "size": 681340,
+  "package": "tripmine",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "sl01220",
+  "uploader_email": "sl01220@users.noreply.github.com"
+}

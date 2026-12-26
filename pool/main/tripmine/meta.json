@@ -1,0 +1,47 @@
+{
+  "title": "Tripmine",
+  "summary": "A toy tripwire made of Wi-Fi: walk through the signal and it goes boom.",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/3-armed.png",
+    "screenshots/4-detonated.png",
+    "screenshots/2-countdown.png",
+    "screenshots/1-safe.png"
+  ],
+  "description": "Tripmine is a toy that watches how strong your Wi-Fi signal is. Somebody who walks between the CardputerZero and the other end changes it, and it goes off with an explosion on screen and speaker. No laser, no camera.\n\n- Arm it: it learns the empty room for 3 seconds, then gives you 10 seconds to get away.\n- Live signal graph, trip counter and three sensitivity levels.\n- Arms itself again after every blast.\n- Test key, and a quiet beep you can turn off.\n- No root, no background service.\n\nNo extra hardware needed: join your phone's hotspot and put the phone on the other side of the doorway, or use the Wi-Fi you are already on, with your router as the other end. An ESP8266 board with a small screen as a dedicated other end is optional: the firmware and guide are on GitHub.\n\nGood to know: it is a game, not an alarm or a safety device. It can miss somebody or go off by itself, and it controls nothing outside the app. Nothing is recorded. The only thing it sends is its own status to the optional ESP8266.\n\nKeys: Enter arm or disarm, Z C sensitivity, T test, B beep, I credits, Esc quit.",
+  "locales": {
+    "zh-CN": {
+      "title": "Tripmine",
+      "summary": "用 Wi-Fi 做的玩具绊线：有人穿过信号就会“爆炸”。"
+    },
+    "zh-TW": {
+      "title": "Tripmine",
+      "summary": "用 Wi-Fi 做的玩具絆線：有人穿過訊號就會「爆炸」。"
+    },
+    "ja": {
+      "title": "Tripmine",
+      "summary": "Wi-Fi で作ったおもちゃのトリップワイヤー。電波を横切るとドカン。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/sl01220/tripmine",
+  "icon": "icon-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "TRIP",
+  "author": {
+    "github": "sl01220",
+    "display_name": "sl01220"
+  },
+  "published_at": "2026-12-25T00:02:00+00:00",
+  "updated_at": "2026-12-25T00:02:00+00:00"
+}
