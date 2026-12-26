@@ -1,0 +1,11 @@
+{
+  "filename": "zerokick_0.8.4_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/zerokick_0.8.4_arm64.deb",
+  "sha256": "eb0adb90ee55a189084f8d49b20c533eb219bdfb60e74a3906afcf9e2004d807",
+  "size": 810040,
+  "package": "zerokick",
+  "version": "0.8.4",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "Moo93egy@users.noreply.github.com"
+}
