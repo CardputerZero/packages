@@ -1,0 +1,11 @@
+{
+  "filename": "piano-zero_0.5.0-m5stack1_arm64.deb",
+  "url": "https://github.com/adrianomoraes/CardputerZero-PianoZero_release/releases/download/v0.5.0/piano-zero_0.5.0-m5stack1_arm64.deb",
+  "sha256": "9f4986027cf22948ec6f620ded0116fe6c923d292afe9ac488edbc87b7c9dc16",
+  "size": 757624,
+  "package": "piano-zero",
+  "version": "0.5.0-m5stack1",
+  "architecture": "arm64",
+  "uploaded_by": "adrianomoraes",
+  "uploader_email": "adrianomoraes@users.noreply.github.com"
+}
