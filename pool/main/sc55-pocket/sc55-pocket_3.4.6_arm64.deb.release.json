@@ -1,0 +1,11 @@
+{
+  "filename": "sc55-pocket_3.4.6_arm64.deb",
+  "url": "https://github.com/sipjjeo/packages/releases/download/czdev-buffer/sc55-pocket_3.4.6_arm64.deb",
+  "sha256": "52769ab49e5ceb84dff345d67f687aba2b7c3cde97bae86ac0c276dc5c16fe43",
+  "size": 938460,
+  "package": "sc55-pocket",
+  "version": "3.4.6",
+  "architecture": "arm64",
+  "uploaded_by": "sipjjeo",
+  "uploader_email": "sipjjeo@users.noreply.github.com"
+}
