@@ -1,0 +1,34 @@
+{
+  "title": "Web Reader",
+  "summary": "Read web pages as clean text on your CardputerZero.",
+  "categories": [
+    "Other"
+  ],
+  "screenshots": [
+    "screenshots/start.png",
+    "screenshots/article.png",
+    "screenshots/links.png",
+    "screenshots/downloads.png",
+    "screenshots/form.png"
+  ],
+  "description": "Web Reader reads web pages as clean text on the CardputerZero panel. Enter an address and it fetches the page, extracts the main article with Firefox Readability on the device, and renders its title, headings, paragraphs, lists, quotes, code and links. Browse with Back and Forward history, a Links list, and a Forms list for filling and submitting simple HTML forms. Links to files are saved in Downloads, where they can be opened in the app for their type.\n\nIt uses a desktop browser User-Agent and normal browser headers, keeps cookies for the session, and needs the network permission. Pages that require JavaScript may not open. Submitting forms supports GET and POST forms without file uploads.",
+  "license": "MIT",
+  "source_repo": "https://github.com/jmas/cpz-web-reader",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "WBRD",
+  "author": {
+    "github": "jmas",
+    "display_name": "Olex Maslakov"
+  },
+  "published_at": "2026-12-26T23:03:39+00:00",
+  "updated_at": "2026-12-26T23:03:39+00:00"
+}
