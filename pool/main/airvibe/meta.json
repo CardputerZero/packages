@@ -1,7 +1,7 @@
 {
   "title": "AirVibe",
   "summary": "Environmental monitor and weather station",
-  "description": "Native framebuffer (`320x170`) graphical environmental monitor, altimeter, and VOC air quality dashboard built for **M5Stack CardputerZero** and the **M5Stack Unit ENV-Pro** (Bosch BME688 sensor).",
+  "description": "Native framebuffer (`320x170`) graphical environmental monitor, altimeter, and VOC air quality dashboard built for **M5Stack CardputerZero** and the **M5Stack Unit ENV-Pro** (Bosch BME688 sensor). Optional: Cap 1101 to read external sensor data.",
   "categories": [
     "Hardware & IoT"
   ],
@@ -30,5 +30,5 @@
   ],
   "icon": "airvibe_icon.png",
   "published_at": "2026-12-26T12:13:25+00:00",
-  "updated_at": "2026-12-26T12:13:25+00:00"
+  "updated_at": "2026-12-26T21:53:49+00:00"
 }
