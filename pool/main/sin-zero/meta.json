@@ -1,0 +1,49 @@
+{
+  "title": "Sin Zero",
+  "summary": "Music player with 3D headphone sound and endless music made on the device.",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/1-ring.png",
+    "screenshots/2-disc.png",
+    "screenshots/3-3d-sound.png",
+    "screenshots/4-endless.png",
+    "screenshots/5-folders.png",
+    "screenshots/6-eq.png"
+  ],
+  "description": "Your music, in a room around you. Put on headphones, press play, and the song comes from speakers in a room or walks around your head.\n\n- 3D SOUND: off, room or spin, with room size, echo and speed.\n- THREE LOOKS that move to the beat: ring, disc and lines.\n- ENDLESS: focus, lo-fi, calm, sleep and nature music that is made while it plays and never repeats. Mix in rain, a stream, noise or lo-fi drums. It is meant to be pleasant to listen to, not a treatment.\n- YOUR MUSIC from ~/Music, in your folders, with search. Type a number to go to a song. The last song waits where you left it.\n- SOUND: 10-band EQ with presets, tone, speed, pitch, loudness, and sound tests from 20 Hz to 20 kHz. The hearing test is for fun and not a medical test.\n- BATTERY: the screen can go fully dark while the music plays, and unused Wi-Fi and Bluetooth can rest.\n\nPlays MP3, M4A, AAC, FLAC, ALAC, WAV, AIFF, OGG, OPUS, WMA, APE, WavPack, TTA, Musepack, DSD, AC3 and more. Copy your files to ~/Music. No music comes with the app; ENDLESS works without any files.\n\nPrivate: nothing is sent, there is no account and no background service, and it needs no root.\n\nKeys: Q or Space play, W E back and next, S D volume, B look, 0-9 song number, M endless, L songs, G search, Tab menu, H all keys. Hold Esc to close.",
+  "locales": {
+    "zh-CN": {
+      "title": "Sin Zero",
+      "summary": "带3D耳机音效的音乐播放器，还能在设备上生成无尽的音乐。"
+    },
+    "zh-TW": {
+      "title": "Sin Zero",
+      "summary": "帶3D耳機音效的音樂播放器，還能在裝置上生成無盡的音樂。"
+    },
+    "ja": {
+      "title": "Sin Zero",
+      "summary": "ヘッドホン用3Dサウンドの音楽プレーヤー。端末が終わらない音楽も作ります。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/sl01220/sin-zero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "SNZR",
+  "author": {
+    "github": "sl01220",
+    "display_name": "sl01220"
+  },
+  "published_at": "2026-12-26T10:05:06+00:00",
+  "updated_at": "2026-12-26T10:05:06+00:00"
+}
