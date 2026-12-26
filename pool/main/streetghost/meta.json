@@ -1,0 +1,35 @@
+{
+  "title": "StreetGhost",
+  "summary": "A graffiti wardriving game: find signals, earn XP, paint your streets",
+  "description": "StreetGhost turns a drive, walk or ride into a graffiti game. It listens for the Wi-Fi and Bluetooth around you, turns every new find into XP, and paints the streets you've covered on a neon 3D map.\r\n\r\nGAME\r\n- Rarities from Common to Legend, combos, daily jobs, badges, a collection book and 8 ghost skins to earn\r\n- Live 3D street map that fills in as you go\r\n- Drive history with your routes and records\r\n\r\nRECON\r\n- Works indoors, no GPS needed\r\n- Warns about trackers that seem to be moving with you, hacking gadgets, fake Wi-Fi and Flock cameras\r\n- Hunt mode helps you walk to a signal\r\n- It can miss things or get them wrong, so treat it as a helper, not a guarantee\r\n\r\nUPLOADS\r\n- Saves drives in WiGLE's CSV format\r\n- Can send finished drives to WiGLE, WDGWars and Wardrift. You add your own keys using your phone\r\n\r\nYOU NEED\r\n- A GPS, such as a USB receiver or M5's LoRa + GNSS cap, to log drives. The first lock after a restart can take a few minutes outside\r\n- A USB Wi-Fi adapter is optional. It adds range and 5 GHz\r\n\r\nPRIVACY\r\n- Your drives and location history stay on your device unless you add an upload key\r\n- To draw the map, it asks OpenFreeMap for the streets around you. You can turn that off or save them ahead of time\r\n- Set a home zone and nothing within 200 m of home is logged\r\n- It doesn't join or attack the networks it finds\r\n\r\nFollow your local laws. Set it up before you drive and keep your eyes on the road.\r\n\r\nStreet data: OpenFreeMap, OpenMapTiles, OpenStreetMap contributors.\r\nBy LWG Labs. Contact: lwglabs@gmail.com",
+  "categories": [
+    "Radio & Comms",
+    "Games"
+  ],
+  "license": "Proprietary",
+  "share_code": "GHST",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "LWG Labs",
+    "github": "lwglabs"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "streetghost_icon.png",
+  "published_at": "2026-12-26T19:04:09+00:00",
+  "updated_at": "2026-12-26T19:04:09+00:00"
+}
