@@ -1,0 +1,11 @@
+{
+  "filename": "camillia-chat-server_1.5.1_arm64.deb",
+  "url": "https://github.com/oumike/packages/releases/download/czdev-buffer/camillia-chat-server_1.5.1_arm64.deb",
+  "sha256": "7758964d2c4908517570228726538f8f3f141a709657a1fc8fa386b2f2ae24db",
+  "size": 1067708,
+  "package": "camillia-chat-server",
+  "version": "1.5.1",
+  "architecture": "arm64",
+  "uploaded_by": "oumike",
+  "uploader_email": "michael.cojocari@gmail.com"
+}

@@ -1,0 +1,40 @@
+{
+  "title": "Camillia Chat Server",
+  "summary": "Meshtastic store-and-forward chat server over the Cap LoRa-1262",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/1-home.png"
+  ],
+  "description": "Camillia Chat Server turns the CardputerZero into a store-and-forward server for a Meshtastic mesh. It keeps the channel messages it hears and replays them to nodes that ask for a catch-up, and can bridge to MQTT. Status pages show the radio, stored channels and the requests in progress; the full configuration is a web page on port 18766. Requires the M5Stack Cap LoRa-1262 (SX1262). The radio runs while the app is open, so close Camillia for Meshtastic first. Hold Esc for three seconds to quit.",
+  "locales": {
+    "zh-CN": {
+      "title": "Camillia Chat Server",
+      "summary": "通过 Cap LoRa-1262 运行 Meshtastic 存储转发聊天服务器"
+    },
+    "ja": {
+      "title": "Camillia Chat Server",
+      "summary": "Cap LoRa-1262 で動く Meshtastic のストア＆フォワード・チャットサーバー"
+    }
+  },
+  "license": "GPL-3.0-or-later",
+  "source_repo": "https://github.com/oumike/camillia-chat-server",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "CMCS",
+  "author": {
+    "github": "oumike",
+    "display_name": "oumike"
+  },
+  "published_at": "2026-12-26T02:28:48+00:00",
+  "updated_at": "2026-12-26T02:28:48+00:00"
+}
