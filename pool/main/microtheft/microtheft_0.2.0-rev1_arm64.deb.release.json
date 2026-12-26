@@ -1,0 +1,11 @@
+{
+  "filename": "microtheft_0.2.0-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Coreymillia-eff1ae8e-db67-44bb-af5f-061f47bcb2a9__microtheft_0.2.0-rev1_arm64.deb",
+  "sha256": "a3ffd17cfd0994c0596a69f19fcca7c60a28981f647d36ff41a2d95875137c63",
+  "size": 779768,
+  "package": "microtheft",
+  "version": "0.2.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "Coreymillia",
+  "uploader_email": "coreymillia@gmail.com"
+}
