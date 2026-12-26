@@ -1,0 +1,11 @@
+{
+  "filename": "cardputer-honeypot_1.0.0_arm64.deb",
+  "url": "https://github.com/therezor/packages/releases/download/czdev-buffer/cardputer-honeypot_1.0.0_arm64.deb",
+  "sha256": "6750704e625ecd75b4304d76d3b4705ccced63181860c6ecac2c3c9db50caf84",
+  "size": 974372,
+  "package": "cardputer-honeypot",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "therezor",
+  "uploader_email": "therezor@users.noreply.github.com"
+}
