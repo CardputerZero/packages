@@ -1,0 +1,45 @@
+{
+  "title": "ZLC",
+  "summary": "Videos, music and streams from SD card, USB drive or network, with VLC's keys",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/01-videos.png",
+    "screenshots/02-player.png",
+    "screenshots/03-menu.png",
+    "screenshots/04-music.png",
+    "screenshots/05-countries.png",
+    "screenshots/06-hdmi.png"
+  ],
+  "description": "ZLC is a media player for the 320x170 screen and the keyboard of the Cardputer Zero, with the keys people know from VLC. It finds the videos and songs on the SD card and on a USB stick or SSD, which shows up by itself when you plug it in, and lists them with pictures, lengths and covers.\n\nEverything is on a key or in the Tab menu: subtitles (also from a file, with Arabic), audio tracks, delays, speed, a 10-band equalizer, crop, aspect ratio, zoom, deinterlacing, chapters, A-B loop, go to a time, frame steps, pictures of the screen, repeat, random order, a queue you can save as a playlist, and a sleep timer. Videos go on where you stopped.\n\nOpen network streams, add M3U, PLS and XSPF playlists by link or from a file, and search the free channels that iptv-org lists for each country. Streams can be recorded.\n\nVideos play on the built-in screen or, with a monitor on the HDMI port, full screen there with sound on the monitor or the Cardputer. The Cardputer is then the remote control.\n\nZLC provides no channels or content; free channels come from public lists, and some work only in their own country. ZLC is an unofficial app, not affiliated with or endorsed by VideoLAN, and contains no VLC code or artwork.",
+  "locales": {
+    "zh-CN": {
+      "title": "ZLC",
+      "summary": "播放 SD 卡、U 盘和网络上的视频、音乐与直播流，快捷键与 VLC 相同"
+    },
+    "ar": {
+      "title": "ZLC",
+      "summary": "يشغّل الفيديو والموسيقى والبث من بطاقة SD أو قرص USB أو الشبكة، بمفاتيح VLC نفسها"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+  "icon": "zlc-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "ZLCP",
+  "author": {
+    "github": "Moo93egy",
+    "display_name": "Osama"
+  },
+  "published_at": "2026-12-25T17:21:33+00:00",
+  "updated_at": "2026-12-25T17:21:33+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "filename": "zlc_0.2.1_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/zlc_0.2.1_arm64.deb",
+  "sha256": "27d03e71cbdd1e461e4cc555c3118943baec3c638c32732675512dd959bff4d5",
+  "size": 2159994,
+  "package": "zlc",
+  "version": "0.2.1",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "Moo93egy@users.noreply.github.com"
+}
