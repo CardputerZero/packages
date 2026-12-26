@@ -1,0 +1,11 @@
+{
+  "filename": "zerousbcam_0.1.0_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/oemspace-6528e36b-8f3f-48d4-9aff-1c1960ea3489__zerousbcam_0.1.0_all.deb",
+  "sha256": "3667cc88c82714dcefac65339ff205815186036216c4257566bc7995bb2724bd",
+  "size": 7364,
+  "package": "zerousbcam",
+  "version": "0.1.0",
+  "architecture": "all",
+  "uploaded_by": "oemspace",
+  "uploader_email": "oemspace@users.noreply.github.com"
+}

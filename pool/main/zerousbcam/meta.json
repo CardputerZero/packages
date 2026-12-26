@@ -1,0 +1,31 @@
+{
+  "title": "ZeroUSBcam",
+  "summary": "ZeroUSBCam  Live view, recording, photos and playback for USB webcams.",
+  "description": "ZeroUSBCam\r\n\r\nLive view, recording, photos and playback for USB webcams on the M5Stack Cardputer Zero.\r\n\r\nStatus: version 0.1.0, not yet tested on a Cardputer Zero.\r\nWhat you need\r\n\r\nM5Stack Cardputer Zero\r\nA UVC (standard USB) webcam\r\nAn internet connection during install, if ffmpeg or v4l-utils is missing\r\nInstall\r\n\r\nCopy zerousbcam_0.1.0_all.deb to the device, then run these from that folder:\r\n\r\nsudo apt install ./zerousbcam_0.1.0_all.deb\r\nsystemctl --user restart APPLaunch\r\nUse\r\n\r\nSet USB to Host mode and plug the webcam into the USB-A port.\r\nOpen ZeroUSBCam from the launcher. Live view starts automatically.\r\nKey\tAction\r\nR\tStart or stop recording\r\nS\tTake a photo (not while recording)\r\nP\tPlay the latest recording (not while recording)\r\nL\tReturn to live view, or retry the camera\r\nQ or Esc\tQuit\r\nA red square on the preview means recording is in progress. It is not saved into the video.\r\n\r\nYour files\r\n\r\nPhotos (.jpg) and videos (.mkv) are saved in ~/ZeroUSBCam, named by date and time.\r\n\r\nTo copy them to a computer:\r\n\r\nscp -r <user>@<device-ip>:ZeroUSBCam .\r\nTroubleshooting\r\n\r\nProblem\tWhat to try\r\nNo icon\tRun systemctl --user restart APPLaunch\r\n\"No USB camera\"\tCheck Host mode, reconnect the camera, press L. Run lsusb to confirm it's detected\r\nVideo stopped\tRead ~/ZeroUSBCam/ffmpeg.log\r\nApp closes or keys do nothing\tRun /usr/share/APPLaunch/bin/zerousbcam over SSH and note the error\r\nLimitations\r\n\r\nNo sound\r\nCapture is requested at 640×480\r\nThe preview pauses briefly when you take a photo or start recording\r\nPlayback covers only the latest recording\r\nCameras without MJPEG may record choppily\r\nNot listed in the M5Stack AppStore\r\nUninstall\r\n\r\nsudo apt remove zerousbcam\r\nsystemctl --user restart APPLaunch\r\nYour photos and videos are kept.",
+  "categories": [
+    "Security",
+    "Media"
+  ],
+  "license": "GPL-3.0",
+  "share_code": "OEMS",
+  "source_repo": "https://github.com/oemspace/ZeroUsbCam/",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": true,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "ZeroUSBcam",
+    "github": "oemspace"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png"
+  ],
+  "icon": "zerousbcam_icon.png",
+  "published_at": "2026-12-26T22:55:07+00:00",
+  "updated_at": "2026-12-26T22:55:07+00:00"
+}
