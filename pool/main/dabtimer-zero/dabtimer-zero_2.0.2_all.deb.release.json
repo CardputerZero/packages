@@ -1,0 +1,11 @@
+{
+  "filename": "dabtimer-zero_2.0.2_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/dagnazty-572bc052-cd68-4f00-b7b7-4d580bded7e0__dabtimer-zero_2.0.2_all.deb",
+  "sha256": "d1eb32c2f3c3f9cccb32195dd9ae0c628ea10cc267f3c49eb674ae3effe07d6f",
+  "size": 202496,
+  "package": "dabtimer-zero",
+  "version": "2.0.2",
+  "architecture": "all",
+  "uploaded_by": "dagnazty",
+  "uploader_email": "dagnazty@users.noreply.github.com"
+}
