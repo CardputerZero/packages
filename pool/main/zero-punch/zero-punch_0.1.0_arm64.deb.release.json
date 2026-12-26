@@ -1,0 +1,11 @@
+{
+  "filename": "zero-punch_0.1.0_arm64.deb",
+  "url": "https://github.com/sl01220/packages/releases/download/czdev-buffer/zero-punch_0.1.0_arm64.deb",
+  "sha256": "6d7540f8263ddb591e36197a252c50444e53601154bb9b486416b28811b5682e",
+  "size": 2502158,
+  "package": "zero-punch",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "sl01220",
+  "uploader_email": "sl01220@users.noreply.github.com"
+}
