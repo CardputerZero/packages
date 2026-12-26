@@ -1,0 +1,11 @@
+{
+  "filename": "bruce-cn_0.2.0-cn1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/wwhebian-sudo-e6d27cac-adfc-4800-95ff-6ceb54cd674f__bruce-cn_0.2.0-cn1_arm64.deb",
+  "sha256": "1b05892653c8ba4187e9fd0c60d136e2cfc6f334e4ea23125c02d5ab69f95c4c",
+  "size": 3026632,
+  "package": "bruce-cn",
+  "version": "0.2.0-cn1",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
