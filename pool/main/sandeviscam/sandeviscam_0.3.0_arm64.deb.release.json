@@ -1,0 +1,11 @@
+{
+  "filename": "sandeviscam_0.3.0_arm64.deb",
+  "url": "https://github.com/sl01220/packages/releases/download/czdev-buffer/sandeviscam_0.3.0_arm64.deb",
+  "sha256": "f78810389c08cf85a3c192b4a1bc61e123e4be996151fc5008a45fa58a2a2152",
+  "size": 386424,
+  "package": "sandeviscam",
+  "version": "0.3.0",
+  "architecture": "arm64",
+  "uploaded_by": "sl01220",
+  "uploader_email": "sl01220@users.noreply.github.com"
+}
