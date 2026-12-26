@@ -1,0 +1,42 @@
+{
+  "title": "PPK2 Power Profiler",
+  "summary": "Nordic PPK2 live current charts, supply control and logging on CardputerZero.",
+  "categories": [
+    "Hardware & IoT",
+    "Development"
+  ],
+  "screenshots": [
+    "screenshots/simple-dark.png",
+    "screenshots/chart-dark.png",
+    "screenshots/power-dark.png",
+    "screenshots/logs-dark.png",
+    "screenshots/chart-light.png"
+  ],
+  "description": "PPK2 Power Profiler turns CardputerZero into a keyboard-driven Nordic Power Profiler for the Nordic Power Profiler Kit II (PPK2).\n\nFeatures:\n- Connect over USB serial with automatic PPK2 detection, port picker (key 5), and device reset (R).\n- Live dynamic chart and a compact Simple mode (key 7 toggles) with average, peak, charge, duration stats and D0-D7 input status.\n- Chart mode with zoom (Up/Down), pan (Left/Right), Y-axis scroll (W/S) and fit-to-screen (A).\n- Config (key 6): SMU / Ampere mode, VDD output on/off, 0.8-5.0 V regulator, sampling rate (100 kHz to 10 Hz), language (English / 中文), theme (dark / light) and auto-connect, with live preview and persistence.\n- Log to the app space on the system disk (L), then browse, open, and delete saved .ppklog files (key 8) in ~/PPK2_Logs; while viewing a log the Out button becomes Exit back to live.\n- Clear samples (DEL), dark/light theme (T), FN+H key help, FN+J screenshot. Hold 4 or ESC to exit.",
+  "locales": {
+    "zh-CN": {
+      "title": "PPK2 功率分析",
+      "summary": "连接 Nordic PPK2，实时查看电流，控制供电并记录到系统盘。",
+      "description": "PPK2 功率分析把 CardputerZero 变成键盘驱动的 Nordic Power Profiler，用于 Nordic Power Profiler Kit II（PPK2）。\n\n主要功能：\n- 通过 USB 串口连接，自动识别 PPK2，按 5 选择串口，按 R 复位设备。\n- 实时动态图表与简洁模式（按 7 切换），显示平均电流、峰值、电荷量、时长与 D0–D7 输入状态。\n- 图表模式支持缩放（↑/↓）、平移（←/→）、Y 轴滚动（W/S）与全览（A）。\n- 配置（按 6）：SMU / Ampere 模式、VDD 输出开关、0.8–5.0 V 稳压、采样率（100 kHz 至 10 Hz）、语言（中文 / English）、主题（深色/浅色）与自动连接，支持实时预览并保存。\n- 记录到系统盘的应用空间（按 L），并可浏览、打开、删除 ~/PPK2_Logs 中已保存的 .ppklog 日志查看曲线（按 8）；查看日志时 Out 按钮变为 Exit 返回实时。\n- 清空采样（DEL）、明暗主题（T）、FN+H 按键帮助、FN+J 截屏；按住 4 或 ESC 退出应用。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/adwuard/cp_zero_ppk2",
+  "icon": "ppk2.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "PPK2",
+  "author": {
+    "github": "adwuard",
+    "display_name": "Hsuan Han Lai"
+  },
+  "published_at": "2026-12-22T15:21:19+00:00",
+  "updated_at": "2026-12-22T15:21:19+00:00"
+}
