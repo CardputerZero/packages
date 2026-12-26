@@ -1,0 +1,11 @@
+{
+  "filename": "zerolink_0.6.0_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/zerolink_0.6.0_arm64.deb",
+  "sha256": "cb111f056712d3b3484fe5a0732e1cae8b3e75079d2af9053962a2e7d916acae",
+  "size": 3214308,
+  "package": "zerolink",
+  "version": "0.6.0",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "Moo93egy@users.noreply.github.com"
+}
