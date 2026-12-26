@@ -1,0 +1,11 @@
+{
+  "filename": "cpz-delta-chat_0.1.7_arm64.deb",
+  "url": "https://github.com/jmas/packages/releases/download/czdev-buffer/cpz-delta-chat_0.1.7_arm64.deb",
+  "sha256": "e0ffceac8227a1629c9cb4582a22f1e9c6c48c0fd5d94300d2a186224b205939",
+  "size": 12625570,
+  "package": "cpz-delta-chat",
+  "version": "0.1.7",
+  "architecture": "arm64",
+  "uploaded_by": "jmas",
+  "uploader_email": "jmas@users.noreply.github.com"
+}
