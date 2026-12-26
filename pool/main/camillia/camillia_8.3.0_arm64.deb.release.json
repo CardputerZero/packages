@@ -1,0 +1,11 @@
+{
+  "filename": "camillia_8.3.0_arm64.deb",
+  "url": "https://github.com/oumike/packages/releases/download/czdev-buffer/camillia_8.3.0_arm64.deb",
+  "sha256": "2ba3df8ba902fe1d95f0caabe795daa44b31126d3c19a9c6f5e0e6339c6cdd00",
+  "size": 40474276,
+  "package": "camillia",
+  "version": "8.3.0",
+  "architecture": "arm64",
+  "uploaded_by": "oumike",
+  "uploader_email": "michael.cojocari@gmail.com"
+}
