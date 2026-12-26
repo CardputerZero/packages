@@ -1,0 +1,39 @@
+{
+  "title": "TEMPO",
+  "summary": "4-skin vintage mechanical metronome with sample-accurate audio & tap tempo.",
+  "description": "TEMPO turns CardputerZero into a museum-grade vintage mechanical and studio metronome rendered natively at 60 FPS with sample-accurate real-time audio locked 1:1 to the visual pendulum.\n\nHighlights:\n- 4 Cohesive Skeuomorphic Skins (key 8): Wittner (lacquered mahogany cabinet, inlaid satin brass arc scale 40–208, sliding trapezoid weight moving realistically with BPM, warm amber downbeat lamp), Brass (brushed antique solid brass horology faceplate, meshing escapement gears ticking on every beat, ruby pivot jewel, blued-steel needle across ivory enamel dial, knurled crown, emerald jewel), Braun (Dieter Rams matte off-white aluminum studio faceplate, crisp matte-black needle, iconic yellow/orange/green tactile accents, perforated speaker grilles, reflective monochrome LCD), and Nixie (dark gunmetal beatbox with 3 glowing warm-orange IN-18 Nixie tubes, sweeping cyan-green VFD pendulum arc, physical beat indicator lamps, and rotating machined aluminum BPM knob).\n- Sample-Accurate Zero-Jitter Audio Engine: persistent 24 kHz streaming PCM via PipeWire (ALSA fallback) driven directly by exact audio sample count with zero OS sleep drift and ES8389-safe headroom.\n- 4 Distinct Acoustic Click Voices (key 7): Wittner hollow mahogany Woodblock (with downbeat brass bell ping), alternating Brass Clockwork tick-tock, crisp studio Rimshot, and pure musical Beep.\n- Musical Controls: Space / 4 to Play/Stop immediately, Enter / 5 for instant Tap Tempo (40–208 BPM), 6 to cycle time signatures (4/4, 3/4, 6/8, 2/4, 5/4, Free), Left/Right (Z/C, -/=) for ±1 BPM, Up/Down (W/S) for ±5 BPM, and automatic settings persistence.",
+  "locales": {
+    "ja": {
+      "description": "CardputerZero 向けに 60 FPS ネイティブ Rust で構築されたヴィンテージ機械式メトロノーム。Wittner マホガニー、真鍮クロックワーク、Braun スタジオ、ニキシー管＆VFD ビートボックスの4スキンに加え、サンプル精度のリアルタイムPCM音源、タップテンポ、6種の拍子、4種のクリック音色を備えています。",
+      "summary": "4種スキンの超スキューモーフィック機械式メトロノーム。サンプル精度音声＆タップテンポ対応。",
+      "title": "TEMPO"
+    },
+    "zh-CN": {
+      "description": "TEMPO 将 CardputerZero 化作 60 FPS 原生帧缓冲渲染的博物馆级复古机械与工作室节拍器，内置 4 大经典实体风格（8 键切换）：\n\n1. WITTNER（威特纳胡桃木）：清漆红木琴箱 + 镶嵌拉丝黄铜弧形刻度板（40–208）+ 随 BPM 真实上下滑动的梯形黄铜重锤摆杆 + 暖琥珀强拍指示灯。\n2. BRASS（实心黄铜钟表）：复古拉丝黄铜表盘 + 每拍真实啮合跳动的镂空擒纵齿轮与红宝石轴眼 + 象牙珐琅刻度盘与烤蓝钢针 + 滚花上弦表冠 + 翡翠强拍宝石灯。\n3. BRAUN（博朗工作室）：迪特·拉姆斯极简暖灰哑光铝面板 + 经典黄橙绿三色触控圆点与精密穿孔扬声器网罩 + 反射式灰绿单色液晶屏。\n4. NIXIE（辉光管节拍盒）：哑光深枪灰机身 + 3 支发光暖橙 IN-18 辉光数码管 + 扫动青绿 VFD 荧光摆弧 + 实体强弱拍指示灯 + 随 BPM 同步旋转的精铣铝旋钮。\n\n支持空格 / 4 键一键启停、回车 / 5 键实时 Tap Tempo 测速、6 键切换 6 种拍号（4/4、3/4、6/8、2/4、5/4、Free）、7 键切换 4 种零削波实体音色（木鱼、钟表、边击、蜂鸣），所有设置自动持久化保存。",
+      "summary": "超拟物4风格复古机械节拍器（威特纳胡桃木/黄铜钟表/博朗/辉光管），采样级零抖动音频。",
+      "title": "TEMPO"
+    }
+  },
+  "categories": [
+    "Media",
+    "Education"
+  ],
+  "license": "MIT",
+  "source_repo": "https://github.com/zhuzhe1983/cp0-TEMPO",
+  "icon": "share/images/cp0-tempo.png",
+  "screenshots": [
+    "store/screenshots/01_wittner.png",
+    "store/screenshots/02_brass.png",
+    "store/screenshots/03_braun.png",
+    "store/screenshots/04_nixie.png"
+  ],
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  }
+}
