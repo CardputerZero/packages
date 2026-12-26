@@ -1,0 +1,47 @@
+{
+  "title": "Matrix Client",
+  "summary": "Encrypted Matrix chat in glowing green, on the CPZ's own screen and keyboard.",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/1-rooms.png",
+    "screenshots/2-chat.png",
+    "screenshots/4-check.png",
+    "screenshots/3-connect.png"
+  ],
+  "description": "Matrix Client puts your Matrix chats on the CardputerZero: end-to-end encrypted, green on black, with chipped corners.\n\n- Encrypted chats and rooms, by the official matrix-rust-sdk in its strict mode.\n- Check devices by comparing seven color emoji, or type your recovery key.\n- Invites, search, new chats with @name:server.org, rooms with #room:server.org.\n- A short ring and a pop-down for new messages while the app is open.\n- Reads Chinese, Japanese, Korean, Greek and Cyrillic. Emoji in messages are shown as words.\n- No root, no background service, no ads. It runs only while it is open.\n\nYou need a Matrix account with a password, on any server that has https. Once, it asks if you want to join #cardputerzero:matrix.org, an unofficial public space for people with a CardputerZero; no is chosen first.\n\nAn independent app, not made by the Matrix.org Foundation or M5Stack. It has not been audited.\n\nKeys: arrows or F X Z C in lists, Enter opens, Esc goes back, 4 search, 5 new chat, 8 menu.",
+  "locales": {
+    "zh-CN": {
+      "title": "Matrix Client",
+      "summary": "端到端加密的 Matrix 聊天，绿色荧光界面。"
+    },
+    "zh-TW": {
+      "title": "Matrix Client",
+      "summary": "端對端加密的 Matrix 聊天，綠色螢光介面。"
+    },
+    "ja": {
+      "title": "Matrix Client",
+      "summary": "エンドツーエンド暗号化の Matrix チャット。緑の蛍光画面。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/sl01220/matrix-client",
+  "icon": "icon-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "MXCL",
+  "author": {
+    "github": "sl01220",
+    "display_name": "sl01220"
+  },
+  "published_at": "2026-12-23T22:54:09+00:00",
+  "updated_at": "2026-12-23T22:54:09+00:00"
+}
