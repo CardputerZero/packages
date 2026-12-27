@@ -15,7 +15,7 @@
     "external_display": false,
     "imu": false,
     "microphone": false,
-    "network": false
+    "network": true
   },
   "author": {
     "display_name": "Sanchit Minda",
@@ -30,5 +30,5 @@
   ],
   "icon": "sam-music_icon.png",
   "published_at": "2026-12-18T22:38:32+00:00",
-  "updated_at": "2026-12-21T21:22:54+00:00"
+  "updated_at": "2026-12-27T11:19:35+00:00"
 }
