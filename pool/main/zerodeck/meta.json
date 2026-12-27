@@ -1,0 +1,33 @@
+{
+  "title": "ZeroDeck",
+  "summary": "Original 320x170 tactical pocket multi-tool HUD for CardputerZero.",
+  "categories": [
+    "Utilities"
+  ],
+  "screenshots": [
+    "screenshots/01_dashboard.png",
+    "screenshots/02_launcher.png",
+    "screenshots/03_chrono.png",
+    "screenshots/04_net_radar.png"
+  ],
+  "description": "An original 320x170 tactical pocket multi-tool running natively on /dev/fb0 (RGB565) with tca8418c evdev input (F/Z/X/C direct arrow keys, no Fn required). Includes 4 switchable themes, animated radar dashboard, 2x5 app launcher, 7-segment chrono/stopwatch/Pomodoro, passive WiFi/BLE radar, read-only .sub/.ir/.nfc signal analyzer, file vault, HW diagnostics (EXT 14P/Grove pinout, I2C scan, 46-key test), safe macro linter, toolbox (base converter, RNG, Snake) and settings.",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroDeck",
+  "icon": "zerodeck.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "zerodeck",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "published_at": "2026-12-27T15:55:58+00:00",
+  "updated_at": "2026-12-27T15:55:58+00:00"
+}
