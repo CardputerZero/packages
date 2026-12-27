@@ -1,0 +1,11 @@
+{
+  "filename": "0lab_0.3.3_arm64.deb",
+  "url": "https://github.com/areichow/packages/releases/download/czdev-buffer/0lab_0.3.3_arm64.deb",
+  "sha256": "42953b5a3b120add9562d2780f590582bea31b93565bca4ee5be67688766d76f",
+  "size": 5321200,
+  "package": "0lab",
+  "version": "0.3.3",
+  "architecture": "arm64",
+  "uploaded_by": "areichow",
+  "uploader_email": "areichow@users.noreply.github.com"
+}
