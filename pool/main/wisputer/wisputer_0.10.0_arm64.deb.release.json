@@ -1,0 +1,11 @@
+{
+  "filename": "wisputer_0.10.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/SteveZMTstudios-e87575f8-67d8-4214-82cf-9d4b34a161e2__wisputer_0.10.0_arm64.deb",
+  "sha256": "7c7b74f97c1e3d59ce45f6189721c2bcd3d6165eb782b70e2aaf6ea649bdbea6",
+  "size": 4400382,
+  "package": "wisputer",
+  "version": "0.10.0",
+  "architecture": "arm64",
+  "uploaded_by": "SteveZMTstudios",
+  "uploader_email": "imap_mail@163.com"
+}

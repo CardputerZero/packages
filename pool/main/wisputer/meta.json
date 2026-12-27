@@ -1,0 +1,36 @@
+{
+  "title": "Wisputer",
+  "summary": "Web and terminal admin panel for Cardputer Zero and Linux",
+  "description": "Wisputer runs a local web panel and terminal UI for Cardputer Zero and Debian/Ubuntu Linux. It shows live system, process, network and storage status; manages files, volumes, systemd services, packages and M5 Store apps; and provides logs, a web terminal, webcam streaming and recording, a virtual desktop, passkeys and browser pairing. The panel runs as the device user, and privileged actions are authorized on the device.",
+  "categories": [
+    "System Tools",
+    "Development"
+  ],
+  "license": "MIT",
+  "share_code": "WISP",
+  "source_repo": "https://github.com/SteveZMTstudios/wisputer",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": true,
+    "camera": true,
+    "external_display": true,
+    "imu": false,
+    "microphone": true,
+    "network": true
+  },
+  "author": {
+    "display_name": "SteveZMTstudios",
+    "github": "SteveZMTstudios"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "wisputer_icon.png",
+  "published_at": "2026-12-27T17:57:56+00:00",
+  "updated_at": "2026-12-27T17:57:56+00:00"
+}
