@@ -1,0 +1,11 @@
+{
+  "filename": "fosfene_1.6.0_arm64.deb",
+  "url": "https://github.com/Santein/packages/releases/download/czdev-buffer/fosfene_1.6.0_arm64.deb",
+  "sha256": "89b84d0f5ced3db71e1f8bfa953baa6ed46e5eb8d318f3aa683084848d198c27",
+  "size": 53656,
+  "package": "fosfene",
+  "version": "1.6.0",
+  "architecture": "arm64",
+  "uploaded_by": "Santein",
+  "uploader_email": "Santein@users.noreply.github.com"
+}
