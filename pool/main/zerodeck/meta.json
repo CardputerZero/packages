@@ -2,7 +2,8 @@
   "title": "ZeroDeck",
   "summary": "Original 320x170 tactical pocket multi-tool HUD for CardputerZero.",
   "categories": [
-    "Utilities"
+    "System Tools",
+    "Hardware & IoT"
   ],
   "screenshots": [
     "screenshots/01_dashboard.png",
@@ -23,11 +24,17 @@
     "background_service": false,
     "external_display": false
   },
-  "share_code": "zerodeck",
+  "share_code": "ZDCK",
   "author": {
     "display_name": "wwhebian-sudo",
     "github": "wwhebian-sudo"
   },
-  "published_at": "2026-12-27T15:55:58+00:00",
-  "updated_at": "2026-12-27T15:55:58+00:00"
+  "locales": {
+    "zh-CN": {
+      "title": "ZeroDeck 零号甲板",
+      "summary": "专为 CardputerZero 打造的 320×170 原创战术口袋工具箱。"
+    }
+  },
+  "published_at": "2026-12-27T15:59:11+00:00",
+  "updated_at": "2026-12-27T15:59:11+00:00"
 }
