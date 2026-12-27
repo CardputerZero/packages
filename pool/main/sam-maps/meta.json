@@ -1,0 +1,34 @@
+{
+  "title": "SaM Maps",
+  "summary": "Offline-capable GPS maps and turn-by-turn navigation, with Android Auto",
+  "description": "SaM Maps turns your M5Stack CardputerZero into a pocket navigator. With the Cap LoRa-1262 GNSS module attached, it shows your live position from GPS, GLONASS, Galileo and BeiDou on an OpenStreetMap map that pans and zooms smoothly.\r\n\r\nSearch for places, addresses or coordinates, sorted by distance.\r\nTurn-by-turn directions for walking, cycling and driving, with ETA, arrival alerts and automatic rerouting.\r\nNearby: find fuel, food, cafés, ATMs, hospitals, pharmacies, parking and more.\r\nOffline trips: save a route and its map area, then navigate with no internet. You can also add your own .mbtiles maps.\r\nSaved places, history and GPX track recording, with a trip computer.\r\nGNSS status screen with signal bars, accuracy and heading.\r\nAndroid Auto (experimental): plug your Android phone in by USB to show its Google Maps view on the CardputerZero screen.\r\nRuns without root and is fully keyboard-driven. Free software under GPL-3.0-or-later.\r\n\r\nRequires the Cap LoRa-1262 for GPS. Online search, routing and map download need a network connection. Android Auto needs a USB data cable and your user in the plugdev group. Android Auto is a trademark of Google LLC.",
+  "categories": [
+    "Creative & Office",
+    "Lifestyle"
+  ],
+  "license": "GPL-3.0",
+  "share_code": "SMAP",
+  "source_repo": "https://github.com/sanchitminda/",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Sanchit Minda",
+    "github": "sanchitminda"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "sam-maps_icon.png",
+  "published_at": "2026-12-27T11:59:35+00:00",
+  "updated_at": "2026-12-27T11:59:35+00:00"
+}

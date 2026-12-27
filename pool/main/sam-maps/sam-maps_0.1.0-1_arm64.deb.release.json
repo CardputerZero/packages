@@ -1,0 +1,11 @@
+{
+  "filename": "sam-maps_0.1.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/sanchitminda-f3767b34-8446-49fd-bfd3-79d6917ad276__sam-maps_0.1.0-1_arm64.deb",
+  "sha256": "9af962c330379e4def9a33dd38964488daf84860147be615668d9f5d7fc247a3",
+  "size": 458884,
+  "package": "sam-maps",
+  "version": "0.1.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "sanchitminda",
+  "uploader_email": "sanchitminda@users.noreply.github.com"
+}
