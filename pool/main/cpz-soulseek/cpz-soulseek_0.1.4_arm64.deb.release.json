@@ -1,0 +1,11 @@
+{
+  "filename": "cpz-soulseek_0.1.4_arm64.deb",
+  "url": "https://github.com/jmas/packages/releases/download/czdev-buffer/cpz-soulseek_0.1.4_arm64.deb",
+  "sha256": "19df0634bfc2eb7ae2b8fe3df7d6dc3d141c2a34cfaecb295cdad190f9464971",
+  "size": 839256,
+  "package": "cpz-soulseek",
+  "version": "0.1.4",
+  "architecture": "arm64",
+  "uploaded_by": "jmas",
+  "uploader_email": "jmas@users.noreply.github.com"
+}
