@@ -2,7 +2,8 @@
   "title": "ORIGENESIS",
   "summary": "Pocket synthesizer: 14 sound engines, 64 patches, a looper and a Web editor",
   "categories": [
-    "Media"
+    "Media",
+    "Creative & Office"
   ],
   "screenshots": [
     "screenshots/01_grand_piano.png",
@@ -42,5 +43,6 @@
     "display_name": "Tokagetchi"
   },
   "published_at": "2026-12-24T15:37:23+00:00",
-  "updated_at": "2026-12-24T15:37:23+00:00"
+  "updated_at": "2026-12-27T01:05:19+00:00",
+  "source_repo": "https://github.com/oldtokage-collab/ORIGENESIS-synth"
 }
