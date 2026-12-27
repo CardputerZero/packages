@@ -1,0 +1,11 @@
+{
+  "filename": "pub-quiz_1.1.5_arm64.deb",
+  "url": "https://github.com/MrGJones/packages/releases/download/czdev-buffer/pub-quiz_1.1.5_arm64.deb",
+  "sha256": "10ae79f8d4b258bbcba80fdec1eafb079f05c077460d38afc47a69aa6ba7d1c8",
+  "size": 6067704,
+  "package": "pub-quiz",
+  "version": "1.1.5",
+  "architecture": "arm64",
+  "uploaded_by": "MrGJones",
+  "uploader_email": "MrGJones@users.noreply.github.com"
+}
