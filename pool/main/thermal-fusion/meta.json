@@ -1,0 +1,31 @@
+{
+  "title": "THermal_FuSion",
+  "summary": "融合外接热成像摄像头与 CardputerZero 内置摄像头，让温度分布与物体细节同时清晰呈现。",
+  "description": "Thermal Fusion 是一款专为 CardputerZero 开发的双摄热成像应用，通过连接 HIK USB 热成像摄像头，结合设备内置的 IMX219 可见光摄像头，实时叠加物体轮廓与纹理细节，提升热成像画面的辨识度。\r\n\r\n主要功能：\r\n- 实时热成像：直观展示物体表面的冷热分布。\r\n- 双摄图像融合：将可见光细节叠加至热成像画面，使物体轮廓更加清晰。\r\n- 细节增强：支持四档增强强度调节。\r\n- 图像校准：支持画面平移、缩放、旋转及镜像翻转。\r\n- 多距离校准：支持近距离、50cm、远距离三组独立校准参数。\r\n- 配置保存：自动保存校准设置，方便下次使用。\r\n- 离线运行：所有图像均在设备本地实时处理，无需联网。\r\n适用于电子元件发热检查、设备散热分析、日常热源观察及创客实验等场景。\r\n\r\n硬件要求： CardputerZero、兼容的 HIK USB 热成像摄像头。",
+  "categories": [
+    "Media"
+  ],
+  "license": "MIT",
+  "share_code": "THFS",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": true,
+    "external_display": true,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "max",
+    "github": "nilmax111"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "thermal-fusion_icon.png",
+  "published_at": "2026-12-27T03:20:37+00:00",
+  "updated_at": "2026-12-27T03:20:37+00:00"
+}

@@ -1,0 +1,11 @@
+{
+  "filename": "thermal-fusion_1.1.1_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/nilmax111-aaa07a47-c1db-416b-b065-18822329b336__thermal-fusion_1.1.1_all.deb",
+  "sha256": "9774e2eae991c0b44957b21934cee328d41fb6853a5af5ee3528aa3b368c12db",
+  "size": 21504,
+  "package": "thermal-fusion",
+  "version": "1.1.1",
+  "architecture": "all",
+  "uploaded_by": "nilmax111",
+  "uploader_email": "nilmax111@users.noreply.github.com"
+}
