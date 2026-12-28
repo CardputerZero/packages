@@ -1,0 +1,11 @@
+{
+  "filename": "travelrouter-zero_1.3.4-1_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/bfeliberty-f815a4fd-e726-4ec1-b412-34e6e8138783__travelrouter-zero_1.3.4-1_all.deb",
+  "sha256": "1419451b09f20290545f0d25560963fb1705b5ddf2b49abf16f53e911c832fef",
+  "size": 315490,
+  "package": "travelrouter-zero",
+  "version": "1.3.4-1",
+  "architecture": "all",
+  "uploaded_by": "bfeliberty",
+  "uploader_email": "bfeliberty@users.noreply.github.com"
+}
