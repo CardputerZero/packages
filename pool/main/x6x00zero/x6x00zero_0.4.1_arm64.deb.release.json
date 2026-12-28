@@ -1,0 +1,11 @@
+{
+  "filename": "x6x00zero_0.4.1_arm64.deb",
+  "url": "https://github.com/unagisan69/packages/releases/download/czdev-buffer/x6x00zero_0.4.1_arm64.deb",
+  "sha256": "4d7948950544109a86c4d7d9d7ad43de5d5b31eed7c1f091fe3962c9d800add0",
+  "size": 1854320,
+  "package": "x6x00zero",
+  "version": "0.4.1",
+  "architecture": "arm64",
+  "uploaded_by": "unagisan69",
+  "uploader_email": "unagisan69@users.noreply.github.com"
+}
