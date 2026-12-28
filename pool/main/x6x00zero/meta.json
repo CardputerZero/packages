@@ -1,0 +1,41 @@
+{
+  "title": "x6x00zero",
+  "summary": "Xiegu X6100/X6200 receiver with waterfall, CW, FT8/FT4, map and log.",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/home.png",
+    "screenshots/waterfall.png"
+  ],
+  "description": "Listen to a Xiegu X6100 or X6200 running OpenX6X00 over your local network. Enable TCI on the radio for audio and tuning, and Remote for the live waterfall. Set the radio host in Settings. Defaults are x6100.local, TCI port 50001 and Remote port 50002. Use the radio IP address if local name lookup is unavailable.\n\nRadio supports band presets, tuning steps, zoom, volume and mute. CW provides a tone decoder and history. FT8 and FT4 decode locally using DIGU audio. Use Map to view reception reports and Log to review, enter, export or sync contacts. Internet access is needed for remote reports, optional Wavelog or QRZ sync and updates.\n\nReceive only. Selecting a band, CW or a digital mode can change the radio frequency or mode when TCI permits control. No voice, keyer, tuner or digital transmission. Tested with an X6100. X6200 uses the same firmware interface and awaits hardware validation. With optional administrator setup, Linux startup attempts to disable Wi-Fi power saving and persists that preference for active NetworkManager profiles.",
+  "locales": {
+    "zh-CN": {
+      "title": "x6x00zero",
+      "summary": "适用于 OpenX6X00 的 X6100/X6200 接收、瀑布图、CW、FT8/FT4 解码及日志。"
+    },
+    "ja": {
+      "title": "x6x00zero",
+      "summary": "OpenX6X00 搭載 X6100/X6200 用の受信、ウォーターフォール、CW・FT8・FT4 解読とログ。"
+    }
+  },
+  "license": "GPL-3.0-only",
+  "source_repo": "https://github.com/unagisan69/x6x00zero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "X6ZR",
+  "author": {
+    "github": "unagisan69",
+    "display_name": "unagisan69"
+  },
+  "published_at": "2026-12-28T01:24:29+00:00",
+  "updated_at": "2026-12-28T01:24:29+00:00"
+}
