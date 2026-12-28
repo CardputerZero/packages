@@ -1,0 +1,35 @@
+{
+  "title": "Web Reader",
+  "summary": "Read web pages as clean text on your CardputerZero.",
+  "categories": [
+    "Other"
+  ],
+  "screenshots": [
+    "screenshots/start.png",
+    "screenshots/article.png",
+    "screenshots/find.png",
+    "screenshots/links.png",
+    "screenshots/downloads.png",
+    "screenshots/form.png"
+  ],
+  "description": "Web Reader reads web pages as clean text on the CardputerZero panel. Enter an address or search words: URLs open directly, ordinary text searches DuckDuckGo HTML. Choose Full page to render all visible content or Reader to keep the article with Readability, and pick Small, Normal or Large reading text. Headings, quotes, code blocks and tables have clear styling, and Google News and DuckDuckGo result links open the real destination.\n\nClick links directly in the article, or move through links and media with Tab, Shift+Tab and Enter; holding Tab repeats forward. Images, video and audio render as inline framed objects with alt text and open by click. ICO images in page content render as small inline icons without a frame or alt text, load in the background and stay clickable. Images decode PNG, JPEG, WebP and ICO, with a gallery viewer, zoom up to 16x, panning and saving the original file; images that cannot be shown can be saved to Downloads. Audio and direct videos download and open in Media. Find in page marks the current match strongly, and Copy page text copies plain text without URLs or Markdown.\n\nForms can be filled and submitted (GET and POST), with required fields marked and blocked before sending if empty. Back and Forward restore reading positions, and menu chips and the app menu work on every screen. Downloads show progress and percentages, can be cancelled, and files open in their app. Bookmarks and history persist and show domain and date. A 32 MiB disk cache tries the network first and opens a cached page with an OFFLINE marker only when the request fails offline.\n\nIt uses a desktop browser User-Agent and normal browser headers, keeps cookies for the session, and needs the network permission. Google, Bing, Brave, Startpage, Ecosia, Mojeek, Yandex and Yahoo search pages ask whether to use DuckDuckGo HTML instead. Pages that require JavaScript, including Cloudflare browser checks, are explained instead of showing a bare error.",
+  "license": "MIT",
+  "source_repo": "https://github.com/jmas/cpz-web-reader",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "WBRD",
+  "author": {
+    "github": "jmas",
+    "display_name": "Olex Maslakov"
+  },
+  "published_at": "2026-12-28T15:05:24+00:00",
+  "updated_at": "2026-12-28T15:05:24+00:00"
+}
