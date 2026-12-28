@@ -1,0 +1,39 @@
+{
+  "title": "Zero Manager",
+  "summary": "Beginner-friendly EN/ZH app manager & system guardian for CardputerZero.",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/01_home.png",
+    "screenshots/02_health.png",
+    "screenshots/03_apps.png",
+    "screenshots/04_status_power.png"
+  ],
+  "description": "A lightweight, beginner-friendly bilingual (EN / zh-CN) app manager and system guardian for M5Stack CardputerZero. Runs natively on /dev/fb_lcd (320x170 RGB565) with FreeType CJK rendering and tca8418c physical keyboard controls (F/Z/X/C arrow keys, Tab instant EN/ZH toggle on Home). Includes Health Check (0-100 score with jump-to-fix), fast batched App Manager (search, hide, uninstall, purge, protected packages), Fix Center (repair dpkg, broken pkgs, orphan icons, leftover configs, restart APPLaunch), Network Rescue (Wi-Fi, IP, DNS, cardputer.cc), Storage Cleaner with animated progress, Startup Manager, App List Backup, and Status & Power (NTP time sync, safe reboot & shutdown).",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/zero-manager",
+  "icon": "zero-manager.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZMGR",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "Zero 管家",
+      "summary": "面向 CardputerZero 的中英双语应用管理与系统体检工具。"
+    }
+  },
+  "published_at": "2026-12-28T11:09:32+00:00",
+  "updated_at": "2026-12-28T11:09:32+00:00"
+}
