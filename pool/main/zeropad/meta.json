@@ -1,0 +1,40 @@
+{
+  "title": "ZeroPad",
+  "summary": "Wireless mini Stream Deck (4x10 keys) for CardputerZero.",
+  "categories": [
+    "System Tools",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/01_media.png",
+    "screenshots/02_office.png",
+    "screenshots/03_dev.png",
+    "screenshots/04_sys.png"
+  ],
+  "description": "Turn M5Stack CardputerZero into a 320x170 wireless Stream Deck controller. Runs natively on /dev/fb0 (RGB565) with tca8418c input (1-9/0 instant trigger, F/Z/X/C arrow keys, TAB scene switch). Includes 4 scene pages (Media, Office, Dev, System), 4 themes, press-flash animation, zero-dep PC companion with UDP LAN auto-discovery, real CPU/RAM telemetry, and a browser visual key editor.",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroPad",
+  "icon": "zeropad.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZPAD",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "ZeroPad 零控台",
+      "summary": "把 CardputerZero 变成无线迷你 Stream Deck 电脑控制台。"
+    }
+  },
+  "published_at": "2026-12-28T10:41:44+00:00",
+  "updated_at": "2026-12-28T10:41:44+00:00"
+}
