@@ -7,17 +7,8 @@ ERRORS=""
 ERRORS_ZH=""
 mkdir -p /tmp/out
 
-# Third-party submissions always arrive as fork PRs. Same-repo PRs are
-# maintainer/infra changes (e.g. the migration that seeds many authors'
-# packages at once) and must not be judged by the per-submission
-# ownership rules below.
-if [ "${PR_HEAD_REPOSITORY}" = "${GITHUB_REPOSITORY}" ]; then
-  echo "Same-repo (maintainer) PR — skipping third-party submission validation."
-  { echo "## ✅ Validation skipped"; echo; echo "Same-repo (maintainer/infra) PR — third-party submission checks are not applied."; echo; echo "---"; echo; echo "## ✅ 跳过校验"; echo; echo "同仓库 PR（维护者/基础设施变更）不适用第三方提交校验。"; } > /tmp/out/result.md
-  echo "status=success" >> "$GITHUB_OUTPUT"
-  exit 0
-fi
-
+# The workflow is scoped to pool/**. Infrastructure-only changes never
+# enter it. Repository write access does not imply package ownership.
 # Only changes introduced by this PR belong to the submitter.
 # Comparing the two tips also includes unrelated updates on main.
 # Keep BASE_SHA for trusted policy, ownership and version lookups.
@@ -29,7 +20,7 @@ if ! DIFF_BASE_SHA=$(git merge-base "$BASE_SHA" "$HEAD_SHA"); then
   exit 0
 fi
 
-# Ownership is first-come-first-served by GitHub login. On a fork PR the
+# Ownership is first-come-first-served by GitHub login. For all submissions the
 # PR author login is trusted, so it is the authoritative uploader key.
 author_lc=$(printf '%s' "$PR_AUTHOR" | tr '[:upper:]' '[:lower:]')
 
@@ -59,7 +50,7 @@ TOUCHED_PKGS=$(git diff --no-renames --name-only "$DIFF_BASE_SHA".."$HEAD_SHA" |
 for tp in $TOUCHED_PKGS; do
   tp_manifest=""
   tp_ver=""
-  for ex in $(git ls-tree -r "$BASE_SHA" --name-only | grep "^pool/main/${tp}/.*\.deb\.release\.json$" || true); do
+  for ex in $(git ls-tree -r "$BASE_SHA" --name-only -- "pool/main/$tp/" | grep '\.deb\.release\.json$' || true); do
     v=$(git show "$BASE_SHA:$ex" | jq -r '.version // empty' 2>/dev/null || true)
     if [[ -n "$v" ]] && { [[ -z "$tp_ver" ]] || dpkg --compare-versions "$v" gt "$tp_ver" 2>/dev/null; }; then
       tp_ver="$v"; tp_manifest="$ex"
@@ -92,6 +83,11 @@ ADDED_MANIFESTS=$(git diff --no-renames --name-only --diff-filter=A "$DIFF_BASE_
 
 for manifest in $ADDED_MANIFESTS; do
   echo "=== $manifest ==="
+  if [[ ! -f "$manifest" || -L "$manifest" ]] || ! jq -e 'type == "object"' "$manifest" >/dev/null 2>&1; then
+    ERRORS="${ERRORS}- ❌ \`$manifest\` must be a regular file containing a JSON object.\n"
+    ERRORS_ZH="${ERRORS_ZH}- ❌ \`$manifest\` 必须是包含 JSON 对象的普通文件。\n"
+    continue
+  fi
   if [[ "$manifest" != pool/main/* ]]; then
     ERRORS="${ERRORS}- ❌ \`$manifest\` is outside \`pool/main/\`\n"; ERRORS_ZH="${ERRORS_ZH}- ❌ \`$manifest\` 位于 \`pool/main/\` 之外\n"; continue
   fi
@@ -237,7 +233,7 @@ PY
 
   # Existing owner + latest version from the manifests on base.
   existing_ver=""; latest_manifest=""
-  for ex in $(git ls-tree -r "$BASE_SHA" --name-only | grep "^pool/main/${dir_pkg}/.*\.deb\.release\.json$" || true); do
+  for ex in $(git ls-tree -r "$BASE_SHA" --name-only -- "pool/main/$dir_pkg/" | grep '\.deb\.release\.json$' || true); do
     v=$(git show "$BASE_SHA:$ex" | jq -r '.version // empty' 2>/dev/null || true)
     if [[ -n "$v" ]] && { [[ -z "$existing_ver" ]] || dpkg --compare-versions "$v" gt "$existing_ver" 2>/dev/null; }; then
       existing_ver="$v"; latest_manifest="$ex"
@@ -303,10 +299,21 @@ done
 # (this note is informational — the artifact is untrusted).
 NEW_PKGS=""
 for tp in $TOUCHED_PKGS; do
-  # Consume all input: grep -q exits early and makes git fail with
-  # SIGPIPE under pipefail, incorrectly labelling updates as new apps.
-  if ! git ls-tree -r "$BASE_SHA" --name-only | grep "^pool/main/${tp}/[^/]*\.deb\.release\.json$" > /dev/null; then
-    NEW_PKGS="${NEW_PKGS}${tp}\n"
+  # Check each package separately, including a directory left by an
+  # earlier incomplete submission. Match names literally (e.g. a.b vs axb).
+  if git ls-tree --name-only "$BASE_SHA:pool/main/$tp" 2>/dev/null | grep -E '^[^/]+\.deb\.release\.json$' >/dev/null; then
+    continue
+  fi
+  # Removing the entire orphaned directory is a cleanup, not a release.
+  if ! git cat-file -e "$HEAD_SHA:pool/main/$tp" 2>/dev/null; then continue; fi
+  NEW_PKGS="${NEW_PKGS}${tp}\n"
+  found=false
+  for added in $ADDED_MANIFESTS; do
+    if [[ "${added%/*}" == "pool/main/$tp" ]]; then found=true; break; fi
+  done
+  if [[ "$found" != true ]]; then
+    ERRORS="${ERRORS}- ❌ First release of \`$tp\` requires a new \`pool/main/$tp/*.deb.release.json\` manifest. Run \`czdev publish\` with the original .deb.\n"
+    ERRORS_ZH="${ERRORS_ZH}- ❌ 首次发布 \`$tp\` 必须新增 \`pool/main/$tp/*.deb.release.json\` 发布清单。请使用原始 .deb 重新执行 \`czdev publish\`。\n"
   fi
 done
 

@@ -36,7 +36,6 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
           PR_AUTHOR: ${{ github.event.pull_request.user.login }}
-          PR_HEAD_REPOSITORY: ${{ github.event.pull_request.head.repo.full_name }}
         run: |
           set -euo pipefail
           # Run the validator from the trusted base, never from the PR checkout.
@@ -52,5 +51,5 @@ jobs:
           path: /tmp/out
 
       - name: Fail job if validation failed
-        if: steps.validate.outputs.status == 'failure'
+        if: steps.validate.outputs.status != 'success'
         run: exit 1
