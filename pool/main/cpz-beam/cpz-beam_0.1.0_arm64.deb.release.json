@@ -1,0 +1,11 @@
+{
+  "filename": "cpz-beam_0.1.0_arm64.deb",
+  "url": "https://github.com/jmas/packages/releases/download/czdev-buffer/cpz-beam_0.1.0_arm64.deb",
+  "sha256": "67cd94b70e5eb7c595f607afc8ef4b7b11f94aab4399e7605b4ef0394514a7ee",
+  "size": 683164,
+  "package": "cpz-beam",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "jmas",
+  "uploader_email": "jmas@users.noreply.github.com"
+}
