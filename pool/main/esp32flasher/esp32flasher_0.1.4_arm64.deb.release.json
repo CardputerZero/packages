@@ -1,0 +1,11 @@
+{
+  "filename": "esp32flasher_0.1.4_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/esp32flasher_0.1.4_arm64.deb",
+  "sha256": "0d88cc4e7bd48d644d3040712e023169cc1fdaf26e2e151f06dd6f48181c632e",
+  "size": 1993230,
+  "package": "esp32flasher",
+  "version": "0.1.4",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "Moo93egy@users.noreply.github.com"
+}

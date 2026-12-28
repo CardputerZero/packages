@@ -1,0 +1,45 @@
+{
+  "title": "ESP32Flasher",
+  "summary": "Write firmware to ESP32 boards over USB, back them up, watch their serial log.",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/08-writing.png",
+    "screenshots/06-plan.png",
+    "screenshots/10-partitions.png",
+    "screenshots/13-monitor.png",
+    "screenshots/04-wrong-chip.png",
+    "screenshots/02-board.png"
+  ],
+  "description": "ESP32Flasher writes your own firmware files to ESP32 boards, straight from the Cardputer Zero. No computer and no internet connection needed.\n\nSet the side switch to Host, plug the board into the USB-A or USB-C port on the left side, and pick a .bin file from the SD card or a USB drive. ESP32Flasher finds out which chip and how much flash the board has, reads what is in the file, and works out where it belongs.\n\nFiles it understands:\n- complete images made for address 0, and ones that start at the bootloader\n- single programs, which go to the right program slot of the board, and are set to start next\n- Arduino, PlatformIO and ESP-IDF builds, with bootloader and partition table\n- anything else, at an address you type\n\nIt checks before it writes: the wrong chip, a damaged or cut-off file, a program too large for its slot, or files that overlap are refused, with the reason. It tells you which saved data would be lost, and asks before anything is changed. Afterwards the board's flash is compared with the file.\n\nMore tools:\n- Back up the whole flash, or one partition, to a file, and restore a backup from the SD card or a USB drive.\n- See the partitions, and save, replace or erase a single one.\n- Erase everything.\n- Serial monitor with colours, pause, restart, sending text, and saving the log.\n\nChips: ESP32, S2, S3, C2, C3, C5, C6, C61, H2, P4 and ESP8266, through a CP210x, CH340 or FTDI USB chip or the chip's built-in USB.\n\nLimits: boards with flash encryption can only be read. ESP32Flasher never writes eFuses. Use a USB cable that carries data. A board that needs a lot of power may need a powered USB hub.\n\nESP32Flasher uses Espressif's open source flasher library. It is an unofficial app, not affiliated with or endorsed by Espressif Systems. ESP32 is a trademark of Espressif Systems.",
+  "locales": {
+    "zh-CN": {
+      "title": "ESP32Flasher",
+      "summary": "通过 USB 为 ESP32 开发板烧录固件、备份闪存并查看串口日志"
+    },
+    "ar": {
+      "title": "ESP32Flasher",
+      "summary": "اكتب البرامج الثابتة على لوحات ESP32 عبر USB، وانسخها احتياطيًا، وتابع سجلها التسلسلي"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+  "icon": "esp32flasher-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ESPF",
+  "author": {
+    "github": "Moo93egy",
+    "display_name": "Osama"
+  },
+  "published_at": "2026-12-28T20:36:26+00:00",
+  "updated_at": "2026-12-28T20:36:26+00:00"
+}
