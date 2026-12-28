@@ -1,0 +1,11 @@
+{
+  "filename": "pocketcon_0.3.0_arm64.deb",
+  "url": "https://github.com/wwhebian-sudo/PocketCon/releases/download/v0.3.0/pocketcon_0.3.0_arm64.deb",
+  "sha256": "7c64a9489dba9fd3755815738af3517c6023bd7f775addb177f12402cf3d4343",
+  "size": 25758,
+  "package": "pocketcon",
+  "version": "0.3.0",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
