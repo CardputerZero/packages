@@ -1,0 +1,32 @@
+{
+  "title": "Gamepad Mapper",
+  "summary": "Pair Bluetooth gamepads, view live input and map buttons/sticks/combos to keys",
+  "description": "Gamepad Mapper is a pure-Rust 320x170 framebuffer app for M5Stack CardputerZero that pairs Bluetooth gamepads, visualizes sticks/triggers/buttons live, and maps gamepad inputs to virtual keyboard events via uinput.\n\n1 Pad view: live controller diagram with D-Input and X-Input auto-detection, showing mapped keys directly on the D-pad, A/B/X/Y, L1/R1, LT/RT, Select/Start, and stick labels.\n\n2 Map view: switch between profiles (Menu, Retro-Zero, or custom profiles), toggle mapping ON/OFF, and create or delete custom profiles.\n\n3 Edit view: interactively capture single keys or multi-key combos (such as Ctrl+C or Fn+X) from the built-in keyboard for buttons, D-pad, Left Stick, and Right Stick.\n\n4 BT view: scan, pair, connect, disconnect, and forget Bluetooth gamepads with filtering to hide random MAC addresses.\n\nA lightweight udev/systemd background daemon runs only while a gamepad is connected, converting events into a virtual uinput keyboard so both the built-in keyboard and gamepad work simultaneously. Hold SELECT+START for 3 seconds to cycle profiles.\n\nTested with an 8BitDo SN30 Pro in both D-Input and X-Input modes. On Gh0st OS, virtual uinput keyboard forwarding requires the companion feat/extra-keys change in CardPuterZeroOS.\n\nKeys: 1-4 or TAB switch views, UP/DOWN select, ENTER bind/activate, SPACE toggle mapping, ESC quits.",
+  "categories": [
+    "System Tools",
+    "Games"
+  ],
+  "license": "MIT",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "majsi",
+    "github": "majsi"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "gamepad-mapper_icon.png",
+  "published_at": "2026-12-28T18:40:00+00:00",
+  "updated_at": "2026-12-28T18:40:00+00:00"
+}
