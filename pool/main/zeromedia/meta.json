@@ -1,9 +1,8 @@
 {
     "title":  "ZeroMedia",
-    "summary":  "Minimalist dark pocket media center: local music/video, QQ Music, Baidu Netdisk, radio \u0026 e-books.",
+    "summary":  "Pocket media center: music, video, QQ Music, Baidu Netdisk, radio \u0026 e-books.",
     "categories":  [
-                       "Media",
-                       "Tools"
+                       "Media"
                    ],
     "screenshots":  [
                         "screenshots/01_demo.png",
@@ -36,5 +35,5 @@
                               }
                 },
     "published_at":  "2026-12-28T22:22:00+00:00",
-    "updated_at":  "2026-12-28T22:22:00+00:00"
+    "updated_at":  "2026-12-28T23:45:52+00:00"
 }
