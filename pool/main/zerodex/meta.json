@@ -1,8 +1,8 @@
 {
   "title": "ZeroDex",
-  "summary": "Offline pocket object detection Pokedex for CardputerZero (NanoDet-Plus-m, 80 classes in Chinese).",
+  "summary": "Offline pocket object detection Pokedex (80 classes in Chinese).",
   "categories": [
-    "Utility",
+    "AI",
     "Hardware & IoT"
   ],
   "screenshots": [
