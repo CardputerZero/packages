@@ -2,7 +2,8 @@
   "title": "Amiibo Bilingual",
   "summary": "Bilingual (ZH/EN) Amiibo NTAG215 emulator for CardputerZero + Cap CC1101.",
   "categories": [
-    "Utilities"
+    "Hardware & IoT",
+    "System Tools"
   ],
   "screenshots": [
     "screenshots/categories.png",
@@ -28,5 +29,11 @@
     "github": "wwhebian-sudo"
   },
   "published_at": "2026-12-28T14:08:47+00:00",
-  "updated_at": "2026-12-28T14:08:47+00:00"
+  "updated_at": "2026-12-28T14:08:47+00:00",
+  "locales": {
+    "zh-CN": {
+      "title": "Amiibo 双语版",
+      "summary": "CardputerZero + Cap CC1101 (ST25R3916) 中英文双语 Amiibo 模拟器（不含版权 .bin/密钥）。"
+    }
+  }
 }
