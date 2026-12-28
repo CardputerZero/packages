@@ -7,6 +7,8 @@
     "Games"
   ],
   "license": "MIT",
+  "share_code": "GMAP",
+  "source_repo": "https://github.com/majsi/gamepad-mapper",
   "permissions": {
     "additional_hardware": false,
     "background_service": true,
