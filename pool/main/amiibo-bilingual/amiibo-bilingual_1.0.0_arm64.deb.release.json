@@ -1,8 +1,8 @@
 {
   "filename": "amiibo-bilingual_1.0.0_arm64.deb",
   "url": "https://github.com/wwhebian-sudo/packages/releases/download/czdev-buffer/amiibo-bilingual_1.0.0_arm64.deb",
-  "sha256": "1eded09ee3f4c6e07a1c45d0f98ee1f5ae6a0ad2347c13cf2f3fcd88bbcde587",
-  "size": 56716,
+  "sha256": "dbdd5bc568f7a36d504c2b8e4dc7670378c09631003dac7c8f6eb927b0af8bc1",
+  "size": 56528,
   "package": "amiibo-bilingual",
   "version": "1.0.0",
   "architecture": "arm64",
