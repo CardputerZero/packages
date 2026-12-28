@@ -7,7 +7,7 @@
   ],
   "license": "MIT",
   "share_code": "PDFV",
-  "source_repo": "https://github.com/H4W9/CardputerZero_DisplayMOD",
+  "source_repo": "https://github.com/H4W9/CardputerZero_PDFViewer",
   "permissions": {
     "additional_hardware": false,
     "background_service": false,
@@ -31,5 +31,5 @@
   ],
   "icon": "czpdf_icon.png",
   "published_at": "2026-11-25T19:44:31+00:00",
-  "updated_at": "2026-12-28T19:27:57+00:00"
+  "updated_at": "2026-12-28T21:30:38+00:00"
 }
