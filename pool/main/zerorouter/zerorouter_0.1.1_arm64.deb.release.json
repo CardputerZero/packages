@@ -1,0 +1,11 @@
+{
+  "filename": "zerorouter_0.1.1_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/zerorouter_0.1.1_arm64.deb",
+  "sha256": "f29e66ca406b1cccf82e5bf8dc7ec5043eb67aceca04fbe31ea081663e2d48f3",
+  "size": 2611510,
+  "package": "zerorouter",
+  "version": "0.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "Moo93egy@users.noreply.github.com"
+}
