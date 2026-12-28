@@ -1,6 +1,6 @@
 {
   "title": "x6x00zero",
-  "summary": "Xiegu X6100/X6200 receiver with waterfall, CW, FT8/FT4, map and log.",
+  "summary": "X6100/X6200 waterfall, CW decode, FT8/FT4 contacts, map and log.",
   "categories": [
     "Radio & Comms"
   ],
@@ -8,15 +8,15 @@
     "screenshots/home.png",
     "screenshots/waterfall.png"
   ],
-  "description": "Listen to a Xiegu X6100 or X6200 running OpenX6X00 over your local network. Enable TCI on the radio for audio and tuning, and Remote for the live waterfall. Set the radio host in Settings. Defaults are x6100.local, TCI port 50001 and Remote port 50002. Use the radio IP address if local name lookup is unavailable.\n\nRadio supports band presets, tuning steps, zoom, volume and mute. CW provides a tone decoder and history. FT8 and FT4 decode locally using DIGU audio. Use Map to view reception reports and Log to review, enter, export or sync contacts. Internet access is needed for remote reports, optional Wavelog or QRZ sync and updates.\n\nReceive only. Selecting a band, CW or a digital mode can change the radio frequency or mode when TCI permits control. No voice, keyer, tuner or digital transmission. Tested with an X6100. X6200 uses the same firmware interface and awaits hardware validation. With optional administrator setup, Linux startup attempts to disable Wi-Fi power saving and persists that preference for active NetworkManager profiles.",
+  "description": "Control a Xiegu X6100 or X6200 running OpenX6X00 from Cardputer Zero. Enable Browser Remote on the radio, select the profile in Settings and choose Pair Remote. Enter the code shown on the radio. Use a trusted network. Radio and CW listening also require TCI.\n\nTune bands, view the waterfall, decode CW, map stations and record contacts. FT8 and FT4 run on the radio. Press W for the digital waterfall and Tab for the menu. Online reports, updates and optional QRZ or Wavelog sync require internet access.\n\nCall CQ and Call selected can transmit repeatedly, even after Wi-Fi disconnects. Set your licensed call, grid, power and clock on the radio. Verify the antenna, frequency and app power limit before starting. Press Space to request Stop and confirm RX on the radio. Mode or band changes can retune the radio. Voice and CW are receive only.\n\nDigital transmission is experimental. A live 5 W FT8 CQ completed on an X6100. FT4 transmission and X6200 hardware remain untested. With optional administrator setup, Linux startup attempts to disable Wi-Fi power saving and saves that preference for active NetworkManager profiles.",
   "locales": {
     "zh-CN": {
       "title": "x6x00zero",
-      "summary": "适用于 OpenX6X00 的 X6100/X6200 接收、瀑布图、CW、FT8/FT4 解码及日志。"
+      "summary": "适用于 OpenX6X00 的 X6100/X6200 接收、瀑布图、CW、FT8/FT4 收发及日志。"
     },
     "ja": {
       "title": "x6x00zero",
-      "summary": "OpenX6X00 搭載 X6100/X6200 用の受信、ウォーターフォール、CW・FT8・FT4 解読とログ。"
+      "summary": "OpenX6X00 搭載 X6100/X6200 用の受信、ウォーターフォール、CW 解読・FT8/FT4 交信とログ。"
     }
   },
   "license": "GPL-3.0-only",
@@ -37,5 +37,5 @@
     "display_name": "unagisan69"
   },
   "published_at": "2026-12-28T01:24:29+00:00",
-  "updated_at": "2026-12-28T01:24:29+00:00"
+  "updated_at": "2026-12-28T03:57:20+00:00"
 }
