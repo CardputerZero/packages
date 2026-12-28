@@ -1,0 +1,11 @@
+{
+  "filename": "zerobook_1.0.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/wwhebian-sudo-deb1cf46-bd90-419d-8989-cbbdfb129de3__zerobook_1.0.0_arm64.deb",
+  "sha256": "93adcf626c95b59aabf19f6a61619ce57cb4a68eac7ca870615034cbd7dd8ec9",
+  "size": 2462288,
+  "package": "zerobook",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
