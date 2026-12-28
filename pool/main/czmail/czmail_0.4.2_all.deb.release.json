@@ -1,0 +1,11 @@
+{
+  "filename": "czmail_0.4.2_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/H4W9-6537b76a-d453-442b-83a9-af9babad0f2e__czmail_0.4.2_all.deb",
+  "sha256": "cc9ed06fb7bdb9ce6d003c94400b85271d59f6e19ff12644dd1f501d6e259dc5",
+  "size": 56480,
+  "package": "czmail",
+  "version": "0.4.2",
+  "architecture": "all",
+  "uploaded_by": "H4W9",
+  "uploader_email": "h4w9@users.noreply.github.com"
+}
