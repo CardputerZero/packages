@@ -1,0 +1,11 @@
+{
+  "filename": "displaymod_3.3.19_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/H4W9-a45c1a94-b0c8-416c-a55d-5df3b782708d__displaymod_3.3.19_arm64.deb",
+  "sha256": "5a29fc252830304a77d93d5936af658898abaf6fd3e9792ecf4bff118e5dde68",
+  "size": 683374,
+  "package": "displaymod",
+  "version": "3.3.19",
+  "architecture": "arm64",
+  "uploaded_by": "H4W9",
+  "uploader_email": "h4w9@users.noreply.github.com"
+}
