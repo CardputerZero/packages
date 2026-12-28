@@ -49,17 +49,13 @@ jobs:
               owner: context.repo.owner, repo: context.repo.repo, state: 'open',
               head: `${run.head_repository.owner.login}:${run.head_branch}`,
             });
-            const pr = prs.find((p) => p.head.sha === sha);
+            const pr = prs.find((p) => p.head.sha === sha && p.base.ref === 'main');
             if (!pr) {
               core.info(`no open PR at ${sha}; nothing to comment on`);
               return;
             }
             core.setOutput('number', String(pr.number));
             core.setOutput('sha', sha);
-            // Third-party submissions arrive as fork PRs; a same-repo PR is a
-            // maintainer change that validation skips and must not auto-merge.
-            core.setOutput('fork', String(pr.head.repo.full_name !== `${context.repo.owner}/${context.repo.repo}`));
-
             // First release of a new package name needs a human: store policy
             // requires a demo video in the PR before a maintainer merges it.
             // Derived here from the PR's files against its base git tree — never
@@ -68,7 +64,15 @@ jobs:
             const files = await github.paginate(github.rest.pulls.listFiles, {
               owner: context.repo.owner, repo: context.repo.repo, pull_number: pr.number,
             });
-            const pkgs = [...new Set(files.map((f) => f.filename.match(/^pool\/main\/([^/]+)\//))
+            // Both forks and same-repository branches may submit apps.
+            // Check both sides of renames and refuse incomplete file lists.
+            const paths = files.flatMap(f => f.previous_filename
+              ? [f.filename, f.previous_filename] : [f.filename]);
+            const submission = files.length < 3000
+              && paths.length > 0 && paths.every(path => /^pool\/main\/[a-z0-9][a-z0-9.+-]+\//.test(path))
+              && pr.user.type === 'User';
+            core.setOutput('submission', String(submission));
+            const pkgs = [...new Set(paths.map(path => path.match(/^pool\/main\/([^/]+)\//))
               .filter(Boolean).map((m) => m[1]))];
             const { data: tree } = await github.rest.git.getTree({
               owner: context.repo.owner, repo: context.repo.repo,
@@ -101,7 +105,7 @@ jobs:
       - name: Merge the submission
         if: |
           github.event.workflow_run.conclusion == 'success'
-            && steps.pr.outputs.number != '' && steps.pr.outputs.fork == 'true'
+            && steps.pr.outputs.number != '' && steps.pr.outputs.submission == 'true'
             && steps.pr.outputs.new_pkgs == ''
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
