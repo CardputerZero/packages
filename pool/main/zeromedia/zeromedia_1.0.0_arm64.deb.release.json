@@ -1,8 +1,8 @@
 {
     "filename":  "zeromedia_1.0.0_arm64.deb",
     "url":  "https://github.com/wwhebian-sudo/ZeroMedia/releases/download/v1.0.0/zeromedia_1.0.0_arm64.deb",
-    "sha256":  "d43261bfb4152179c43eb551f01758556fcf5bd1cdc791a00b082dd419783e7d",
-    "size":  2554816,
+    "sha256":  "8598879493a9b8b258e427b0808cfc198b2dd7f7f4af8b2ff2cc95f5cf375891",
+    "size":  2553716,
     "package":  "zeromedia",
     "version":  "1.0.0",
     "architecture":  "arm64",
