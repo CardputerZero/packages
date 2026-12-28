@@ -1,0 +1,11 @@
+{
+  "filename": "benchdeck_1.0.0_arm64.deb",
+  "url": "https://github.com/wwhebian-sudo/packages/releases/download/czdev-buffer/benchdeck_1.0.0_arm64.deb",
+  "sha256": "5ccb0d5e4d9cf4fbae95d5af10795ae591b014026c48bcdb9c9de575ec173d8b",
+  "size": 64676,
+  "package": "benchdeck",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}

@@ -1,0 +1,45 @@
+{
+  "title": "BenchDeck",
+  "summary": "Pocket PC telemetry screen, macro deck, serial monitor & I2C/net diagnostics",
+  "categories": [
+    "System Tools",
+    "Development"
+  ],
+  "screenshots": [
+    "screenshots/stat_v1.png",
+    "screenshots/macro.png",
+    "screenshots/serial.png",
+    "screenshots/net.png",
+    "screenshots/alert.png"
+  ],
+  "description": "BenchDeck turns your Cardputer Zero into a versatile desk and lab companion with EN/ZH bilingual UI.\n\nModes (keys 1-4):\n1. STAT: 3-bar CPU / GPU (+temp) / Memory dashboard with live sparkline, CPU & GPU model names, and automatic local device telemetry fallback when no PC is connected.\n2. MACRO: Multi-profile macro key deck (CODE / DESK / LAB) with tactile visual flash feedback for hotkeys, media keys, screen lock and local diagnostics.\n3. SER: Portable USB serial monitor (/dev/ttyUSB*, /dev/ttyACM*) with baud switcher, HEX mode, keyword error alerts and AT presets.\n4. NET: Built-in bilingual Web Console (:8090) with visual macro key editor, one-key Ping and I2C bus scanner.\n\nControls: L to switch EN/ZH, T to cycle themes, M to mute, hold ESC (0.8s) to exit cleanly.",
+  "locales": {
+    "en": {
+      "title": "BenchDeck",
+      "summary": "Pocket PC telemetry screen, macro deck, serial monitor & I2C/net diagnostics"
+    },
+    "zh-CN": {
+      "title": "BenchDeck 口袋副屏",
+      "summary": "口袋 PC 监控副屏、物理宏键盘、便携串口监视器与网络/I2C 诊断仪（中英双语）"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/BenchDeck",
+  "icon": "benchdeck.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "BDK1",
+  "author": {
+    "github": "wwhebian-sudo",
+    "display_name": "BenchDeck Team"
+  },
+  "published_at": "2026-12-28T09:23:51+00:00",
+  "updated_at": "2026-12-28T09:23:51+00:00"
+}
