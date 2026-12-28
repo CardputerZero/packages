@@ -1,0 +1,11 @@
+{
+  "filename": "zutty-zero_0.1.1_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/zutty-zero_0.1.1_arm64.deb",
+  "sha256": "046ba8f90e5a18c4494ea6e3cfe66d7116228d97c40970a5a68855683c55ac3e",
+  "size": 1922814,
+  "package": "zutty-zero",
+  "version": "0.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "Moo93egy@users.noreply.github.com"
+}
