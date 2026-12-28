@@ -333,13 +333,13 @@ class WithdrawalTests(unittest.TestCase):
 
     def test_first_release_comment_handles_a_large_tree_without_sigpipe(self):
         for i in range(1000):
-            path = Path(f'pool/main/zz-later/file-{i:04d}.png')
+            path = Path(f'pool/main/sample/zz-later-{i:04d}.png')
             path.parent.mkdir(parents=True, exist_ok=True)
             path.touch()
         self.commit('add enough paths to exceed the pipe buffer')
         text = (ROOT / '.github/scripts/validate-package-pr.sh').read_text()
-        condition = re.search(r'if ! (git ls-tree[^\n]+); then\n\s+NEW_PKGS=', text)[1]
-        script = 'set -o pipefail\nBASE_SHA=HEAD\ntp=sample\nif ! ' + condition + '; then echo new; else echo update; fi'
+        condition = re.search(r'if (git ls-tree[^\n]+); then\n\s+continue', text)[1]
+        script = 'set -o pipefail\nBASE_SHA=HEAD\ntp=sample\nif ' + condition + '; then echo update; else echo new; fi'
         self.assertEqual(subprocess.check_output(['bash', '-c', script], text=True).strip(), 'update')
         self.old.unlink()
         self.current.unlink()
@@ -508,11 +508,11 @@ class ManifestDiffTests(unittest.TestCase):
 
 
 class ReleaseGateTests(unittest.TestCase):
-    def classify(self, paths, truncated=False, changed=None):
+    def classify(self, paths, truncated=False, changed=None, head="dev/repo", actor="User"):
         text = (ROOT / '.github/workflows/validate-pr-comment.yml').read_text()
         source = text.split('          script: |\n', 1)[1].split('\n      - name: Post comment', 1)[0]
         source = textwrap.dedent(source)
-        payload = {'source': source, 'paths': paths, 'truncated': truncated,
+        payload = {'source': source, 'paths': paths, 'truncated': truncated, 'head': head, 'actor': actor,
                    'changed': changed if changed is not None else [{'filename': 'pool/main/sample/sample_2.0_arm64.deb.release.json'}]}
         runner = r'''
 const fs = require('fs');
@@ -522,7 +522,7 @@ const context = {repo: {owner: 'owner', repo: 'repo'}, payload: {workflow_run: {
   head_sha: 'validated', head_branch: 'branch', head_repository: {owner: {login: 'dev'}}}}};
 const core = {setOutput: (k, v) => outputs[k] = v, info: () => {}};
 const github = {rest: {pulls: {
-  list: async () => ({data: [{number: 42, base: {sha: 'immutable-base'}, head: {sha: 'validated', repo: {full_name: 'dev/repo'}}}]}),
+  list: async () => ({data: [{number: 42, base: {sha: 'immutable-base', ref: 'main'}, user: {type: input.actor}, head: {sha: 'validated', repo: {full_name: input.head}}}]}),
   listFiles: () => {},
 }, git: {getTree: async (args) => {
   if (args.tree_sha !== 'immutable-base' || args.recursive !== 'true') throw Error('wrong base tree');
@@ -534,6 +534,26 @@ new AsyncFunction('github', 'context', 'core', input.source)(github, context, co
   .catch(e => { process.stderr.write(e.message); process.exitCode = 1; });
 '''
         return subprocess.run(['node', '-e', runner], input=json.dumps(payload), text=True, capture_output=True)
+
+    def test_same_repo_and_fork_share_update_and_first_release_policy(self):
+        for head in ('dev/repo', 'owner/repo'):
+            for base, expected in [([], 'sample'), (['pool/main/sample/v1.deb.release.json'], '')]:
+                result = self.classify(base, head=head)
+                self.assertEqual(result.returncode, 0, result.stderr)
+                outputs = json.loads(result.stdout)
+                self.assertEqual(outputs['submission'], 'true')
+                self.assertEqual(outputs['new_pkgs'], expected)
+
+    def test_no_automatic_merge_for_infrastructure_mixed_changes_or_bots(self):
+        app = {'filename': 'pool/main/sample/meta.json'}
+        infra = {'filename': '.github/workflows/example.yml'}
+        for changes, actor in [([infra], 'User'), ([app, infra], 'User'),
+                               ([dict(app, previous_filename=infra['filename'])], 'User'),
+                               ([app], 'Bot')]:
+            result = self.classify(['pool/main/sample/v1.deb.release.json'],
+                                   changed=changes, actor=actor, head='owner/repo')
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertEqual(json.loads(result.stdout)['submission'], 'false')
 
     def test_existing_manifest_is_an_update(self):
         result = self.classify(['pool/main/sample/sample_1.0_arm64.deb.release.json'])
