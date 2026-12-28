@@ -1,0 +1,40 @@
+{
+    "title":  "ZeroMedia",
+    "summary":  "Minimalist dark pocket media center: local music/video, QQ Music, Baidu Netdisk, radio \u0026 e-books.",
+    "categories":  [
+                       "Media",
+                       "Tools"
+                   ],
+    "screenshots":  [
+                        "screenshots/01_demo.png",
+                        "screenshots/02_demo.png",
+                        "screenshots/03_demo.png",
+                        "screenshots/04_demo.png"
+                    ],
+    "description":  "ZeroMedia is a lightweight, native Go framebuffer pocket media center built specifically for M5Stack CardputerZero (320x170 RGB565 /dev/fb0, 46-key tca8418c keyboard, ES8389 audio). Features: Local music (mpv IPC, synced LRC, 512-pt real-time FFT spectrum, sleep timer, screen-off listening), QQ Music (official WeChat/QQ QR login, playlists/charts, VIP badges, free-only filter V, online lyrics, web search-and-play), Local video (single-process ffmpeg RGB565 + PulseAudio/PipeWire synced playback, translucent OSD, resume playback, mute M), Baidu Netdisk (official Passport QR login without AppKey, directory caching, VIP direct streaming, 500 MB LRU cache), Online radio/M3U (24 verified playable Chinese \u0026 international stations including CNR and RTHK), E-book reader (TXT/MD/EPUB with UTF-8/GBK/GB18030 auto-detect, EPUB native TOC, 12/14px font toggle, +-10 page jump), and built-in web console (:8088).",
+    "license":  "MIT",
+    "source_repo":  "https://github.com/wwhebian-sudo/ZeroMedia",
+    "icon":  "zeromedia.png",
+    "permissions":  {
+                        "camera":  false,
+                        "microphone":  false,
+                        "imu":  false,
+                        "network":  true,
+                        "additional_hardware":  false,
+                        "background_service":  false,
+                        "external_display":  false
+                    },
+    "share_code":  "ZMED",
+    "author":  {
+                   "display_name":  "wwhebian-sudo",
+                   "github":  "wwhebian-sudo"
+               },
+    "locales":  {
+                    "zh-CN":  {
+                                  "title":  "ZeroMedia 口袋影音",
+                                  "summary":  "极简暗色口袋影音中心：本地音视频、QQ音乐微信扫码、百度网盘扫码直连、24个实测电台、TXT/MD/EPUB电子书与网页控制台。"
+                              }
+                },
+    "published_at":  "2026-12-28T22:22:00+00:00",
+    "updated_at":  "2026-12-28T22:22:00+00:00"
+}
