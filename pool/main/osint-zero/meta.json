@@ -1,0 +1,49 @@
+{
+  "title": "OSINT Zero",
+  "summary": "47 OSINT tools, one search box: names, sites, IPs, emails, phones and files.",
+  "categories": [
+    "Security",
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/1-home.png",
+    "screenshots/2-tools.png",
+    "screenshots/3-results.png",
+    "screenshots/4-map.png",
+    "screenshots/5-all-tools.png",
+    "screenshots/6-files.png"
+  ],
+  "description": "Type a username, website, IP address, email, phone number, file hash or crypto wallet, or pick a file. OSINT Zero works out what it is and shows only the tools that fit.\n\n- 47 tools: Sherlock, Holehe, Dig, Whois, Subfinder, DNSRecon, DNS Twist, HTTPX, WhatWeb, Photon, SSLScan, Nmap, ExifTool, Tesseract, Binwalk and more.\n- 14 of them are instant and need no download. The others are fetched into your home folder the first time you use them, from fixed addresses with a checksum. No root. Remove them any time.\n- FULL SCAN runs every ready passive tool in a row and puts the same finds together.\n- Clear results: FOUND or MAYBE, how sure it is, and why. Sherlock and Holehe hits are asked again with a made-up name to catch false ones.\n- MAP shows how things connect. Any result can be the next search.\n- Search again later and see what is new. Keep results, filter them, save a report as a web page.\n- Clean Copy makes a copy of a photo without GPS, time and names.\n- Check me: see what strangers can find about you.\n\nPassive and active: every tool says if the target can notice it. Full scan never uses active ones. Only scan what you own or may test.\n\nWhat it sends: the thing you search goes to the public services of the tool you picked, for example crt.sh, urlscan.io, Shodan InternetDB, RIPE, GitHub, Gravatar, XposedOrNot or Have I Been Pwned. The tool page names them. Files stay on the device. No account, no tracking, no background service. History is kept only on the device.\n\nWith 512 MB of memory, close other apps before big tools like Sherlock, which takes a few minutes.\n\nThe first tool list came from the OSINT Framework (MIT). All tools belong to their authors.\n\nKeys: type to search, OK open, F X or arrows move, TAB tools and history, H shows all keys in the results, ESC back.",
+  "locales": {
+    "zh-CN": {
+      "title": "OSINT Zero",
+      "summary": "47 个 OSINT 工具，一个搜索框：用户名、网站、IP、邮箱、电话和文件。"
+    },
+    "zh-TW": {
+      "title": "OSINT Zero",
+      "summary": "47 個 OSINT 工具，一個搜尋框：使用者名稱、網站、IP、信箱、電話和檔案。"
+    },
+    "ja": {
+      "title": "OSINT Zero",
+      "summary": "47 の OSINT ツールを一つの検索欄で。名前、サイト、IP、メール、電話、ファイル。"
+    }
+  },
+  "license": "MIT",
+  "icon": "icon-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "OSNT",
+  "author": {
+    "github": "sl01220",
+    "display_name": "sl01220"
+  },
+  "published_at": "2026-12-29T00:59:51+00:00",
+  "updated_at": "2026-12-29T00:59:51+00:00"
+}

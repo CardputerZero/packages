@@ -1,0 +1,11 @@
+{
+  "filename": "osint-zero_0.3.1_arm64.deb",
+  "url": "https://github.com/sl01220/packages/releases/download/czdev-buffer/osint-zero_0.3.1_arm64.deb",
+  "sha256": "86864c71aa2766a6fd7d9ae846232ade32b26c3cbfe65c5a9e3a089fec2f3690",
+  "size": 440444,
+  "package": "osint-zero",
+  "version": "0.3.1",
+  "architecture": "arm64",
+  "uploaded_by": "sl01220",
+  "uploader_email": "sl01220@users.noreply.github.com"
+}
