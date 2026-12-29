@@ -1,0 +1,11 @@
+{
+  "filename": "crossbear_0.1.0_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/matiasyocca-d028503b-47a6-446e-bdeb-292f5a58525f__crossbear_0.1.0_all.deb",
+  "sha256": "db3229ff6a7148d6ca8bceacd00b3fb4380c50d048812b6a8d87c696b5751c1b",
+  "size": 52484,
+  "package": "crossbear",
+  "version": "0.1.0",
+  "architecture": "all",
+  "uploaded_by": "matiasyocca",
+  "uploader_email": "matiasyocca@users.noreply.github.com"
+}

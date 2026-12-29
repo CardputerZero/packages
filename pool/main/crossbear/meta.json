@@ -1,0 +1,34 @@
+{
+  "title": "Crossbear",
+  "summary": "Point the camera from two places and find where a distant thing is.",
+  "description": "Aim at something far away, press Enter, walk to one side and aim again. Crossbear crosses the two bearings and shows the coordinates on a map, with the error area. It works offline.\r\n\r\nThe bearing can come from the built-in compass (Kickstarter model), an external magnetometer on the Grove port, a known landmark plus the gyroscope, the sun's shadow, a phone on the same network, or by hand. The position comes from the GPS on the Cap LoRa-1262, or you type it.\r\n\r\nIt corrects magnetic declination (WMM2025), accepts more measurements to lower the error, downloads streets from OpenStreetMap for offline use, and exports GPX and GeoJSON.",
+  "categories": [
+    "System Tools",
+    "Hardware & IoT"
+  ],
+  "license": "MIT",
+  "share_code": "BEAR",
+  "source_repo": "https://github.com/matiasyocca/crossbear",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": true,
+    "external_display": false,
+    "imu": true,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Matias Yocca",
+    "github": "matiasyocca"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "crossbear_icon.png",
+  "published_at": "2026-12-29T01:05:39+00:00",
+  "updated_at": "2026-12-29T01:05:39+00:00"
+}
