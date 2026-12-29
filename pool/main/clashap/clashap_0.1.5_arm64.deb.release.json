@@ -1,0 +1,11 @@
+{
+  "filename": "clashap_0.1.5_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/hongzhuoxx-e9686e85-9279-4079-af58-b1efc23dc2dc__clashap_0.1.5_arm64.deb",
+  "sha256": "2f4c6ef5e6a7764297be5891cd00ed742b0c41cd0065d9bbe1bd331fc25da699",
+  "size": 20202548,
+  "package": "clashap",
+  "version": "0.1.5",
+  "architecture": "arm64",
+  "uploaded_by": "hongzhuoxx",
+  "uploader_email": "hongzhuoxx@users.noreply.github.com"
+}
