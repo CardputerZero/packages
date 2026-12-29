@@ -1,0 +1,35 @@
+{
+  "title": "Kodi Zero",
+  "summary": "Keyboard remote for Kodi: playback, add-ons, channels, typing and TV control",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/1-fanart-playing.png",
+    "screenshots/2-details.png",
+    "screenshots/3-now-tv.png",
+    "screenshots/4-favourites-preview.png",
+    "screenshots/5-addons.png",
+    "screenshots/6-menu-find.png"
+  ],
+  "description": "Kodi Zero turns the CardputerZero into a keyboard remote for Kodi 21.\n\nIt finds Kodi on the local network by itself and shows the title, time, progress, cover and fanart of what plays, with cast, plot and lyrics one key away. Browse add-ons, search YouTube, open favourites and tune TV or radio channels by number or name. Type straight into Kodi's text fields, pick subtitles and audio tracks, jump to a time, build a play queue and set a sleep timer.\n\nIt controls the TV over HDMI-CEC, or over infrared with codes learned from your TV remote. It can show the TV screen on Zero, so you can control Kodi from another room, and send your voice or the picture from Zero's camera to the TV. The camera and the microphone run only when you start them.\n\nIt handles several Kodi instances, shows the Kodi log, runs any JSON-RPC method and your own commands from a JSON file.\n\nSETUP\nIn Kodi, open Settings > Services > Control and turn on \"Allow remote control from applications on other systems\". Add-ons, channels, pictures, the TV screen and the log also need \"Allow remote control via HTTP\". The camera needs the package python3-picamera2, the voice python3-av. Use a trusted network, the traffic is not encrypted.\n\nKEYS\nR / X / D / G - Up / down / left / right\nF / Z - OK / back\nC - Context menu\nSpace / S - Play or pause / stop\nV / B / M - Volume down / up / mute\n8 - Menu with everything else, 4 finds a row by its name\nP - Manage Kodi connections\nFn+H - Help\nHold Esc - Quit\n\nDeveloped on Gh0st OS 0.7.2 with Kodi 21.3. M5's stock firmware and CardputerZero Lite have not been tried yet.\n\nKodi Zero is an unofficial app, not affiliated with or endorsed by the Kodi Foundation, M5Stack or YouTube.",
+  "license": "MIT",
+  "source_repo": "https://github.com/jose1711/kodi-zero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": true,
+    "microphone": true,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "KODI",
+  "author": {
+    "github": "jose1711",
+    "display_name": "Jose Riha"
+  },
+  "published_at": "2026-12-29T12:49:18+00:00",
+  "updated_at": "2026-12-29T12:49:18+00:00"
+}

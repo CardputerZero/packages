@@ -1,0 +1,10 @@
+{
+  "filename": "kodi-zero_0.25.0_arm64.deb",
+  "url": "https://github.com/jose1711/kodi-zero/releases/download/v0.25.0/kodi-zero_0.25.0_arm64.deb",
+  "sha256": "ff2d01515e6b3b5792648c5a9b3dca1a63af50cb777b052ebe2c5949fc157143",
+  "size": 1242864,
+  "package": "kodi-zero",
+  "version": "0.25.0",
+  "architecture": "arm64",
+  "uploaded_by": "jose1711"
+}
