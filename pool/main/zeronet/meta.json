@@ -1,9 +1,9 @@
 {
   "title": "ZeroNet",
-  "summary": "Pocket wired network & ops diagnostic tool for CardputerZero (LLDP/CDP, Rogue DHCP, ARP Guard, Multi-Ping, DNS Diff, Scan, Sniffer, TFTP/HTTP rescue).",
+  "summary": "Pocket wired network & ops diagnostic tool for CardputerZero (ZH/EN).",
   "categories": [
     "System Tools",
-    "Network"
+    "Hardware & IoT"
   ],
   "screenshots": [
     "screenshots/01_link_zh.png",
@@ -37,5 +37,5 @@
     }
   },
   "published_at": "2026-12-29T04:25:21+00:00",
-  "updated_at": "2026-12-29T04:25:21+00:00"
+  "updated_at": "2026-12-29T04:49:15+00:00"
 }
