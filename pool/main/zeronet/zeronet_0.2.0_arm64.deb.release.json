@@ -1,0 +1,11 @@
+{
+  "filename": "zeronet_0.2.0_arm64.deb",
+  "url": "https://github.com/wwhebian-sudo/ZeroNet/releases/download/v0.2.0/zeronet_0.2.0_arm64.deb",
+  "sha256": "e20d0d3190ef1b5682918b54e5d48b6ec879bc7a1902f8adee4843f7f077e2bd",
+  "size": 31020,
+  "package": "zeronet",
+  "version": "0.2.0",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
