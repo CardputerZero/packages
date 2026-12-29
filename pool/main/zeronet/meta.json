@@ -1,0 +1,41 @@
+{
+  "title": "ZeroNet",
+  "summary": "Pocket wired network & ops diagnostic tool for CardputerZero (LLDP/CDP, Rogue DHCP, ARP Guard, Multi-Ping, DNS Diff, Scan, Sniffer, TFTP/HTTP rescue).",
+  "categories": [
+    "System Tools",
+    "Network"
+  ],
+  "screenshots": [
+    "screenshots/01_link_zh.png",
+    "screenshots/02_l2.png",
+    "screenshots/03_ping.png",
+    "screenshots/06_ops.png",
+    "screenshots/07_exit_zh.png"
+  ],
+  "description": "ZeroNet turns M5Stack CardputerZero's onboard 10/100M wired Ethernet (SR9900A) into a pocket network & ops diagnostic tool, complementing PocketCon. Built natively for 320x170 /dev/fb0 (RGB565) with tca8418c input (no-Fn nav, hold ESC 2s with progress bar to exit, L key live ZH/EN switch). Features link speed/duplex & Static/VLAN profiles, Rogue DHCP detection, passive LLDP/CDP (with VLAN & PoE), ARP conflict guard, 4-target Multi-Ping & DNS diff, ARP/port/Banner scan, ring-buffer sniffer (200 events, <=5MB pcap), read-only HTTP/TFTP(:69) rescue servers, WOL, NTP offset check, CIDR calculator, and Markdown report LAN export.",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroNet",
+  "icon": "zeronet.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZNET",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "ZeroNet 口袋网工",
+      "summary": "面向 CardputerZero 板载有线网口的口袋网络诊断与运维工具（LLDP/CDP、私接 DHCP、ARP 冲突、多目标 Ping、DNS 对比、抓包、HTTP/TFTP 救砖服）。"
+    }
+  },
+  "published_at": "2026-12-29T04:25:21+00:00",
+  "updated_at": "2026-12-29T04:25:21+00:00"
+}
