@@ -1,0 +1,31 @@
+{
+  "title": "Batch Store",
+  "summary": "Install, upgrade and remove many Store apps at once, with a disk space guard",
+  "description": "Keyboard-driven bulk installer for the 320x170 screen, a terminal and the command line. Pick several apps and review the plan first: it counts dependencies, keeps 512 MB free and never removes anything you did not approve. Share codes, backup and restore of your app list, and recovery after an interrupted batch. Uses the official Store repository; you can add your own APT repositories (key r), and save them with your app list. Installs need your sudo password.",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/list.png",
+    "screenshots/confirm.png"
+  ],
+  "icon": "store-icon.png",
+  "license": "GPL-3.0-or-later",
+  "author": {
+    "github": "Kostadinosk",
+    "display_name": "Konstantinos Kourtis"
+  },
+  "share_code": "BTCH",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "source_repo": "https://github.com/Kostadinosk/cz-batch-store",
+  "published_at": "2026-12-29T12:22:39+00:00",
+  "updated_at": "2026-12-29T12:22:39+00:00"
+}
