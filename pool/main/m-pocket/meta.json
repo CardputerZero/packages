@@ -1,7 +1,7 @@
 {
   "title": "M-Pocket",
   "summary": "A Mastodon client for Cardputer Zero.",
-  "description": "M-Pocket brings Mastodon to the Cardputer Zero. Browse your home timeline and interact with posts in an interface designed for the Cardputer’s compact 320 × 170 screen and keyboard.\r\n\r\nChoose a Mastodon server and sign in by scanning a QR code with your phone or by entering an access token. Save your login on the device to return to your account without signing in again.\r\n\r\nRead and scroll through posts, like them, boost them, or write replies. Content warnings keep sensitive posts hidden until you choose to reveal them. Search for posts on servers that support Mastodon search. Choose a light or dark theme and adjust the text size in settings.\r\n\r\nM-Pocket is open source and available through the Cardputer app store. It requires a network connection and a active Mastodon account.\r\n\r\nImage credits: https://joinmastodon.org\r\n\r\nNot affiliated with Mastodon, Inc. or Mastodon GmbH.\r\n\r\nMade by: DavisW9",
+  "description": "M-Pocket brings Mastodon to the Cardputer Zero, with a keyboard-friendly interface designed for its 320 × 170 screen. Choose your server and sign in by scanning a QR code with your phone or entering an access token. Your login can be saved on the device.\r\n\r\nRead your home timeline, scroll through posts, like and boost them, write replies, and reveal content warnings. Search posts and accounts, browse notifications and favorites, view profiles and recent posts, and follow or unfollow accounts. You can also write posts and edit or delete your own. Some features depend on server support and account permissions.\r\n\r\nRead recently cached home posts when Wi-Fi is unavailable, and manage the cache in settings. Open attached images and use the keyboard to zoom and pan. Choose from six accent colors with light and dark modes, adjust text size, and use focus mode for more reading space. Many common emoji display in monochrome; some emoji sequences and custom server emoji may not appear.\r\n\r\nM-Pocket is open source and requires a Mastodon account and network connection for sign-in and online features.\r\n\r\nImage credits: https://joinmastodon.org\r\n\r\nNot affiliated with Mastodon, Inc. or Mastodon GmbH.\r\n\r\nMade by: DavisW9",
   "categories": [
     "Radio & Comms",
     "Media"
@@ -30,5 +30,5 @@
   ],
   "icon": "m-pocket_icon.png",
   "published_at": "2026-11-18T21:05:31+00:00",
-  "updated_at": "2026-12-23T01:59:39+00:00"
+  "updated_at": "2026-12-28T20:26:35+00:00"
 }
