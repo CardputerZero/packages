@@ -1,0 +1,11 @@
+{
+  "filename": "streetghost_0.9.5_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/lwglabs-fc2f379d-4655-448a-a236-f03783642669__streetghost_0.9.5_all.deb",
+  "sha256": "984235eb5d518662a38d9d0bdf33f40c8071ac5f5b19a172f27ed016cfa538da",
+  "size": 655568,
+  "package": "streetghost",
+  "version": "0.9.5",
+  "architecture": "all",
+  "uploaded_by": "lwglabs",
+  "uploader_email": "lwglabs@users.noreply.github.com"
+}

@@ -1,0 +1,11 @@
+{
+  "filename": "czpdf_0.1.4_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/H4W9-9c355fb7-d3d7-43c2-ab44-3175bc6b582b__czpdf_0.1.4_all.deb",
+  "sha256": "0ef87d7af614b42bafca3eba2450197229d4bfe59ca65f8a4fa28baf3d6ba8f1",
+  "size": 34712,
+  "package": "czpdf",
+  "version": "0.1.4",
+  "architecture": "all",
+  "uploaded_by": "H4W9",
+  "uploader_email": "h4w9@users.noreply.github.com"
+}
