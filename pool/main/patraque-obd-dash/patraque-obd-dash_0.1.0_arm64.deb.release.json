@@ -1,0 +1,11 @@
+{
+  "filename": "patraque-obd-dash_0.1.0_arm64.deb",
+  "url": "https://github.com/Sudrien/packages/releases/download/czdev-buffer/patraque-obd-dash_0.1.0_arm64.deb",
+  "sha256": "d36f19c1f2f6a3a926f220369d6a137b1bf5e00be653f7604845d3af0086a96f",
+  "size": 727116,
+  "package": "patraque-obd-dash",
+  "version": "0.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "Sudrien",
+  "uploader_email": "Sudrien@users.noreply.github.com"
+}

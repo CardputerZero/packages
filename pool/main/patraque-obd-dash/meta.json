@@ -1,0 +1,45 @@
+{
+  "title": "Patraque OBD Dash",
+  "summary": "Engine values, trouble codes and hybrid battery, over Bluetooth. Read only.",
+  "categories": [
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/battery.png",
+    "screenshots/engine.png",
+    "screenshots/codes.png",
+    "screenshots/scan.png",
+    "screenshots/console.png",
+    "screenshots/adapters.png"
+  ],
+  "description": "Needs an ELM327 OBD-II adapter with Classic Bluetooth, in the car's OBD plug. BLE adapters are not supported.\n\nEngine: turns, speed, coolant, load, fuel trims, air flow, temperatures and more, as many of them as the car gives. Trouble codes: stored, pending and permanent. These are standard OBD-II, so for most cars.\n\nHybrid battery: charge, volts and amps, and a bar for each block or cell, so that a weak one is seen. This, and the scan of nine of the car's computers for their codes, are made for a 2016 Toyota Prius.\n\nA console, for other values, in hex.\n\nIt only reads: it cannot clear codes, and controls nothing in the car. All that is asked and answered is kept in a log on the device, and goes nowhere else.\n\nDo not use it while you drive. In English.",
+  "locales": {
+    "zh-CN": {
+      "title": "Patraque OBD Dash",
+      "summary": "通过蓝牙查看汽车的发动机数据、故障码和混动电池，只读取，不控制。"
+    },
+    "ja": {
+      "title": "Patraque OBD Dash",
+      "summary": "車のエンジン、故障コード、ハイブリッド電池をBluetoothで表示。読み取り専用。"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Sudrien/patraque-obd-dash",
+  "icon": "patraque.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "PATR",
+  "author": {
+    "github": "Sudrien",
+    "display_name": "Sudrien"
+  },
+  "published_at": "2026-12-29T04:42:15+00:00",
+  "updated_at": "2026-12-29T04:42:15+00:00"
+}
