@@ -1,0 +1,11 @@
+{
+  "filename": "defeatist-music-player_0.10.0_arm64.deb",
+  "url": "https://github.com/Sudrien/packages/releases/download/czdev-buffer/defeatist-music-player_0.10.0_arm64.deb",
+  "sha256": "07b3d34f99ff3de2b393e5aa88a1776038c8a85ab7395ac6dfaa715d8ee28eba",
+  "size": 2202334,
+  "package": "defeatist-music-player",
+  "version": "0.10.0",
+  "architecture": "arm64",
+  "uploaded_by": "Sudrien",
+  "uploader_email": "Sudrien@users.noreply.github.com"
+}
