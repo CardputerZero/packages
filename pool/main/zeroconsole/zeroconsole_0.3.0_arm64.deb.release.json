@@ -1,0 +1,11 @@
+{
+  "filename": "zeroconsole_0.3.0_arm64.deb",
+  "url": "https://github.com/wwhebian-sudo/ZeroConsole/releases/download/v0.3.0/zeroconsole_0.3.0_arm64.deb",
+  "sha256": "ad365e6377787c13ccd7b3b4018af97b0f98d884f9ff496a1883d81803b720d0",
+  "size": 25786,
+  "package": "zeroconsole",
+  "version": "0.3.0",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
