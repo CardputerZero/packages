@@ -1,0 +1,11 @@
+{
+  "filename": "cp0-calculator0_1.0.1-m5stack1_arm64.deb",
+  "url": "https://github.com/zhuzhe1983/packages/releases/download/czdev-buffer/cp0-calculator0_1.0.1-m5stack1_arm64.deb",
+  "sha256": "ac19ae2f8ca007b137359e942360f59557109f59b823616af782ce985461771d",
+  "size": 475292,
+  "package": "cp0-calculator0",
+  "version": "1.0.1-m5stack1",
+  "architecture": "arm64",
+  "uploaded_by": "zhuzhe1983",
+  "uploader_email": "zhuzhe1983@users.noreply.github.com"
+}
