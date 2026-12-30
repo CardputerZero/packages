@@ -1,0 +1,11 @@
+{
+  "filename": "zero-launcher-switcher_2026.12.27.104131.r44+56cd87dd_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/hzykiss-417be485-2e37-4b3c-a096-d0ef28f298aa__zero-launcher-switcher_2026.12.27.104131.r44%2B56cd87dd_arm64.deb",
+  "sha256": "f814cb8804d3f19fab3d65199d673f3f46621c09058e6b650070977172eed216",
+  "size": 806256,
+  "package": "zero-launcher-switcher",
+  "version": "2026.12.27.104131.r44+56cd87dd",
+  "architecture": "arm64",
+  "uploaded_by": "hzykiss",
+  "uploader_email": "hzykiss@users.noreply.github.com"
+}

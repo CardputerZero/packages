@@ -1,0 +1,35 @@
+{
+  "title": "Zero Launcher Switcher",
+  "summary": "一个新的启动器，配置管理员凭据，一键将完整 Zero 启动器部署到系统，并随时切换到它。",
+  "description": "Zero Launcher Switcher 是 Cardputer Zero 应用商店中的独立部署与切换工具，用于把功能完整的 Zero 启动器安装到设备。\r\n\r\n 输入管理员用户名（root 或当前系统用户）及密码，即可执行完整部署：安装启动器、特权助手、开机自动启动配置、桌面入口和切换脚本。部署完成后，点击“切换到启动器”即可退出官方 APPLaunch 并进入 Zero Launcher。\r\n\r\n 主要特性：\r\n - 图形化配置管理员账号与密码，密码仅用于本次系统授权，不保存、不写入日志\r\n - 一键完整部署 Zero Launcher，效果与手动项目部署一致\r\n - 部署完成后可在应用内直接切换到 Zero Launcher\r\n - 自动配置 tty1 登录启动与桌面入口\r\n - 支持 root 或当前管理员用户通过 su / sudo 授权\r\n - 部署前会校验账号、密码及系统服务状态，失败时给出明确提示\r\n  - 界面简洁，支持中英文显示\r\n \r\n  部署后的 Zero Launcher 提供设置、网络、蓝牙、SSH、终端、存储管理、电池信息、主题与 UI 缩放、自动锁屏等完整功能。",
+  "categories": [
+    "System Tools"
+  ],
+  "license": "MIT",
+  "share_code": "HZYZ",
+  "source_repo": "https://github.com/hzykiss/CardputerZero-Launcher",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "hzy",
+    "github": "hzykiss"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "zero-launcher-switcher_icon.png",
+  "published_at": "2026-12-27T10:56:01+00:00",
+  "updated_at": "2026-12-27T10:56:01+00:00"
+}
