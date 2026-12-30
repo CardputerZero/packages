@@ -1,0 +1,11 @@
+{
+  "filename": "tagtinker_0.3.3_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/matcha-0x2A-4d12c6ab-ed34-47f7-b755-507ccdf704d4__tagtinker_0.3.3_arm64.deb",
+  "sha256": "b00dfa7603c5afcfea32837dd5ef88b2130e14a36346d732dc3da074f5c9c0b1",
+  "size": 22696,
+  "package": "tagtinker",
+  "version": "0.3.3",
+  "architecture": "arm64",
+  "uploaded_by": "matcha-0x2A",
+  "uploader_email": "matcha-0x2a@users.noreply.github.com"
+}
