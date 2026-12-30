@@ -1,0 +1,11 @@
+{
+  "filename": "clawzero_0.2.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/johngreenfield-87a4817d-a977-4f79-9334-ff57f2e97530__clawzero_0.2.0_arm64.deb",
+  "sha256": "d80756dd875478eefd1f2f40739cf9d38aaa10fc5b85312f7f9fc7cc54494726",
+  "size": 1406818,
+  "package": "clawzero",
+  "version": "0.2.0",
+  "architecture": "arm64",
+  "uploaded_by": "johngreenfield",
+  "uploader_email": "johngreenfield@users.noreply.github.com"
+}

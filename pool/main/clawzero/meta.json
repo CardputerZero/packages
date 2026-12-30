@@ -1,7 +1,7 @@
 {
   "title": "ClawZero",
-  "summary": "Lightweight OpenClaw AI companion node with IMX219 camera & telemetry.",
-  "description": "ClawZero turns your M5Stack Cardputer Zero into a lightweight, always-on OpenClaw AI companion node written in Rust (~4 MB RAM footprint). It pairs cleanly with your OpenClaw Gateway so your AI agents can inspect live hardware telemetry and—when explicitly enabled—capture on-demand snapshots from the onboard IMX219 camera.\r\n\r\nKey Features\r\n- Live Hardware Telemetry: Reports battery, system, and device status (device.status and device.info) to your OpenClaw Gateway over a persistent WebSocket connection.\r\n- Opt-In IMX219 Camera (camera.snap): Disabled by default for privacy and toggleable anytime from the Capabilities tab or CLI, pre-calibrated for the Cardputer Zero's upright camera orientation.\r\n- Effortless Pairing: Scan an `openclaw qr` code directly with the smooth live IMX219 viewfinder, browse LAN gateways via hardened mDNS discovery (_openclaw-gw._tcp.local.), or enter a Gateway URL manually.\r\n- Native 320x170 Framebuffer UI: Fast three-tab interface (Status, Connect, Capabilities) with no-Fn navigation (Z/C switch tabs, F/X move, 1/2/3 jump to tabs, Enter select, ESC exit).\r\n- Security-First Architecture: Runs as a dedicated non-root systemd background daemon (`clawzero`) with Ed25519 device identity, TLS pin protection, hardened SRV/A mDNS routing, and zero secrets logged.\r\n\r\nRequirements & Quick Start\r\n1. Run an OpenClaw Gateway (2026.12.17+) with Linux node commands allowed (`device.status`, `device.info`, `camera.snap`).\r\n2. Launch ClawZero from APPLaunch, open the Connect tab, and scan a QR code from `openclaw qr --url wss://<your-gateway>` (or select Discover LAN / Manual URL).\r\n3. Approve the pending pairing request on your OpenClaw Gateway—the background daemon stays connected even after you exit the UI.",
+  "summary": "Lightweight OpenClaw companion node",
+  "description": "ClawZero turns your Cardputer Zero into a lightweight (~4 MB RSS), non-root OpenClaw companion node with a dedicated 4-tab 320×170 framebuffer UI and background systemd daemon.\r\n\r\nAll hardware capabilities are strict opt-in (off by default) and can be toggled at any time directly from the device or over SSH.\r\n\r\nFeatures:\r\n- 4-Tab Keyboard UI (1:Stat, 2:Conn, 3:Caps, 4:Msgs): Navigate with 1–4 or Z/C, scroll with F/X, confirm with Enter, and exit cleanly with ESC.\r\n- Quick Pairing: Pair with your OpenClaw Gateway via live IMX219 QR scan or manual WebSocket URL entry.\r\n- Notifications (system.notify): Receive OpenClaw alerts in the 4:Msgs tab with unread counts, priority markers, wrapped detail view, and optional speaker chimes.\r\n- Camera (camera.list & camera.snap): Opt-in onboard IMX219 snapshots with configurable resolution (640×480 / 1280×720 / 1920×1080), JPEG quality (60 / 75 / 90), and rotation (180° / 0°).\r\n- Audio (audio.record & audio.play): Opt-in 16 kHz mono WAV mic capture, WAV playback, and synthesized alert/chime tones directly over ES8389 ALSA.\r\n- Expansion Cap Awareness & GNSS (location.get): Non-destructive detection for Cap LoRa-1262 (ATGM336H-6N GNSS) with automatic 5V rail power management and opt-in precise or ~2 km coarse location queries.\r\n- Device Telemetry (device.info & device.status): Battery, Wi-Fi, system metrics, and attached expansion cap status.\r\n\r\nWhat's New in v0.2.0:\r\n- Added 4:Msgs notifications tab and system.notify support.\r\n- Added camera.list, per-call camera.snap controls, and scrollable 3:Caps settings.\r\n- Added opt-in mic recording, speaker playback, and notification chimes.\r\n- Added Cap LoRa-1262 expansion cap detection and opt-in GNSS location.get.\r\n- Refreshed APPLaunch icon and updated Store screenshots.\r\n\r\nNote: Requires an existing OpenClaw Gateway with desired node commands enabled in gateway.nodes.commands.allow. Power off the Cardputer Zero before swapping expansion caps, and attach the RP-SMA antenna before powering on Cap LoRa-1262.",
   "categories": [
     "Hardware & IoT",
     "AI"
@@ -10,12 +10,12 @@
   "share_code": "CLW0",
   "source_repo": "https://github.com/johngreenfield/clawzero",
   "permissions": {
-    "additional_hardware": false,
+    "additional_hardware": true,
     "background_service": true,
     "camera": true,
     "external_display": false,
     "imu": false,
-    "microphone": false,
+    "microphone": true,
     "network": true
   },
   "author": {
@@ -25,9 +25,10 @@
   "screenshots": [
     "screenshots/screenshot-0.png",
     "screenshots/screenshot-1.png",
-    "screenshots/screenshot-2.png"
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
   ],
   "icon": "clawzero_icon.png",
   "published_at": "2026-12-23T10:51:26+00:00",
-  "updated_at": "2026-12-23T10:51:26+00:00"
+  "updated_at": "2026-12-30T15:46:52+00:00"
 }
