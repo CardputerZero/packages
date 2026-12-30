@@ -1,0 +1,32 @@
+{
+  "title": "xangi AI client",
+  "summary": "xangi AI client with Cloud STT, live camera Q&A, and SSE streaming.",
+  "description": "A lightweight 320x170 Framebuffer AI assistant client for M5Stack CardputerZero connecting to a host xangi instance.\r\n\r\nKey Features:\r\n- Real-time SSE streaming with compact 320x170 RGB565 rendering\r\n- Push-to-Talk (F1) Cloud STT voice input (Groq / Gemini / OpenAI) with Voice AutoSend\r\n- Auto-detected CSI / USB camera with live viewfinder (Ctrl+P) to send photos with text or voice comments\r\n- Automatic power-save mode on idle timeout (wakes on any physical key)\r\n- Multi-device ID tracking and automatic i2c-1 bus self-recovery guard\r\n- Instant 3-language switching (English / Japanese / Simplified Chinese) and API key setup in Settings\r\n\r\nRequires a host running xangi (companion plugin: github.com/yutacar/xangi-cardputer-zero-plugin).",
+  "categories": [
+    "Hardware & IoT",
+    "AI"
+  ],
+  "license": "MIT",
+  "share_code": "XNGI",
+  "source_repo": "https://github.com/yutacar/xangi-cardputer-zero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": true,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": true
+  },
+  "author": {
+    "display_name": "yutacar",
+    "github": "yutacar"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png"
+  ],
+  "icon": "xangi-cardputer-zero_icon.png",
+  "published_at": "2026-12-28T08:27:29+00:00",
+  "updated_at": "2026-12-28T08:27:29+00:00"
+}

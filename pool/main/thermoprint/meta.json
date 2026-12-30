@@ -1,0 +1,45 @@
+{
+  "title": "ThermoPrint",
+  "summary": "Print text and images on Fichero D11S and Cat thermal printers",
+  "categories": [
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/01-start-graphite-pl.png",
+    "screenshots/02-text-edit-pl.png",
+    "screenshots/03-text-preview-pl.png",
+    "screenshots/04-image-graphite-pl.png",
+    "screenshots/05-settings-graphite-pl.png",
+    "screenshots/06-print-progress-pl.png"
+  ],
+  "description": "Natywna aplikacja graficzna na Cardputer Zero do drukowania tekstu i obrazów na drukarce etykiet Fichero D11S oraz drukarkach Cat. Edytor tekstu z polskimi znakami, podgląd wydruku, filtry obrazów (dopasowanie, obrót, jasność, kontrast, negatyw, próg, dithering), trzy motywy, język polski i angielski. Obsługa wyłącznie z klawiatury, bez dotyku.",
+  "locales": {
+    "pl": {
+      "title": "ThermoPrint",
+      "summary": "Drukuj tekst i obrazy na Fichero D11S oraz drukarkach Cat"
+    },
+    "en": {
+      "title": "ThermoPrint",
+      "summary": "Print text and images on Fichero D11S and Cat thermal printers"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Liptoon/cardputerzero-thermoprint",
+  "icon": "thermoprint.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "THPR",
+  "author": {
+    "github": "Liptoon",
+    "display_name": "Publius"
+  },
+  "published_at": "2026-12-27T20:52:56+00:00",
+  "updated_at": "2026-12-27T20:52:56+00:00"
+}

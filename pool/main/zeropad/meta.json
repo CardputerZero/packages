@@ -1,0 +1,41 @@
+{
+  "title": "ZeroPad",
+  "summary": "Wireless mini Stream Deck with built-in LAN PC companion download.",
+  "categories": [
+    "System Tools",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/01_media.png",
+    "screenshots/02_office.png",
+    "screenshots/03_dev.png",
+    "screenshots/04_sys.png",
+    "screenshots/05_guide.png"
+  ],
+  "description": "Turn M5Stack CardputerZero into a 320x170 wireless Stream Deck controller. Runs natively on /dev/fb0 (RGB565) with tca8418c input (1-9/0 instant trigger, F/Z/X/C arrow keys, TAB scene switch, H setup guide). Includes a built-in LAN download server (http://<Zero-IP>:8888) so users can download the PC companion directly from the device over WiFi with zero manual IP configuration (UDP auto-discovery). 4 scene pages (40 keys), 4 themes, press-flash animation, real CPU/RAM readout and Web key editor.",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroPad",
+  "icon": "zeropad.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZPAD",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "ZeroPad 零控台",
+      "summary": "无线迷你 Stream Deck，内置局域网 PC 伴侣一键下载。"
+    }
+  },
+  "published_at": "2026-12-29T11:09:04+00:00",
+  "updated_at": "2026-12-29T11:09:04+00:00"
+}

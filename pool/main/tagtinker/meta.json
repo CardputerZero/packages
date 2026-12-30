@@ -1,0 +1,32 @@
+{
+  "title": "Tagtinker",
+  "summary": "Native 1.25 MHz PP4 infrared ESL toolkit for Cardputer Zero (C11)",
+  "description": "Native Linux C11 port of TagTinker / TagTinker-Enhanced (EE 0.3) for M5Stack Cardputer Zero (BCM2837 / CM0).\r\n\r\nFeatures:\r\n- Jitter-free 1.25 MHz PP4 infrared carrier on GPIO12 using hardware PWM0 + DMA (no LIRC, no external MCU).\r\n- Native 320x170 LCD + keyboard UI (F/X: navigate, Z/C: adjust, Enter/Space: send, Esc: back/quit).\r\n- Persistent known barcodes (~/.config/tagtinker/barcodes.txt) and automatic BMP scan with live 152x152 preview.\r\n- Full CLI (info, ping, wakeup, debug, led, page, image, multi-target, --dry-run).\r\n\r\nPermissions note:\r\n- Driving GPIO12 PWM0+DMA via /dev/mem requires root privileges.\r\n- Without root, the UI launches normally from APPLaunch (navigation, barcode list, BMP preview) and warns if IR root rights are missing.\r\n- To enable hardware IR: run `sudo tagtinker ui` from terminal, or add `/etc/sudoers.d/tagtinker` for passwordless IR subcommands (see README).",
+  "categories": [
+    "System Tools",
+    "Other"
+  ],
+  "license": "GPL-3.0-only",
+  "share_code": "TTNK",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "matcha-0x2A",
+    "github": "matcha-0x2A"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "tagtinker_icon.png",
+  "published_at": "2026-12-28T09:56:16+00:00",
+  "updated_at": "2026-12-28T09:56:16+00:00"
+}

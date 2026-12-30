@@ -1,0 +1,11 @@
+{
+  "filename": "xangi-cardputer-zero_1.0.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/yutacar-c1a85ebc-d434-4b42-9c49-948bd48e98b7__xangi-cardputer-zero_1.0.0-1_arm64.deb",
+  "sha256": "0fed92771a0e36ac135c24dce8d17b33b823467accb242f3a3383ca8776b6a7f",
+  "size": 61596,
+  "package": "xangi-cardputer-zero",
+  "version": "1.0.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "yutacar",
+  "uploader_email": "yutacar@users.noreply.github.com"
+}

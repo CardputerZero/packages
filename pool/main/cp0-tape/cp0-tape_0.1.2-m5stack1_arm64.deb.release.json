@@ -1,0 +1,11 @@
+{
+  "filename": "cp0-tape_0.1.2-m5stack1_arm64.deb",
+  "url": "https://github.com/zhuzhe1983/packages/releases/download/czdev-buffer/cp0-tape_0.1.2-m5stack1_arm64.deb",
+  "sha256": "01e9404ec75f2920749d855626a9aaa45ecc0583601b979958d7b66a1de7a7d5",
+  "size": 343416,
+  "package": "cp0-tape",
+  "version": "0.1.2-m5stack1",
+  "architecture": "arm64",
+  "uploaded_by": "zhuzhe1983",
+  "uploader_email": "zhuzhe1983@users.noreply.github.com"
+}
