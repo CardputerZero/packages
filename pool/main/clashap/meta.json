@@ -1,0 +1,34 @@
+{
+  "title": "Z0_ClashAP",
+  "summary": "Clash Meta 代理与 Wi-Fi 热点管理，本机走代理，热点设备自动共享",
+  "description": "Z0_ClashAP 是专为 M5Stack Cardputer Zero 设计的 Clash Meta (mihomo) 代理与 Wi-Fi 热点一体化应用。\r\n\r\n- 原生 320×170 中文界面，适配实体键盘：1-4 或 Z/C 切页，F/X 上下选择，Enter 确认，Esc 退出\r\n- 一键开关 TUN 透明代理和 Wi-Fi 热点，支持规则、全局、直连三种模式\r\n- 服务以非 root 账号在后台运行，退出界面后代理和热点继续工作\r\n- 接入有线网络后可作为便携路由器，连上热点的设备自动通过代理上网\r\n- 节点页可切换策略组和节点，并测试延迟\r\n- 设备页显示本机 IP，以及已连接热点设备的 IP 和主机名\r\n- 用手机或电脑浏览器打开 http://<设备IP>:8088，即可导入订阅、修改热点设置、切换节点和测速\r\n- 支持 Clash YAML、Base64 订阅和常见节点链接，并保留订阅自带的 DNS 设置\r\n- 内置 mihomo v1.19.36 核心及 GeoIP、GeoSite 数据库\r\n\r\n通过热点共享网络时，请把 USB Switch 拨到 Host 并接上网线。本应用不提供节点，需自行导入订阅。本应用非 mihomo 官方制作。",
+  "categories": [
+    "System Tools",
+    "Other"
+  ],
+  "license": "GPL-3.0",
+  "share_code": "Z0AP",
+  "source_repo": "https://github.com/hongzhuoxx/Z0_ClashAP",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "狩护",
+    "github": "hongzhuoxx"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "clashap_icon.png",
+  "published_at": "2026-12-29T07:25:02+00:00",
+  "updated_at": "2026-12-29T07:25:02+00:00"
+}
