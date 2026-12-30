@@ -3,7 +3,7 @@
   "summary": "Track your cardputer.cc AppStore PR reviews, CI checks & mirror sync.",
   "categories": [
     "System Tools",
-    "Developer Tools"
+    "Development"
   ],
   "screenshots": [
     "screenshots/01_queue.png",
