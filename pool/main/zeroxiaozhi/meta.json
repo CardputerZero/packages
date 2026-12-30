@@ -1,0 +1,41 @@
+{
+  "title": "ZeroXiaoZhi",
+  "summary": "Bilingual continuous-conversation XiaoZhi AI voice terminal with MCP control.",
+  "categories": [
+    "Lifestyle",
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/01_chat_zh.png",
+    "screenshots/02_clock.png",
+    "screenshots/03_reader_en.png",
+    "screenshots/04_timer.png",
+    "screenshots/05_activation_qr.png"
+  ],
+  "description": "Bilingual (ZH/EN) continuous-conversation XiaoZhi AI pocket voice terminal for M5Stack CardputerZero (320x170). Runs natively on /dev/fb0 (RGB565) with tca8418c keyboard grab, PipeWire audio (parec/pacat), and ctypes libopus0 binding — tailored for CM0 low-memory footprint.\n\nFeatures:\n- Hands-free continuous conversation (auto energy VAD + resume after TTS)\n- Official XiaoZhi AI protocol (api.tenclass.net) with QR code pairing helper\n- Built-in MCP tool server: voice control volume, mute, theme, language, timer & system status\n- 3 views (V): dual chat bubbles, large-text reader, and minimalist desk clock\n- Extras: quick prompts (P), persistent chat history (H), text input (T), Pomodoro timer (C), settings (S), ZH/EN toggle (E)",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroXiaoZhi",
+  "icon": "zeroxiaozhi.png",
+  "permissions": {
+    "camera": false,
+    "microphone": true,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZXZH",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "小智零 ZeroXiaoZhi",
+      "summary": "中英双语连续对话小智AI语音终端：扫码绑定、MCP语音控机、多视图气泡/大字/时钟、番茄钟与历史记录。"
+    }
+  },
+  "published_at": "2026-12-30T07:14:39+00:00",
+  "updated_at": "2026-12-30T07:14:39+00:00"
+}
