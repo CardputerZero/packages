@@ -1,0 +1,11 @@
+{
+  "filename": "zeropad_1.1.0_arm64.deb",
+  "url": "https://github.com/wwhebian-sudo/ZeroPad/releases/download/v1.1.0/zeropad_1.1.0_arm64.deb",
+  "sha256": "778650ef57df5d61e509ec3186a397da73f41100d7efa42c2e0f676666042973",
+  "size": 19660,
+  "package": "zeropad",
+  "version": "1.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
