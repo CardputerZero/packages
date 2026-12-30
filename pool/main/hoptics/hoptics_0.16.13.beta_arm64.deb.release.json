@@ -1,0 +1,11 @@
+{
+  "filename": "hoptics_0.16.13.beta_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Languskhan-91d06353-ea3d-4c5f-b77b-9a12775584da__hoptics_0.16.13.beta_arm64.deb",
+  "sha256": "7b05d2d97e4f87221239819f5d6c44cee89546bc0c007cad80d11346bc1839bb",
+  "size": 4394000,
+  "package": "hoptics",
+  "version": "0.16.13~beta",
+  "architecture": "arm64",
+  "uploaded_by": "Languskhan",
+  "uploader_email": "languskhan@users.noreply.github.com"
+}
