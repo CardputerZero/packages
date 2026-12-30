@@ -1,0 +1,11 @@
+{
+  "filename": "sin-zero_0.14.0_arm64.deb",
+  "url": "https://github.com/sl01220/packages/releases/download/czdev-buffer/sin-zero_0.14.0_arm64.deb",
+  "sha256": "72a4aabbb9be449f02e7da0b2a82c9eb950128f951719151709b59f394ba82c9",
+  "size": 4335750,
+  "package": "sin-zero",
+  "version": "0.14.0",
+  "architecture": "arm64",
+  "uploaded_by": "sl01220",
+  "uploader_email": "sl01220@users.noreply.github.com"
+}
