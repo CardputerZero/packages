@@ -1,0 +1,11 @@
+{
+  "filename": "cp0-tempo_0.1.0-m5stack1_arm64.deb",
+  "url": "https://github.com/zhuzhe1983/packages/releases/download/czdev-buffer/cp0-tempo_0.1.0-m5stack1_arm64.deb",
+  "sha256": "64e03b1ac78911e6f22b6fefcd6aa4b4739b17563aa7d5e1922c717d3dd25323",
+  "size": 367448,
+  "package": "cp0-tempo",
+  "version": "0.1.0-m5stack1",
+  "architecture": "arm64",
+  "uploaded_by": "zhuzhe1983",
+  "uploader_email": "zhuzhe1983@users.noreply.github.com"
+}
