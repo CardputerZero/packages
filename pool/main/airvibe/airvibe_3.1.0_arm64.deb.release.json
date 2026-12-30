@@ -1,0 +1,11 @@
+{
+  "filename": "airvibe_3.1.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/ViiFii-886c3ae3-5414-4a5e-96ac-729a612f61ab__airvibe_3.1.0_arm64.deb",
+  "sha256": "daf1b220cbf6ff41d453665fb25e883fa0d43d802c490e4624df72f5ab25e8fc",
+  "size": 40038,
+  "package": "airvibe",
+  "version": "3.1.0",
+  "architecture": "arm64",
+  "uploaded_by": "ViiFii",
+  "uploader_email": "viifii@users.noreply.github.com"
+}
