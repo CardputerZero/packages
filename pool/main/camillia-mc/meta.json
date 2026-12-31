@@ -1,0 +1,41 @@
+{
+  "title": "Camillia for MeshCore",
+  "summary": "MeshCore chat, DMs and contacts over the Cap LoRa-1262",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/1-home.png",
+    "screenshots/2-chat.png"
+  ],
+  "description": "Camillia for MeshCore brings the Camillia UI to MeshCore on the CardputerZero. Chat on channels, send direct messages, see your contacts and repeaters, and change channels and radio settings, all from the keyboard. Talks to stock MeshCore nodes, including people messaging from the MeshCore phone apps. Requires the M5Stack Cap LoRa-1262 (SX1262 + GPS). Uses the device's Wi-Fi for the clock and an optional web config. The radio runs while the app is open. Camillia for Meshtastic uses the same Cap, so run only one of the two at a time.",
+  "locales": {
+    "zh-CN": {
+      "title": "Camillia for MeshCore",
+      "summary": "通过 Cap LoRa-1262 使用 MeshCore 聊天、私信与联系人"
+    },
+    "ja": {
+      "title": "Camillia for MeshCore",
+      "summary": "Cap LoRa-1262 で MeshCore のチャット、DM、連絡先"
+    }
+  },
+  "license": "GPL-3.0-or-later",
+  "source_repo": "https://github.com/oumike/camillia-mc",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "CMMC",
+  "author": {
+    "github": "oumike",
+    "display_name": "oumike"
+  },
+  "published_at": "2026-12-31T01:28:59+00:00",
+  "updated_at": "2026-12-31T01:28:59+00:00"
+}
