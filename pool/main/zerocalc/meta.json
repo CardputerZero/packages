@@ -1,0 +1,33 @@
+{
+  "title": "ZeroCalc",
+  "summary": "Standard and scientific calculator for CardputerZero",
+  "description": "ZeroCalc is a fast, keyboard-first calculator built for the CardputerZero 320x170 display.\r\n\r\nTwo independent modes:\r\n- STANDARD: add, subtract, multiply, divide, decimals and context-aware percentages. Try 200+10% (220), 200-10% (180), 200*10% (20) or 50% (0.5).\r\n- SCIENTIFIC: a full expression engine with parentheses, implicit multiplication, powers, factorial, roots, logarithms, trigonometry, hyperbolic functions, constants, combinatorics, number theory and random numbers. It includes DEG/RAD modes, Ans, memory (M+/MR/MC), a live preview and a browsable calculation history.\r\n\r\nControls are designed for the 46-key keyboard: TAB switches mode, ENTER evaluates, ESC clears (hold to exit), F1 or Fn+H opens help, F2 switches DEG/RAD, F7/F8 browses history, F3/F4/F5 manage memory. The Sym layer is decoded natively so percentage, power, parentheses and factorial are one chord away.\r\n\r\nZeroCalc is a dependency-free native framebuffer application. It needs no network, camera, microphone, IMU or external hardware.",
+  "categories": [
+    "System Tools",
+    "Emulators"
+  ],
+  "license": "MIT",
+  "share_code": "ZCAL",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "web2012",
+    "github": "wwccyy2912"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "zerocalc_icon.png",
+  "published_at": "2026-12-31T15:42:17+00:00",
+  "updated_at": "2026-12-31T15:42:17+00:00"
+}
