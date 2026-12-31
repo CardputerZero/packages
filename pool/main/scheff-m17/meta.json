@@ -1,0 +1,40 @@
+{
+  "title": "Scheff M17",
+  "summary": "M17 digital voice for hams: talk on M17 reflectors over the internet",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/home.png"
+  ],
+  "description": "An M17 digital voice client: pick a reflector and module from the M17 host list and hold the Space bar to talk, with Codec 2 voice and the stations heard shown as they key up. Audio uses the built-in speaker and microphone, or a USB headset when one is plugged in. Needs your amateur radio callsign and the device's network; a web page on port 8573 sets the callsign and manages saved reflectors.",
+  "locales": {
+    "zh-CN": {
+      "title": "Scheff M17",
+      "summary": "业余无线电 M17 数字语音客户端：通过互联网连接 M17 反射器"
+    },
+    "ja": {
+      "title": "Scheff M17",
+      "summary": "アマチュア無線用 M17 デジタル音声クライアント：インターネット経由で M17 リフレクターに接続"
+    }
+  },
+  "license": "GPL-3.0-or-later",
+  "source_repo": "https://github.com/oumike/scheff-m17",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": true,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "SM17",
+  "author": {
+    "github": "oumike",
+    "display_name": "oumike"
+  },
+  "published_at": "2026-12-31T17:11:34+00:00",
+  "updated_at": "2026-12-31T17:11:34+00:00"
+}
