@@ -1,0 +1,11 @@
+{
+  "filename": "okou_0.5.0_arm64.deb",
+  "url": "https://github.com/e7h4n/okou-zero/releases/download/v0.5.0/okou_0.5.0_arm64.deb",
+  "sha256": "26732a9d41592950200b189ec7303d9e35c9fa9b13c89dcb67a5baa5ef4ee735",
+  "size": 1195862,
+  "package": "okou",
+  "version": "0.5.0",
+  "architecture": "arm64",
+  "uploaded_by": "e7h4n",
+  "uploader_email": "813596+e7h4n@users.noreply.github.com"
+}
