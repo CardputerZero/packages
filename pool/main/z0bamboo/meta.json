@@ -1,0 +1,35 @@
+{
+  "title": "Z0_Bamboo",
+  "summary": "竹子监控：在 Cardputer Zero 上同时盯多台拓竹 3D 打印机，支持局域网直连和拓竹账号登录，只看不控。",
+  "description": "Z0_Bamboo（竹子监控）是专门为 M5Stack Cardputer Zero 做的拓竹 3D 打印机多机监控软件。全程以普通用户身份运行，只读不控制，退出后所有连接都会断开，不留后台。\r\n\r\n- **多机总览**：支持 P2S、X1、H2、P1、A1 系列，一屏显示 3 台打印机，能看到状态、进度、剩余时间，以及当前走的是局域网还是云端。\r\n- **两种连接方式**：可以登录拓竹账号（中国区或国际区），自动导入账号下的打印机，支持邮箱验证码和两步验证，只保存登录令牌，不保存密码。也可以局域网直连：自动发现打印机，或者手动填 IP、序列号和访问码。在同一个局域网时会优先走局域网。\r\n- **详情页**：进度环，喷嘴、热床、腔体温度和风扇转速，AMS 四个料槽的颜色、余量和湿度，外挂料盘，以及 HMS 故障码的中英文说明（不联网也能看）。\r\n- **摄像头截图**：在局域网内可以按需截图，也可以定时刷新。P2S、X1、H2 需要在打印机上打开 LAN Only Liveview。\r\n- **提醒**：打印完成、失败或出现新故障时会闪屏提醒，并记录历史。\r\n- **界面**：CD 架式卡片主菜单，第一次打开选择中文或 English，之后在首页卡片按 Enter 随时切换。",
+  "categories": [
+    "Hardware & IoT"
+  ],
+  "license": "MIT",
+  "share_code": "Z03D",
+  "source_repo": "https://github.com/hongzhuoxx/Z0_Bamboo.git",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "狩护",
+    "github": "hongzhuoxx"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "z0bamboo_icon.png",
+  "published_at": "2026-12-31T07:24:16+00:00",
+  "updated_at": "2026-12-31T07:24:16+00:00"
+}

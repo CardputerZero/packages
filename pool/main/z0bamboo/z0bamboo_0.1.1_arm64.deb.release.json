@@ -1,0 +1,11 @@
+{
+  "filename": "z0bamboo_0.1.1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/hongzhuoxx-bacf659e-f401-4bf1-a686-330cf0689b56__z0bamboo_0.1.1_arm64.deb",
+  "sha256": "6b9e84c7ffc508cd50d986f3290795cb5ee3af9852072a5e065d295a2972bdcb",
+  "size": 1991340,
+  "package": "z0bamboo",
+  "version": "0.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "hongzhuoxx",
+  "uploader_email": "hongzhuoxx@users.noreply.github.com"
+}
