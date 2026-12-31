@@ -1,0 +1,35 @@
+{
+  "title": "Zerotodo",
+  "summary": "Bilingual pocket todo app with offline Pinyin IME, phone QR input & desk clock.",
+  "description": "Zerotodo is a lightweight bilingual (EN/ZH) pocket todo app designed for M5Stack Cardputer Zero (320x170 LCD, 46-key keyboard).\r\n\r\nKey Features:\r\n- Opens directly onto tasks with horizontal tabs (Today / Important / All / Done + custom lists)\r\n- Bare F/X/Z/C navigation (no Fn required), Space to complete, N to add, Enter for action menu\r\n- Built-in offline SQLite Pinyin IME (~1.2ms open, <1ms lookup, Tab toggles EN/CN)\r\n- Phone QR LAN web input (port 8765, on-demand) for fast Chinese task entry from your phone\r\n- Gentle PipeWire (pw-play) chime feedback for ES8389-Audio\r\n- Standby desk clock dashboard (key B) with battery status and auto-dimming\r\n- Marquee scroll for long selected titles & one-click Clear Completed\r\n- Key G toggles EN/ZH UI instantly; hold ESC 1.5s to exit cleanly\r\n\r\nSource & Demo Video: https://github.com/wwhebian-sudo/zerotodo/releases/tag/v1.0.0",
+  "categories": [
+    "Creative & Office",
+    "Lifestyle"
+  ],
+  "license": "MIT",
+  "share_code": "ZTDO",
+  "source_repo": "https://github.com/wwhebian-sudo/zerotodo",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
+  ],
+  "icon": "zerotodo_icon.png",
+  "published_at": "2026-12-31T13:30:35+00:00",
+  "updated_at": "2026-12-31T13:30:35+00:00"
+}
