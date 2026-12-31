@@ -1,0 +1,11 @@
+{
+  "filename": "netsword_0.2.10_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/hongzhuoxx-cff64e0b-1837-4d3b-aa88-de2270fb4b7a__netsword_0.2.10_arm64.deb",
+  "sha256": "213ac995d88dc5b51102ad2b6b0a6076aa547edd3fa59fee1470ea3b948b5881",
+  "size": 2457368,
+  "package": "netsword",
+  "version": "0.2.10",
+  "architecture": "arm64",
+  "uploaded_by": "hongzhuoxx",
+  "uploader_email": "hongzhuoxx@users.noreply.github.com"
+}
