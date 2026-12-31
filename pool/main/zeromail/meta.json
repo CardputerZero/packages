@@ -1,9 +1,9 @@
 {
   "title": "ZeroMail",
-  "summary": "Bilingual pocket IMAP/SMTP email client with multi-account, OTP badges, encryption & AI summary.",
+  "summary": "Bilingual pocket IMAP/SMTP email client with OTP badges & AI summary.",
   "categories": [
-    "Network",
-    "Productivity"
+    "Creative & Office",
+    "Radio & Comms"
   ],
   "screenshots": [
     "screenshots/01_inbox.png",
