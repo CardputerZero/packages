@@ -1,0 +1,11 @@
+{
+  "filename": "glide-synth_4.0-1_arm64.deb",
+  "url": "https://github.com/CHARL3X/packages/releases/download/czdev-buffer/glide-synth_4.0-1_arm64.deb",
+  "sha256": "a870dfc76ad2bbbf896dbcdd76d65a400034ceb521f428a53db77981f15225f9",
+  "size": 369196,
+  "package": "glide-synth",
+  "version": "4.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "CHARL3X",
+  "uploader_email": "CHARL3X@users.noreply.github.com"
+}
