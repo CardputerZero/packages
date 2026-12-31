@@ -1,0 +1,11 @@
+{
+  "filename": "scheff-echolink_4.2.0_arm64.deb",
+  "url": "https://github.com/oumike/packages/releases/download/czdev-buffer/scheff-echolink_4.2.0_arm64.deb",
+  "sha256": "4bfbdc3c944e624386fd4ad84439fff73086e23599906630fb75c5a85629861e",
+  "size": 536070,
+  "package": "scheff-echolink",
+  "version": "4.2.0",
+  "architecture": "arm64",
+  "uploaded_by": "oumike",
+  "uploader_email": "michael.cojocari@gmail.com"
+}
