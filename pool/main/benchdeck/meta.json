@@ -6,13 +6,13 @@
     "Development"
   ],
   "screenshots": [
-    "screenshots/stat_v1.png",
-    "screenshots/macro.png",
-    "screenshots/serial.png",
-    "screenshots/net.png",
-    "screenshots/alert.png"
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png"
   ],
-  "description": "BenchDeck turns your Cardputer Zero into a versatile desk and lab companion with EN/ZH bilingual UI.\n\nModes (keys 1-4):\n1. STAT: 3-bar CPU / GPU (+temp) / Memory dashboard with live sparkline, CPU & GPU model names, and automatic local device telemetry fallback when no PC is connected.\n2. MACRO: Multi-profile macro key deck (CODE / DESK / LAB) with tactile visual flash feedback for hotkeys, media keys, screen lock and local diagnostics.\n3. SER: Portable USB serial monitor (/dev/ttyUSB*, /dev/ttyACM*) with baud switcher, HEX mode, keyword error alerts and AT presets.\n4. NET: Built-in bilingual Web Console (:8090) with visual macro key editor, one-key Ping and I2C bus scanner.\n\nControls: L to switch EN/ZH, T to cycle themes, M to mute, hold ESC (0.8s) to exit cleanly.",
+  "description": "BenchDeck turns your Cardputer Zero into a versatile desk and lab companion with EN/ZH bilingual UI.\r\n\r\nModes (keys 1-4):\r\n1. STAT: 3-bar CPU / GPU (+temp) / Memory dashboard with live sparkline, CPU & GPU model names, and automatic local device telemetry fallback when no PC is connected.\r\n2. MACRO: Multi-profile macro key deck (CODE / DESK / LAB) with tactile visual flash feedback for hotkeys, media keys, screen lock and local diagnostics.\r\n3. SER: Portable USB serial monitor (/dev/ttyUSB*, /dev/ttyACM*) with baud switcher, HEX mode, keyword error alerts and AT presets.\r\n4. NET: Built-in bilingual Web Console (:8090) with visual macro key editor, one-key Ping and I2C bus scanner.\r\n\r\nControls: L to switch EN/ZH, T to cycle themes, M to mute, hold ESC (0.8s) to exit cleanly.",
   "locales": {
     "en": {
       "title": "BenchDeck",
@@ -25,21 +25,21 @@
   },
   "license": "MIT",
   "source_repo": "https://github.com/wwhebian-sudo/BenchDeck",
-  "icon": "benchdeck.png",
+  "icon": "benchdeck_icon.png",
   "permissions": {
-    "camera": false,
-    "microphone": false,
-    "imu": false,
-    "network": true,
     "additional_hardware": false,
     "background_service": false,
-    "external_display": false
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
   },
   "share_code": "BDK1",
   "author": {
     "github": "wwhebian-sudo",
-    "display_name": "BenchDeck Team"
+    "display_name": "Hebian"
   },
   "published_at": "2026-12-28T09:23:51+00:00",
-  "updated_at": "2026-12-28T09:23:51+00:00"
+  "updated_at": "2026-12-31T13:49:28+00:00"
 }
