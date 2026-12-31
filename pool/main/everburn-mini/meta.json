@@ -1,0 +1,36 @@
+{
+  "title": "Everburn Mini",
+  "summary": "A crackling fireplace in your pocket, and a cat with opinions about it.",
+  "categories": [
+    "Games",
+    "Lifestyle"
+  ],
+  "screenshots": [
+    "screenshots/1-cabin.png",
+    "screenshots/2-driftwood.png",
+    "screenshots/3-toss.png",
+    "screenshots/4-purr.png",
+    "screenshots/5-asleep.png",
+    "screenshots/6-morning.png"
+  ],
+  "description": "Snow outside, a log cabin, and a fire that never goes out.\n\nThe flames are a real fluid simulation, and they are what lights the room. Beside them sits a cat. It watches the fire, washes, folds itself up, falls asleep if you leave it alone, and tells you what it thinks of you. The sun rises and sets outside the window by the real time.\n\nThrow things into the fire and see how they burn: ten kinds, from damp logs to driftwood, which burns blue. The cat has something to say about every one of them.\n\nCONTROLS\n1 to 9, 0 - throw something in\nSpace (hold) - bellows\nP or Enter - pet the cat\nT - hear from the cat\nW / S or up / down - fire higher, lower\nM - volume, or off\nH - help\nEsc (hold) - leave\n\nEverything you see and hear is made by code as it runs. Free and open source (MIT).",
+  "license": "MIT",
+  "source_repo": "https://github.com/Ixitxachitl/cardputer-fire-game",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "BURN",
+  "author": {
+    "github": "Ixitxachitl",
+    "display_name": "Ixitxachitl"
+  },
+  "published_at": "2026-12-31T19:36:24+00:00",
+  "updated_at": "2026-12-31T19:36:24+00:00"
+}

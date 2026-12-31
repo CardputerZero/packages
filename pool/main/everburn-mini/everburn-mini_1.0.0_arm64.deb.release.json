@@ -1,0 +1,11 @@
+{
+  "filename": "everburn-mini_1.0.0_arm64.deb",
+  "url": "https://github.com/Ixitxachitl/packages/releases/download/czdev-buffer/everburn-mini_1.0.0_arm64.deb",
+  "sha256": "5fbd0d4b1439990bce7cabf6d5495eed76e2f0ffa4a292ea2644a496737a8757",
+  "size": 713266,
+  "package": "everburn-mini",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "Ixitxachitl",
+  "uploader_email": "16951681+Ixitxachitl@users.noreply.github.com"
+}
