@@ -1,0 +1,11 @@
+{
+  "filename": "cpz-ir-remote_1.0.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/gitkatze-527577f4-213f-4356-b72d-f6973e650e3c__cpz-ir-remote_1.0.0-1_arm64.deb",
+  "sha256": "ca1ae9fcf615fb48aeaab519139857df2640b8ba3395dbbb48164b99676522c7",
+  "size": 11057824,
+  "package": "cpz-ir-remote",
+  "version": "1.0.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "gitkatze",
+  "uploader_email": "gitkatze@users.noreply.github.com"
+}
