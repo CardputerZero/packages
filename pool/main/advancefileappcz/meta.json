@@ -1,7 +1,7 @@
 {
   "title": "AdvFileApp",
   "summary": "File Explorer, open USB drives, Apps backup and .DEB install",
-  "description": "Advance File Apps for Cardputer Zero\r\nA dual-pane file manager, app manager, USB mounter and web file server for the M5Stack Cardputer Zero.\r\n\r\nBy Bomberman30\r\n\r\nFeatures\r\nFile manager\r\nTwo panes: copy, move, cut and paste, rename, delete, multi-select.\r\nConflict dialog for existing files: Overwrite, New name, Skip or Cancel.\r\nProgress bar for copy and move.\r\nShow or hide hidden files, install .deb packages.\r\nApps\r\nList and search installed packages.\r\nUninstall, or uninstall and purge config.\r\nBack up an installed app as a .deb in home/debs.\r\nUSB drives\r\nMount, unmount and open external drives.\r\nNTFS needs the kernel ntfs3 driver or the ntfs-3g package.\r\nWebUI\r\nConnect the Cardputer to WiFi and select Start WebUI.\r\nOpen the address shown on screen and enter the PIN.\r\nBrowse, upload (drag and drop), download and delete files.\r\nKeep the display on while using it (Settings > Screen > DarkTime > 0).\r\n\r\nSecurity: WebUI uses unencrypted HTTP. Use it only on a trusted network. It locks after 10 wrong PIN attempts.",
+  "description": "Advance File Apps for Cardputer Zero\r\nA dual-pane file manager, app manager, USB mounter and web file server for the M5Stack Cardputer Zero.\r\n\r\nBy Bomberman30\r\n\r\nFeatures\r\nFile manager\r\nTwo panes: copy, move, cut and paste, rename, delete, multi-select.\r\nConflict dialog for existing files: Overwrite, New name, Skip or Cancel.\r\nProgress bar for copy and move.\r\nShow or hide hidden files, install .deb packages.\r\nApps\r\nList and search installed packages.\r\nUninstall, or uninstall and purge config.\r\nBack up an installed app as a .deb in home/debs.\r\nUSB drives\r\nMount, unmount and open external drives.\r\nNTFS needs the kernel ntfs3 driver or the ntfs-3g package.\r\nWebUI\r\nConnect the Cardputer to WiFi and select Start WebUI.\r\nOpen the address shown on screen and enter the PIN.\r\nBrowse, upload (drag and drop), download and delete files.\r\nKeep the display on while using it (Settings > Screen > DarkTime > 0).\r\n\r\nFull File Recovery\r\n\r\nSecurity: WebUI uses unencrypted HTTP. Use it only on a trusted network. It locks after 10 wrong PIN attempts.",
   "categories": [
     "System Tools"
   ],
@@ -26,5 +26,5 @@
   ],
   "icon": "advancefileappcz_icon.png",
   "published_at": "2026-12-16T07:02:07+00:00",
-  "updated_at": "2026-12-26T20:15:32+00:00"
+  "updated_at": "2026-12-31T23:25:28+00:00"
 }
