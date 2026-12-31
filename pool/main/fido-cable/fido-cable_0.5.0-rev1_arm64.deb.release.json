@@ -1,0 +1,11 @@
+{
+  "filename": "fido-cable_0.5.0-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/tototo31-5a4857be-1676-4c79-9e5c-6ae40e869658__fido-cable_0.5.0-rev1_arm64.deb",
+  "sha256": "dcdab6a6d8fcf09ab2ed7a969daad4dbdbadd6cf8d4377db5ba056acf9de28df",
+  "size": 2391842,
+  "package": "fido-cable",
+  "version": "0.5.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "tototo31",
+  "uploader_email": "tototo31@users.noreply.github.com"
+}
