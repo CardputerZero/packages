@@ -1,0 +1,11 @@
+{
+  "filename": "camillia-mc_0.6.0_arm64.deb",
+  "url": "https://github.com/oumike/packages/releases/download/czdev-buffer/camillia-mc_0.6.0_arm64.deb",
+  "sha256": "f12c6eae9ae0798b1a3cb2a1c9fc4b0f6389b5d5f4bdffa2c00be45184a8a8ba",
+  "size": 39560320,
+  "package": "camillia-mc",
+  "version": "0.6.0",
+  "architecture": "arm64",
+  "uploaded_by": "oumike",
+  "uploader_email": "michael.cojocari@gmail.com"
+}
