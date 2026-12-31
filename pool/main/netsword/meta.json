@@ -1,0 +1,36 @@
+{
+  "title": "Z0_NSword",
+  "summary": "Cardputer Zero 上的口袋网络与工控调试工具箱，可以做局域网侦测、Wi-Fi 分析、网络配置、TCP/UDP/HTTP、串口和 Modbus/S7",
+  "description": "Z0_NSword（网剑）是专门为 M5Stack Cardputer Zero 做的网络、串口和工业协议工具箱，全程以普通用户身份运行，界面支持中文和 English 切换。\r\n\r\n- **主菜单**：CD 架式卡片菜单，第 1 张是动态的网剑 Logo，按 Enter 切换中英文。左右键翻卡片，Enter 进入功能；短按 Esc 返回，长按 Esc 退出。\r\n- **局域网侦测**：扫描局域网里的设备，用完整的 IEEE 厂商库识别设备类型，新出现的设备会高亮，随机 MAC 会单独标注，扫描结果可以导出成 JSON 或 CSV。\r\n- **Wi-Fi 分析仪**：显示 2.4G 和 5G 热点列表、各信道的拥挤程度和实时信号曲线。\r\n- **网络配置**：可以给指定网卡或已保存的网络设置 DHCP 或静态 IP、子网掩码、网关和 DNS，网关可以留空，方便直连 PLC。内置常用方案，生效前会二次确认，也能一键恢复 DHCP。\r\n- **网络诊断**：Ping（带延迟波形和抖动）、端口扫描、路由追踪、DNS 查询。\r\n- **协议调试**：TCP/UDP 客户端和服务端，服务端能回复全部或指定客户端，默认监听所有地址。HTTP 客户端可以自定义请求头和请求体，内置 JSON、Bearer 等预设；HTTP 服务端能自选监听地址。串口工具支持 ASCII 和 HEX 收发。\r\n- **工业协议**：Modbus TCP 支持 FC01–06/15/16、多种数据类型和四种字节序；西门子 S7 支持 S7-200 SMART、300、400、1200、1500 的 DB/M/I/Q 区读写。默认只读锁定，写入前会二次确认，防止误操作现场设备。\r\n- **手机网页端**：应用打开时在 8089 端口提供网页，手机上也能操作。退出应用后，所有服务都会停止，不在后台常驻。",
+  "categories": [
+    "System Tools",
+    "Other"
+  ],
+  "license": "MIT",
+  "share_code": "Z0NS",
+  "source_repo": "https://github.com/hongzhuoxx/Z0_NSword.git",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "狩护",
+    "github": "hongzhuoxx"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "netsword_icon.png",
+  "published_at": "2026-12-31T02:52:20+00:00",
+  "updated_at": "2026-12-31T02:52:20+00:00"
+}
