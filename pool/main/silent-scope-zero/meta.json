@@ -1,0 +1,32 @@
+{
+  "title": "Silent Scope Zero",
+  "summary": "Remake of the classic game Silent Scope for the Cardputer Zero",
+  "description": "Silent Scope Zero is a 32-bit retro arcade sniper game built for the M5Stack Cardputer Zero, putting you in the role of Agent Zero as a terrorist syndicate infiltrates the city and puts a $1,000,000 bounty on your head.\r\n\r\n​Using accelerometer tilt aiming (with 3-step calibration, deadzone tuning, reversible Y-axis, and keyboard fallback) plus a dual-view optical scope, you scan rooftops, parks, and downtown blocks for perspective-scaled targets—zooming in dynamically (2.3×–4.2×) to eliminate hostiles before their threat rings turn red.\r\n\r\n​Campaign & Highlights\r\n​Three-Stage Bounty Hunt: Mission briefings before each area across Skyscraper, Wooded Park, and Urban Block (72s per stage, 15 targets each).\r\n​Bonus Bomb Defusal Round: After Stage 2, locate, zoom in on, and deactivate 10 bombs planted on city buildings within 28s.\r\n\r\n​Final Boss — Extraction Gunship: Track a moving armored helicopter (7 HP, 42s escape timer) across the skyline and interrupt its attacks before the ring turns red.\r\n\r\n​Risk-Reward Progression: Land a Quick Shot within 1.0s of zooming in for +175 points and +1s on the clock, unlock a 2-shot magazine at 50 career kills, and toggle Extra Hard Mode in Settings ([S]) to hide radar rings and zoomed-out threat bars.\r\n\r\n​Standalone Arcade Polish: Synthesized procedural PCM audio with non-blocking startup caching, persistent saves at ~/.config/silent-scope-zero/save.json, and APPLaunch .deb packaging (v1.0.9).",
+  "categories": [
+    "Games"
+  ],
+  "license": "MIT",
+  "share_code": "BSSZ",
+  "source_repo": "https://github.com/TheBeserkerBob/Silent-Scope-Zero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": true,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "BeserkerBob",
+    "github": "TheBeserkerBob"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "silent-scope-zero_icon.png",
+  "published_at": "2027-01-01T22:04:07+00:00",
+  "updated_at": "2027-01-01T22:04:07+00:00"
+}
