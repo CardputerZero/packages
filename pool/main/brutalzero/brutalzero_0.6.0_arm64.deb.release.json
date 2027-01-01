@@ -1,0 +1,11 @@
+{
+  "filename": "brutalzero_0.6.0_arm64.deb",
+  "url": "https://github.com/therezor/packages/releases/download/czdev-buffer/brutalzero_0.6.0_arm64.deb",
+  "sha256": "7b72b282c62ea155eddef2b4c2956a411cd198474a0535a4075441c35769080a",
+  "size": 16301236,
+  "package": "brutalzero",
+  "version": "0.6.0",
+  "architecture": "arm64",
+  "uploaded_by": "therezor",
+  "uploader_email": "therezor@users.noreply.github.com"
+}
