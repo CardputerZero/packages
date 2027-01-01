@@ -1,0 +1,33 @@
+{
+  "title": "ZeroTheme",
+  "summary": "Theme & wallpaper store for Cardputer Zero: 18 themes, AI art & custom SFX.",
+  "description": "M5Stack Cardputer Zero theme & wallpaper store featuring 18 built-in themes (17 AI artworks + custom 44.1kHz startup/shutdown/key SFX packs, key SFX normalized to comfortable -11 dB), 18 wallpapers, 2x2 poster store UI, F/X/Z/C no-Fn navigation, 2s Esc hold-to-exit progress bar, SFX preview (P), favorites (H), category filter (R), DIY accent tuner (E), bilingual zh/en toggle, rootless instant theme switching, and GitHub store sync with Issue-form submissions.",
+  "categories": [
+    "System Tools",
+    "Creative & Office"
+  ],
+  "license": "MIT",
+  "share_code": "ZTHM",
+  "source_repo": "https://github.com/wwhebian-sudo/zerotheme-store",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "hebian",
+    "github": "wwhebian-sudo"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "zerotheme_icon.png",
+  "published_at": "2026-12-30T00:18:40+00:00",
+  "updated_at": "2026-12-30T00:18:40+00:00"
+}

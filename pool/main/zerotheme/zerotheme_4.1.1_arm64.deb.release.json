@@ -1,0 +1,11 @@
+{
+  "filename": "zerotheme_4.1.1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/wwhebian-sudo-b4d27bbc-5d85-428b-bd4c-3a52c39b61f6__zerotheme_4.1.1_arm64.deb",
+  "sha256": "a99d3c84d003341b0d239c213e4040cfe15c4bb49e65edaae788e7e116bdb82b",
+  "size": 14103756,
+  "package": "zerotheme",
+  "version": "4.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
