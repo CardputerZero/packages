@@ -1,0 +1,11 @@
+{
+  "filename": "zero98-usbfiles_2.5.3-1_arm64.deb",
+  "url": "https://github.com/Gr00vyZero/packages/releases/download/czdev-buffer/zero98-usbfiles_2.5.3-1_arm64.deb",
+  "sha256": "82c46a433f60da112dbc0c839efdc902c3ced54f638925a48bd0c9502234f3dd",
+  "size": 473418,
+  "package": "zero98-usbfiles",
+  "version": "2.5.3-1",
+  "architecture": "arm64",
+  "uploaded_by": "Gr00vyZero",
+  "uploader_email": "Gr00vyZero@users.noreply.github.com"
+}
