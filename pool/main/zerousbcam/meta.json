@@ -1,0 +1,32 @@
+{
+  "title": "ZeroUSBcam",
+  "summary": "Live view, recording, photos and playback for USB webcams on M5Stack Cardp Zero",
+  "description": "Live view, recording, photos and playback for USB webcams on M5Stack Cardputer Zero\r\n\r\nUse\r\n\r\n1. Set USB to **Host** mode and plug the webcam into the USB-A port.\r\n2. Open **ZeroUSBCam** from the launcher. Live view starts automatically.\r\n\r\n| Key | Action |\r\n|---|---|\r\n| R | Start or stop recording |\r\n| S | Take a photo (not while recording) |\r\n| P | Play the latest recording (not while recording) |\r\n| L | Return to live view, or retry the camera |\r\n| Q or Esc | Quit |\r\n\r\nA red square on the preview means recording is in progress. It is not saved into the video.\r\n\r\n## Your files\r\n\r\nPhotos (`.jpg`) and videos (`.mkv`) are saved in `~/ZeroUSBCam`, named by date and time.\r\n\r\nTo copy them to a computer:\r\n\r\n```sh\r\nscp -r <user>@<device-ip>:ZeroUSBCam .\r\n```\r\n\r\n## Troubleshooting\r\n\r\n| Problem | What to try |\r\n|---|---|\r\n| No icon | Run `systemctl --user restart APPLaunch` |\r\n| \"No USB camera\" | Check Host mode, reconnect the camera, press **L**. Run `lsusb` to confirm it's detected |\r\n| Video stopped | Read `~/ZeroUSBCam/ffmpeg.log` |\r\n| App closes or keys do nothing | Run `/usr/share/APPLaunch/bin/zerousbcam` over SSH and note the error |\r\n\r\n## Limitations\r\n\r\n- No sound\r\n- Capture is requested at 640×480\r\n- The preview pauses briefly when you take a photo or start recording\r\n- Playback covers only the latest recording\r\n- Cameras without MJPEG may record choppily\r\n- Not listed in the M5Stack AppStore\r\n\r\n## Uninstall\r\n\r\n```sh\r\nsudo apt remove zerousbcam\r\nsystemctl --user restart APPLaunch",
+  "categories": [
+    "Security",
+    "Education"
+  ],
+  "license": "GPL-3.0",
+  "share_code": "OEMS",
+  "source_repo": "https://github.com/oemspace/ZeroUsbCam/",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": true,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": false
+  },
+  "author": {
+    "display_name": "Oemspace",
+    "github": "oemspace"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png"
+  ],
+  "icon": "zerousbcam_icon.png",
+  "published_at": "2027-01-01T11:32:08+00:00",
+  "updated_at": "2027-01-01T11:32:08+00:00"
+}
