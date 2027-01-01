@@ -1,7 +1,7 @@
 {
   "title": "Rabbit Hole Zero",
-  "summary": "Explore radio, electronics and technology, one rabbit hole at a time.",
-  "description": "Welcome to Rabbit Hole Zero!\r\n\r\nBuilt for the curious. Powered by discovery.\r\n\r\nRabbit Hole Zero is designed to make technology approachable, educational and fun for everyone, regardless of experience.\r\n\r\nThis initial developer preview introduces:\r\n\r\n• Beginner friendly technology guides\r\n• Interactive Morse code learning\r\n• Antenna and frequency guides\r\n• Hardware expansion information\r\n• Simple keyboard navigation\r\n\r\nFuture updates aim to introduce live radio exploration, NFC and RFID, LoRa communication, GPS, wireless discovery and guided experiments.\r\n\r\nFollow the development journey on YouTube at Bears Down a Rabbit Hole.\r\n\r\nNo engineering degree required. Just curiosity.\r\n\r\nExplore everything. Understand more. Stay curious.\r\n\r\nVersion 0.1.0 is an early development preview. Hardware integrations are still under development.",
+  "summary": "Pocket field lab: GPS, Wi-Fi, BLE, real discoveries and skill trees.",
+  "description": "Rabbit Hole Zero v0.5.2 — Built for the curious. Powered by discovery.\r\n\r\nStart with guided lessons or choose tools freely. Follow three skill trees — Space, Wireless and Navigation — and complete nine discoveries using live measurements. Earn XP, ranks and 13 achievement badges as you go.\r\n\r\nExplore GPS: live readings, interactive Sky View, satellite signal comparisons, waypoints, tracks and GPX export (compatible GPS hardware required). Learn about Wi-Fi channels and signal strength using your own hotspot, and explore Bluetooth LE advertisements and RSSI with your own devices. Launch the separately installed M5Stack LoRa companion app when supported. Hardware Center, antenna guides and Morse code lessons help newcomers build confidence.\r\n\r\nAn optional AI Guide accepts typed educational questions; it requires your own configured API credential and internet connection. Offline lessons work without it. GPS and radio capabilities depend on accessories, environment and permissions. Use your own equipment and respect local rules.\r\n\r\nFree educational app by Bear Down A Rabbit Hole. Open the AppStore and enter share code RHZ0. Explore everything. Understand more. Stay curious.",
   "categories": [
     "Hardware & IoT",
     "Education"
@@ -9,10 +9,10 @@
   "license": "MIT",
   "share_code": "RHZ0",
   "permissions": {
-    "additional_hardware": false,
-    "background_service": true,
+    "additional_hardware": true,
+    "background_service": false,
     "camera": false,
-    "external_display": true,
+    "external_display": false,
     "imu": false,
     "microphone": false,
     "network": true
@@ -26,5 +26,5 @@
   ],
   "icon": "rabbit-hole-zero_icon.png",
   "published_at": "2026-12-18T22:58:02+00:00",
-  "updated_at": "2026-12-21T20:12:32+00:00"
+  "updated_at": "2027-01-01T07:22:05+00:00"
 }
