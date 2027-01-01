@@ -1,0 +1,11 @@
+{
+  "filename": "quartermaster_1.5.19_all.deb",
+  "url": "https://github.com/valleytechsolutions/packages/releases/download/czdev-buffer/quartermaster_1.5.19_all.deb",
+  "sha256": "151acfdf8f2aa04bd6700a3101f8f683b50001d67d85224848d775c6bdf45463",
+  "size": 7405700,
+  "package": "quartermaster",
+  "version": "1.5.19",
+  "architecture": "all",
+  "uploaded_by": "valleytechsolutions",
+  "uploader_email": "valleytechsolutions@users.noreply.github.com"
+}
