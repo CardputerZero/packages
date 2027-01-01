@@ -1,0 +1,30 @@
+{
+  "title": "Pacific Zero",
+  "summary": "Jump in your Mech and defend the city for the Kaiju",
+  "description": "4 Playable Mechs: Striker-01, Bastion-X, Mole-MK4, and Arctic-V — each with unique stats, auto-weapons, 4 upgradeable abilities, screen-clearing ultimates, and mech-specific victory/failure screens.\r\n5 Stages & Huge Animated Bosses: Neon City (Volt-Gorgon), Bridge (Sky-Tyrant), Coast (Leviathan-9), Subway (Dread-Burrower), and Tundra (Cryo-Apex).\r\nGradius-Style Live Upgrades: Earn credits mid-combat and press Space to claim Rapid Fire and ability upgrades on the fly.",
+  "categories": [
+    "Games"
+  ],
+  "license": "MIT",
+  "share_code": "BPRZ",
+  "source_repo": "https://github.com/TheBeserkerBob/Pacific-Zero",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "BeserkerBob",
+    "github": "TheBeserkerBob"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png"
+  ],
+  "icon": "pacific-zero_icon.png",
+  "published_at": "2027-01-01T21:16:06+00:00",
+  "updated_at": "2027-01-01T21:16:06+00:00"
+}
