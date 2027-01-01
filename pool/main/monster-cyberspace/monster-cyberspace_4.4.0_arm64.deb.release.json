@@ -1,0 +1,11 @@
+{
+  "filename": "monster-cyberspace_4.4.0_arm64.deb",
+  "url": "https://github.com/oumike/packages/releases/download/czdev-buffer/monster-cyberspace_4.4.0_arm64.deb",
+  "sha256": "1ba1781c222d1cbb12effdfe02ad0efeb0358a0b90d314a06d61ea3137523dde",
+  "size": 3359528,
+  "package": "monster-cyberspace",
+  "version": "4.4.0",
+  "architecture": "arm64",
+  "uploaded_by": "oumike",
+  "uploader_email": "michael.cojocari@gmail.com"
+}
