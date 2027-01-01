@@ -14,6 +14,14 @@
     "screenshots/6-morning.png"
   ],
   "description": "Snow outside, a log cabin, and a fire that never goes out.\n\nThe flames are a real fluid simulation, and they are what lights the room. Beside them sits a cat. It watches the fire, washes, folds itself up, falls asleep if you leave it alone, and tells you what it thinks of you. The sun rises and sets outside the window by the real time.\n\nThrow things into the fire and see how they burn: ten kinds, from damp logs to driftwood, which burns blue. The cat has something to say about every one of them.\n\nCONTROLS\n1 to 9, 0 - throw something in\nSpace (hold) - bellows\nP or Enter - pet the cat\nT - hear from the cat\nW / S or up / down - fire higher, lower\nM - volume, or off\nH - help\nEsc (hold) - leave\n\nEverything you see and hear is made by code as it runs. Free and open source (MIT).",
+  "locales": {
+    "ja": {
+      "summary": "ポケットの中でパチパチ燃える暖炉と、何かとひとこと言いたい猫。（猫のセリフは英語です）"
+    },
+    "zh-CN": {
+      "summary": "口袋里噼啪作响的壁炉，和一只对什么都有意见的猫。（猫的台词为英文）"
+    }
+  },
   "license": "MIT",
   "source_repo": "https://github.com/Ixitxachitl/cardputer-fire-game",
   "icon": "icon.png",
