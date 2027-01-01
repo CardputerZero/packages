@@ -1,0 +1,11 @@
+{
+  "filename": "flipperzero_0.14.3_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Magnowz-6ff642f1-b9f2-45be-8dcc-26de68a4c3da__flipperzero_0.14.3_arm64.deb",
+  "sha256": "d1a18006c4f15bcca00eaa98e6c39f5e7c99abda652b4895a069ba7fbad7a70a",
+  "size": 1035888,
+  "package": "flipperzero",
+  "version": "0.14.3",
+  "architecture": "arm64",
+  "uploaded_by": "Magnowz",
+  "uploader_email": "magnowz@users.noreply.github.com"
+}

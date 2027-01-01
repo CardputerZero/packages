@@ -1,0 +1,31 @@
+{
+  "title": "Flipper Zero",
+  "summary": "Flipper Zero on Cardputer Zero",
+  "description": "A project based on Momentum Firmware that brings the Flipper Zero experience and its core functionalities to the Cardputer Zero platform.\r\n\r\nFeatures\r\nSub-GHz\r\nNFC\r\nInfrared (IR)\r\nBadUSB\r\nBluetooth\r\n\r\nApplications and games\r\n\r\nMomentum-inspired interface and animations",
+  "categories": [
+    "System Tools"
+  ],
+  "license": "GPL-3.0",
+  "share_code": "FLZR",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Magnowz",
+    "github": "Magnowz"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "flipperzero_icon.png",
+  "published_at": "2026-12-30T15:08:31+00:00",
+  "updated_at": "2026-12-30T15:08:31+00:00"
+}
