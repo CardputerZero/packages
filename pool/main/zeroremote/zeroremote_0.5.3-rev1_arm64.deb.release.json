@@ -1,0 +1,11 @@
+{
+  "filename": "zeroremote_0.5.3-rev1_arm64.deb",
+  "url": "https://github.com/baltamir1978/packages/releases/download/czdev-buffer/zeroremote_0.5.3-rev1_arm64.deb",
+  "sha256": "7c44e686304c87c1480334af5ea5998bb1820e0315556db2012fbbe5be0e3321",
+  "size": 1126896,
+  "package": "zeroremote",
+  "version": "0.5.3-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "baltamir1978",
+  "uploader_email": "baltamir1978@users.noreply.github.com"
+}
