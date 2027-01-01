@@ -11,7 +11,7 @@
     "screenshots/motorcycle.png",
     "screenshots/multiplayer.png"
   ],
-  "description": "A fast, bloody shooter at a steady 30 fps, played with two thumbs. 26 guns, a kick, hand grenades, and soldiers who shoot back. Play alone, or with up to three friends on the same Wi-Fi: co-op or deathmatch, no address to type.\n\nFIRST START\nThe app contains a tuned LZDoom engine, our own code and Freedoom. On the first start it fetches the mod BDLite and the guns of Project Brutality from their makers' pages on GitHub and prepares them. That is 55 MB and takes about 4 minutes, once. You need Wi-Fi for it and 900 MB of free space.\n\nLEVELS\nIt plays the 32 levels of Freedoom right away. It was made for Extermination Day by Sergeant Mark IV: Los Angeles at war, with a tank, a walker and a motorcycle to drive. Those levels are not in the app. Get EDAY_VANILLA.17.zip from ModDB, put it into the folder Downloads, and open the game again: it prepares them in about 5 minutes. The pictures of the street, the tank and the motorcycle show these levels.\n\nKEYS\nF X - forward, back\nZ C - turn\nD G - step aside\nSpace - fire\nM - jump\nN - kick\nB - grenade\nJ - reload\nEnter - open, get in\n1 to 7 - guns\nTab - map\nEsc - menu\n\nFor adults: it shows a lot of blood. An independent fan project, not connected to id Software or the makers of the mods.",
+  "description": "A fast, bloody shooter at a steady 30 fps, played with two thumbs. 26 guns, a kick, hand grenades, and soldiers who shoot back. Play alone, or with up to three friends on the same Wi-Fi: co-op or deathmatch, no address to type.\n\nLEVELS\n16 levels of Extermination Day by Sergeant Mark IV: Los Angeles at war, Mars and a castle, with a tank, a walker and a motorcycle to drive. Everything is in the app, nothing to download.\n\nMADE FROM\nA tuned LZDoom engine, the mod BDLite by DavidN, guns from Project Brutality, and Freedoom. The mods are included with their authors' permission.\n\nKEYS\nF X - forward, back\nZ C - turn\nD G - step aside\nSpace - fire\nM - jump\nN - kick\nB - grenade\nJ - reload\nEnter - open, get in\n1 to 7 - guns\nTab - map\nEsc - menu\n\nFor adults: it shows a lot of blood. An independent fan project, not connected to id Software or the makers of the mods.",
   "license": "GPL-3.0",
   "source_repo": "https://github.com/therezor/BrutalZero",
   "icon": "icon.png",
@@ -30,5 +30,5 @@
     "display_name": "therezor"
   },
   "published_at": "2027-01-01T17:39:54+00:00",
-  "updated_at": "2027-01-01T17:39:54+00:00"
+  "updated_at": "2027-01-01T19:24:30+00:00"
 }
