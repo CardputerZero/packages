@@ -1,0 +1,43 @@
+{
+  "title": "QSO-Pat",
+  "summary": "Winlink email over ham radio: Pat with ARDOP, Mercury and AX.25 modems",
+  "categories": [
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/01-home.png",
+    "screenshots/02-setup.png",
+    "screenshots/03-modems.png",
+    "screenshots/04-session.png"
+  ],
+  "description": "QSO-Pat sends and receives Winlink email over amateur radio. It is a small keyboard-driven UI for Pat, the Winlink client for Linux (QSO-Pat is a separate project, not part of Pat), and the ARDOP (ardopcf), Mercury and AX.25 (Dire Wolf) soft modems. Read, write and reply to mail, pick a gateway from the RMS list, and connect with one key. Fill in Winlink's standard forms (ICS, FEMA and more) and post catalog requests (weather, propagation, nets). Time and position come from a GPS, such as the LoRa Cap. Radio profiles for QRP rigs (QRP Labs QMX, Xiegu G90 / X6100 / X6200, Icom IC-705, Yaesu FT-891 / FT-817 / FT-818, Elecraft KX2 / KX3) set up Hamlib CAT control, PTT and the sound card. Pat, the modems and Hamlib are installed from QSO-Pat's Setup screen. Needs an amateur radio licence and a Winlink account. Plug in an HDMI monitor for a larger layout.",
+  "locales": {
+    "zh-CN": {
+      "title": "QSO-Pat",
+      "summary": "通过业余无线电收发 Winlink 邮件：Pat 搭配 ARDOP、Mercury、AX.25 调制解调器"
+    },
+    "ja": {
+      "title": "QSO-Pat",
+      "summary": "アマチュア無線で Winlink メール：Pat と ARDOP・Mercury・AX.25 モデム"
+    }
+  },
+  "license": "GPL-3.0-or-later",
+  "source_repo": "https://github.com/CzarD0mn/QSO-Pat",
+  "icon": "icon-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": true,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": true,
+    "external_display": true
+  },
+  "share_code": "QPAT",
+  "author": {
+    "github": "CzarD0mn",
+    "display_name": "CzarD0mn"
+  },
+  "published_at": "2027-01-01T04:35:15+00:00",
+  "updated_at": "2027-01-01T04:35:15+00:00"
+}
