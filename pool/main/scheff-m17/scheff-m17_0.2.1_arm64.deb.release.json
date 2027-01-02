@@ -1,0 +1,11 @@
+{
+  "filename": "scheff-m17_0.2.1_arm64.deb",
+  "url": "https://github.com/oumike/packages/releases/download/czdev-buffer/scheff-m17_0.2.1_arm64.deb",
+  "sha256": "fd85993fbacd6bd8e6ffc7cc246b59efb0697d80e45ec3728c9da57573823e9b",
+  "size": 563512,
+  "package": "scheff-m17",
+  "version": "0.2.1",
+  "architecture": "arm64",
+  "uploaded_by": "oumike",
+  "uploader_email": "michael.cojocari@gmail.com"
+}
