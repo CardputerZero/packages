@@ -1,0 +1,35 @@
+{
+  "title": "GLIDE",
+  "summary": "Play along to your music, roll brand new sounds, never hit a wrong note.",
+  "categories": [
+    "Media",
+    "Creative & Office"
+  ],
+  "screenshots": [
+    "screenshots/1-play.png",
+    "screenshots/2-listen.png",
+    "screenshots/3-randomize.png",
+    "screenshots/4-slide.png",
+    "screenshots/5-picture.png",
+    "screenshots/6-sounds.png"
+  ],
+  "description": "GLIDE is a pocket synth for playing along to whatever is on.\n\nPlay it a song. Hold fn+K and GLIDE listens through the microphone, works out the key and tempo, and retunes the keyboard to match. Every plain letter key is then in key, so you can solo straight away.\n\nRoll a new sound. Randomize builds one from scratch each time you press it: plucks, bells, pads, acid, wobble bass and more. Keep the ones you love. Mutate takes a sound you like and nudges it somewhere new.\n\nSlide between notes. Hold a key, tap another on the same row, and the note glides there. Let go and it glides back. Works on chords too.\n\nWHAT ELSE IS IN THERE\n- Loop your playing and stack layers, with a count-in and metronome.\n- Tap out a chord backing on the bottom row and solo on the rows above.\n- Tilt to blend between two sounds, on models with the motion sensor.\n- Eight live pictures that draw the sound you are playing.\n- A short tour on first start, and How to play in settings.\n- Advanced mode adds chords on every key, harmony, effects and modulation.\n\nKEYS\nLetters and numbers: play\nfn: pick a sound, key or scale\nfn+K (hold): listen to a song\nfn+F, fn+X: octave up, down\nfn+S, fn+D: volume\nfn+H: help\nshift (hold): notes outside the scale\nspace: sustain\nalt: record a loop\nenter: tilt on or off\ntab: Randomize and settings\nesc (hold): save and leave\n\nFree for noncommercial use. GLIDE is independent and not made by M5Stack.",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": true,
+    "imu": true,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "GLID",
+  "author": {
+    "display_name": "CHARL3X",
+    "github": "CHARL3X"
+  },
+  "published_at": "2026-12-31T17:05:38+00:00",
+  "updated_at": "2026-12-31T17:05:38+00:00"
+}
