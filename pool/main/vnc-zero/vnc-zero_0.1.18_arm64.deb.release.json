@@ -1,0 +1,10 @@
+{
+  "filename": "vnc-zero_0.1.18_arm64.deb",
+  "url": "https://github.com/jose1711/vnc-zero/releases/download/v0.1.18/vnc-zero_0.1.18_arm64.deb",
+  "sha256": "c3352d976ea8bf5fbc79033551f3e545905b4c57b414ba7b0c945d049dac979a",
+  "size": 1190860,
+  "package": "vnc-zero",
+  "version": "0.1.18",
+  "architecture": "arm64",
+  "uploaded_by": "jose1711"
+}

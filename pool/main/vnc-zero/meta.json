@@ -1,0 +1,35 @@
+{
+  "title": "VNC Zero",
+  "summary": "VNC viewer: see and control another computer, with zoom, minimap and mouse",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/1-desktop.png",
+    "screenshots/2-zoom.png",
+    "screenshots/3-mouse.png",
+    "screenshots/4-keys.png",
+    "screenshots/5-menu.png",
+    "screenshots/6-servers.png"
+  ],
+  "description": "VNC Zero shows another computer's desktop on the CardputerZero and sends it your keys and the pointer. Any VNC server with a VNC password, or none, will do.\n\nSee the whole desktop at once or zoom to 3:1, 2:1 and 1:1, with a minimap of where you are. Turn the keyboard into a mouse to move, click, drag and scroll. One key draws the keyboard over the desktop and shows what every key does.\n\nIt finds VNC servers on the local network, keeps passwords in the device's keyring or asks each time, passes the clipboard both ways and sends Ctrl+Alt+Del and other combinations. Tight with JPEG keeps the traffic small, and the quality can be set for each server.\n\nSETUP\nPress 5 to add a server, or S to find one on the network. In an address, hold 0 for a dot.\n\nKEYS\nFn+T / Fn+G - Zoom in / out\nFn+V - Move the view with F, Z, X, C\nFn+Space - Mouse on / off\nFn+Enter - Show the keys\nFn+Y - Keep the screen on\nFn+Esc - Send Esc\nEsc, then 8 - Menu\nEsc, Esc - Disconnect\nHold Esc - Quit\n\nDirect VNC encrypts neither the picture nor the keys: use a trusted network, a VPN or the built-in SSH tunnel. The tunnel has been tested on a PC only, not on the device yet. Servers that insist on TLS are not supported.\n\nDeveloped on Gh0st OS 0.7.2. M5's stock firmware and CardputerZero Lite have not been tried yet.",
+  "license": "MIT",
+  "source_repo": "https://github.com/jose1711/vnc-zero",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "VNCZ",
+  "author": {
+    "github": "jose1711",
+    "display_name": "Jose Riha"
+  },
+  "published_at": "2027-01-02T16:45:46+00:00",
+  "updated_at": "2027-01-02T16:45:46+00:00"
+}
