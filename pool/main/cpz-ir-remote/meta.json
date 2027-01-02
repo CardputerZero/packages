@@ -1,0 +1,35 @@
+{
+  "title": "CPZ IR Remote",
+  "summary": "Learn IR remote buttons and send them: NEC, AEHA, Sony, RC5/RC6 and raw",
+  "description": "Learns the buttons of your infrared remotes with the CardputerZero's built-in IR receiver, and sends them from its IR LED. Each signal is read by its protocol, with its check where the protocol has one: NEC, AEHA (Japanese home appliances), Samsung, JVC, Sharp/Denon, Sony SIRC and Philips RC5/RC6. Anything else is kept and sent as the raw waveform. Signals made of several different frames, as air conditioners send, are read frame by frame.\r\n\r\nRemotes are made from templates (light, TV, air conditioner, fan, other) that list the usual buttons; learn them one by one, and add, rename or reorder buttons. Names can also be typed in Japanese. Learned signals are kept in ~/.config/cpz-ir-remote. No network is used.\r\n\r\nThe app uses /dev/lirc0 (send) and /dev/lirc1 (receive), so the user must be in the video group.",
+  "categories": [
+    "Radio & Comms",
+    "Lifestyle"
+  ],
+  "license": "MIT",
+  "share_code": "CPIR",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "k2kkrm",
+    "github": "gitkatze"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "cpz-ir-remote_icon.png",
+  "published_at": "2026-12-31T15:57:10+00:00",
+  "updated_at": "2026-12-31T15:57:10+00:00"
+}
