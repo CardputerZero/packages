@@ -1,8 +1,8 @@
 {
   "filename": "cz-batch-store_1.0_arm64.deb",
-  "url": "https://raw.githubusercontent.com/Kostadinosk/cz-batch-store/3b00f57f53ac403876d8318222ce410e4ec8bf94/dist/cz-batch-store_1.0_arm64.deb",
-  "sha256": "6c98c84248ddf75ac6bbf5fc6cb9855f810998468b303223acde2417066cd7b1",
-  "size": 50830,
+  "url": "https://raw.githubusercontent.com/Kostadinosk/cz-batch-store/12f786178022fa1bf146ea0576bd7908ddbd4e18/dist/cz-batch-store_1.0_arm64.deb",
+  "sha256": "2a44b486b490c266805c679038328b3d35402317bb561c64f7bba0b78be95a31",
+  "size": 50832,
   "package": "cz-batch-store",
   "version": "1.0",
   "architecture": "arm64",
