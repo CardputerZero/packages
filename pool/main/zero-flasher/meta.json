@@ -1,0 +1,40 @@
+{
+  "title": "Zero Flasher",
+  "summary": "Portable ESP32 firmware flasher with full M5Burner catalog for CardputerZero.",
+  "categories": [
+    "System Tools",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/01_home.png",
+    "screenshots/02_categories.png",
+    "screenshots/03_online_list.png",
+    "screenshots/04_tools.png"
+  ],
+  "description": "Turn M5Stack CardputerZero into a pocket M5Burner! Runs natively on /dev/fb_lcd (320x170 RGB565) with FreeType CJK rendering and F/Z/X/C keyboard controls (Tab EN/ZH toggle on Home). Includes all 31 M5Burner categories and 2,611+ real firmwares sorted by downloads, daily automatic GitHub Actions sync, Tab online refresh & live keyword search, curl download with offline caching, local/TF-card .bin flashing, fast USB-CDC stub mode (@ 115200 + zlib) with automatic --no-stub fallback, real-time progress bar, and Q safe abort.",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/zero-flasher",
+  "icon": "zero-flasher.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZFLS",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "Zero 刷机",
+      "summary": "口袋版 M5Burner，全系 31 分类 2600+ 固件下载与 ESP32 刷机工具。"
+    }
+  },
+  "published_at": "2026-12-28T13:15:29+00:00",
+  "updated_at": "2026-12-28T13:15:29+00:00"
+}

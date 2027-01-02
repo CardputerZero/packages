@@ -1,0 +1,11 @@
+{
+  "filename": "zero-flasher_1.7.0_arm64.deb",
+  "url": "https://github.com/wwhebian-sudo/zero-flasher/releases/download/v1.7.0/zero-flasher_1.7.0_arm64.deb",
+  "sha256": "f4b4ee5b0fbc4491ed63dcc10905aa3eeed98976ee4527aeaa354834a54003aa",
+  "size": 226318,
+  "package": "zero-flasher",
+  "version": "1.7.0",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
