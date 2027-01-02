@@ -1,0 +1,34 @@
+{
+  "title": "Fido CaBLE",
+  "summary": "Hybrid passkey QR scanner for USB keys and NFC FIDO cards",
+  "description": "Turns Cardputer Zero into the authenticator side of a hybrid passkey login. Scan the browser QR with the camera, then proxy CTAP2 to a USB FIDO key or an NFC FIDO card over PC/SC. A PIN is requested only when the login asks for user verification.",
+  "categories": [
+    "Hardware & IoT",
+    "Security"
+  ],
+  "license": "MIT",
+  "share_code": "FIDO",
+  "source_repo": "https://github.com/tototo31/fido-cable",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": true,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "tototo31",
+    "github": "tototo31"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "fido-cable_icon.png",
+  "published_at": "2026-12-31T22:11:21+00:00",
+  "updated_at": "2026-12-31T22:11:21+00:00"
+}
