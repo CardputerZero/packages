@@ -1,0 +1,11 @@
+{
+  "filename": "zerousb-sniffer_1.4.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/ZevinLeo-c24eb5f0-383a-4385-8026-f9a33fbb2b79__zerousb-sniffer_1.4.0_arm64.deb",
+  "sha256": "780e5018b64fbf203620587c14798e2b9c974f028276c2af63fc1a98acb3977c",
+  "size": 548996,
+  "package": "zerousb-sniffer",
+  "version": "1.4.0",
+  "architecture": "arm64",
+  "uploaded_by": "ZevinLeo",
+  "uploader_email": "zevinleo@users.noreply.github.com"
+}
