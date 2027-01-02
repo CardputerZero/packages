@@ -1,0 +1,40 @@
+{
+  "title": "Crazero Golf II",
+  "summary": "126 holes! 11 crazy courses! 3D crazy golf for one player or the whole gang!",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/store-1.png",
+    "screenshots/store-2.png",
+    "screenshots/store-3.png",
+    "screenshots/store-4.png",
+    "screenshots/store-5.png",
+    "screenshots/store-6.png"
+  ],
+  "description": "GRAB YOUR PUTTER... THE COURSE IS FIGHTING BACK!\n\nDodge the drawbridge! Ride the rocket! Catch the midnight ghost train! The follow-up to Crazero Golf is here, in glorious 3D!\n\n★ 126 HOLES! 11 CRAZY COURSES!\n★ ALL-NEW WORLDS: Clockwork Castle, Space Station, Haunted Mansion!\n★ ALL 8 CLASSIC COURSES from the first game!\n★ 1 TO 4 PLAYERS: pass the CP0 round!\n★ WI-FI PARTY: friends scan a QR code and play on their phones! Up to 8 players, with chat!\n★ CP0 VS CP0 over Wi-Fi or LoRa!\n★ PLUG INTO A TV! Bluetooth gamepad support!\n★ BUILD YOUR OWN GOLFER... and make them dance!\n★ A NEW DAILY CHALLENGE EVERY DAY!\n\nCan YOU beat par on all 126?\n\nCONTROLS\nZ / C: aim\nENTER: start the power bar, ENTER again to putt\nF / X: tilt the camera\nR / Y: zoom\nV: change view\nS: scores\nT: chat\nESC: pause\n\nGOOD TO KNOW\nOn Gh0st OS, turn Isolation off for Crazero Golf II (Settings > Apps) to host a party or use a gamepad. LoRa play needs a Cap LoRa-1262.",
+  "locales": {
+    "zh-CN": {
+      "title": "Crazero 迷你高尔夫 II",
+      "summary": "126 洞 3D 迷你高尔夫：单人、轮流对战、手机 Wi-Fi 派对、电视与手柄"
+    }
+  },
+  "license": "MIT",
+  "icon": "icon-store.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "GLF2",
+  "author": {
+    "github": "MrGJones",
+    "display_name": "Glenn Jones"
+  },
+  "published_at": "2026-12-31T10:39:28+00:00",
+  "updated_at": "2026-12-31T10:39:28+00:00"
+}
