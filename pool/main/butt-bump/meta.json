@@ -1,0 +1,45 @@
+{
+  "title": "Butt Bump",
+  "summary": "Turn-based 3D puzzle: a wombat, cube poop and a rock-hard butt. 30 stages.",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/1_title.png",
+    "screenshots/2_bump.png",
+    "screenshots/3_exit.png",
+    "screenshots/4_hills.png",
+    "screenshots/5_perk.png",
+    "screenshots/6_moonlit.png"
+  ],
+  "description": "Guide a wombat one step at a time, put cube-shaped poop on every mark of your territory, and open the exit. Foxes, dingoes, eagles and crowned bosses are after you, but a wombat's butt is hard enough to shrug off bites and knock foes into rivers, holes and rocks. Beat two or more in one turn for a combo bonus.\n\nNO RUSH. Foes move one turn each time you do, and arrows always show their next move. Think, dodge, bump, or undo.\n\n30 STAGES, 6 LANDS. Dry Land, River Land, Rocky Hills, Snowfield, Burnt Forest and Moonlit Wilds, each with its own music and a boss at the end. Clear stage 30 to see the ending, then keep going in endless mode.\n\n12 PERKS. Pick 1 or 2 after each stage: longer bumps, exploding cubes, movable rocks, longer nights and more.\n\nProgress is saved at every stage, and a lost stage can be retried as often as you like for 50 points. A short opening movie zooms from space down to Australia to tell the story; the title screen then introduces the animals and the rules, and can play a demo by itself. Available in English, Japanese and Simplified Chinese; the language follows the system setting. No network access.\n\nCONTROLS\nF / X / Z / C - Up / Down / Left / Right\nSpace - Bump! (knocks away the foe or cube behind you)\nA - Put a cube behind you (2 grass)\nD - Dig a burrow (two burrows link up)\nW - Wait a turn\nU - Undo a move\nH - Help\nR - Back to the title\nL - Language\nM - Sound\nQ - Quit",
+  "locales": {
+    "ja": {
+      "title": "おしりドン！",
+      "summary": "ウォンバットの硬いお尻で敵を飛ばす、一手ずつ考える3Dパズル。全30面"
+    },
+    "zh-CN": {
+      "title": "屁股咚！",
+      "summary": "用袋熊的硬屁股撞飞敌人，一步一步思考的3D益智游戏，共30关"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/lafine1211/butt-bump",
+  "icon": "icon-512.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "BUMP",
+  "author": {
+    "github": "lafine1211",
+    "display_name": "lafine1211"
+  },
+  "published_at": "2026-12-30T08:32:22+00:00",
+  "updated_at": "2027-01-01T04:15:26+00:00"
+}
