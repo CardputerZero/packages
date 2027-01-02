@@ -1,0 +1,11 @@
+{
+  "filename": "zeroamiibo_1.0.0_arm64.deb",
+  "url": "https://github.com/wwhebian-sudo/packages/releases/download/czdev-buffer/zeroamiibo_1.0.0_arm64.deb",
+  "sha256": "54377a910a7a8f4a33984e3a6b27cd823eb43da657826cf240ff54563a5c6aea",
+  "size": 51948,
+  "package": "zeroamiibo",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
