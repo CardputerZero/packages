@@ -1,0 +1,11 @@
+{
+  "filename": "zero-cw-keyer_0.3.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/mikepparks-4bf65247-bdb3-43dd-822e-4ea6f6436dbb__zero-cw-keyer_0.3.0-1_arm64.deb",
+  "sha256": "1fd7f77f2926ee3402b53670cb2bcdc0fa2148b7b78aa584a524f1bb429e731e",
+  "size": 510702,
+  "package": "zero-cw-keyer",
+  "version": "0.3.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "mikepparks",
+  "uploader_email": "mikepparks@users.noreply.github.com"
+}

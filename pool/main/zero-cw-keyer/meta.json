@@ -1,0 +1,31 @@
+{
+  "title": "Zero CW Keyer",
+  "summary": "Read/decode/send CW (Morse) on the CardputerZero - key, sidetone and USB output",
+  "description": "\"A straight key or iambic paddle on the Grove port is read over libgpiod. The LCD shows live dits/dahs, two lines of decoded text, keyer mode, WPM, tone and USB state. Keyer modes: straight, non-iambic paddle, and iambic A/B, with adjustable WPM. A click-free sidetone follows the keyed output (adjustable pitch and volume) through the onboard ES8389 speaker. Optionally, the Zero can present itself to a host PC over USB as a keyboard or serial port and send the CW as decoded text or raw keying — HID key-hold, or serial keyed by the RTS line or by '1'/'0' bytes. Mode, WPM, tone and USB settings persist across runs.\r\n\r\nControlling the USB port needs administrator rights, so the app asks for the device password when you turn USB output on (the 'g' key). The password is used once to bring the gadget up and is not saved; the package installs no sudoers file and no always-on service.",
+  "categories": [
+    "Hardware & IoT",
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "ZCWK",
+  "source_repo": "https://github.com/madgooselabs/cardputer-zero-cw-keyer",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "madgooselabs",
+    "github": "mikepparks"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png"
+  ],
+  "icon": "zero-cw-keyer_icon.png",
+  "published_at": "2026-12-31T05:59:36+00:00",
+  "updated_at": "2026-12-31T05:59:36+00:00"
+}
