@@ -1,0 +1,36 @@
+{
+  "title": "Hoptics",
+  "summary": "MeshCore node with its own screens: chats, team map, live packets, TV dashboard",
+  "description": "Hoptics turns the Cardputer Zero with the Cap LoRa-1262 into a MeshCore node, with no other companion needed. Direct chats and channels, a nodes list, a live packet view, and a street map that keeps the areas you've viewed for offline use. Make a Chasqui team and see everyone on one map over the mesh, with statuses, reports and markers (ctrl+G). Eight themes of its own, from 8-Bit to a comic-book night. Show a dashboard on a TV (ctrl+D), driven by mouse or keyboard. The MeshCore phone app can connect at the same time on port 5001. Add a Meshtastic radio over USB or Wi-Fi to see both meshes, or an RTL-SDR stick for a waterfall. It runs as an ordinary app: no root and no background services, so the radio only receives while Hoptics is open. Needs the Cap LoRa-1262 with its antenna on. Set your region in More > Radio > Preset before you send. Only one app can use the cap at a time: if MeshZero is running, Hoptics tells you how to stop it. Public beta.",
+  "categories": [
+    "Hardware & IoT",
+    "Radio & Comms"
+  ],
+  "license": "MIT",
+  "share_code": "HOPT",
+  "source_repo": "https://github.com/Languskhan/hoptics-mc",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": true,
+    "external_display": true,
+    "imu": false,
+    "microphone": false,
+    "network": true
+  },
+  "author": {
+    "display_name": "Languskhan",
+    "github": "Languskhan"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "hoptics_icon.png",
+  "published_at": "2026-12-30T17:37:05+00:00",
+  "updated_at": "2026-12-30T17:37:05+00:00"
+}
