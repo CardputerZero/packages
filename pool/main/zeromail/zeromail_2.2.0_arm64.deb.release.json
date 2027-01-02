@@ -1,0 +1,11 @@
+{
+  "filename": "zeromail_2.2.0_arm64.deb",
+  "url": "https://github.com/wwhebian-sudo/ZeroMail/releases/download/v2.2.0/zeromail_2.2.0_arm64.deb",
+  "sha256": "1432f031fd1a1dc7a2a4c0603a1e88af751740bea4c76546515d0ef364214493",
+  "size": 44572,
+  "package": "zeromail",
+  "version": "2.2.0",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}

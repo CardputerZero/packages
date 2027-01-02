@@ -1,0 +1,41 @@
+{
+  "title": "ZeroMail",
+  "summary": "Bilingual pocket IMAP/SMTP email client with OTP badges & AI summary.",
+  "categories": [
+    "Creative & Office",
+    "Radio & Comms"
+  ],
+  "screenshots": [
+    "screenshots/01_inbox.png",
+    "screenshots/02_read_otp.png",
+    "screenshots/03_summary.png",
+    "screenshots/04_compose.png",
+    "screenshots/05_settings.png"
+  ],
+  "description": "Bilingual (ZH/EN) lightweight pocket IMAP/SMTP email triage client for M5Stack CardputerZero (320x170). Runs natively on /dev/fb0 (RGB565) with exclusive tca8418c keyboard grab, verified 46-key mapping, and built-in presets for QQ, 163, 126, Sina, Sina VIP, Gmail, Outlook, and iCloud.\n\nFeatures:\n- Strict multi-account isolation (SQLite composite key account + uid) with instant Tab/N switching\n- Incremental IMAP sync with async cross-account overwrite guard\n- Local Fernet encryption for auth codes & optional AI API keys (~/.config/zeromail/.key, 0600)\n- Temporary LAN Web Setup (:8765) with Test Connection, + Add Account, domain auto-match & 25/50/100 sync limit\n- Smart OTP detection with [OTP]/[码] inbox badges & read-view highlight banner\n- Marketing text cleanup, long URL folding ([link]/[链接]), and CJK/English word wrap\n- Anti-mis-send compose (Enter newline in body, explicit Send button or Ctrl+Enter)\n- Attachments list, one-key download (E) to ~/Downloads, quick replies (T), safe UID EXPUNGE delete\n- Optional OpenAI-compatible AI summary (I) with built-in offline summary fallback\n- Low-frequency background auto-poll (5m) with gentle speaker chime",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroMail",
+  "icon": "zeromail.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZMIL",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "邮零 ZeroMail",
+      "summary": "中英双语口袋邮箱：多账号隔离、增量同步、授权码本地加密、网页配对、验证码角标、附件下载与 AI 摘要。"
+    }
+  },
+  "published_at": "2026-12-31T02:40:04+00:00",
+  "updated_at": "2026-12-31T02:40:04+00:00"
+}
