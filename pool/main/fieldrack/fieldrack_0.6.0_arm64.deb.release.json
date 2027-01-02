@@ -1,0 +1,11 @@
+{
+  "filename": "fieldrack_0.6.0_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/fieldrack_0.6.0_arm64.deb",
+  "sha256": "26abe2377db038454961959a16ac5c36c9f5a52da0007bee9070e0f0d6e43a86",
+  "size": 3448370,
+  "package": "fieldrack",
+  "version": "0.6.0",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "Moo93egy@users.noreply.github.com"
+}
