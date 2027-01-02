@@ -1,0 +1,42 @@
+{
+  "title": "ZeroCal",
+  "summary": "Bilingual iOS-style Weather, Perpetual Calendar, Almanac & StandBy Clock.",
+  "categories": [
+    "System Tools",
+    "Lifestyle"
+  ],
+  "screenshots": [
+    "screenshots/01_weather.png",
+    "screenshots/02_forecast.png",
+    "screenshots/03_calendar.png",
+    "screenshots/04_almanac.png",
+    "screenshots/05_events.png",
+    "screenshots/06_standby.png"
+  ],
+  "description": "Bilingual (ZH/EN) iOS-style Weather, 7-Day Forecast, Perpetual Lunar Calendar, Chinese Almanac, Countdowns & StandBy Clock + Pomodoro Timer for M5Stack CardputerZero (320x170). Runs natively on /dev/fb0 (RGB565) with exclusive tca8418c keyboard grab (EVIOCGRAB), direct 1-6 page switching, zero-Fn bare arrow keys (Z/C/F/X), E language toggle (E:EN / E:中 pill in status bar), and 2s long-press ESC exit. Powered by Open-Meteo Forecast & Air Quality (PM2.5/AQI), IPv6 geo-location, lunar-python, offline weather cache, and a built-in LAN Web Manager (http://<Zero-IP>:8765).",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroCal",
+  "icon": "zerocal.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZCAL",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "晴历 ZeroCal",
+      "summary": "中英双语 iOS 风格天气、7日预报、万年历、老黄历、倒数日与待机时钟。"
+    }
+  },
+  "published_at": "2026-12-29T13:55:54+00:00",
+  "updated_at": "2026-12-29T13:55:54+00:00"
+}

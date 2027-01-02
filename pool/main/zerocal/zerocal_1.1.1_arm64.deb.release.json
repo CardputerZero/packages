@@ -1,0 +1,11 @@
+{
+  "filename": "zerocal_1.1.1_arm64.deb",
+  "url": "https://github.com/wwhebian-sudo/ZeroCal/releases/download/v1.1.1/zerocal_1.1.1_arm64.deb",
+  "sha256": "9978f5fd8e5a2363aa9ba1b6003173d6a6b6ab69580bcafc310c5bfb93b66e42",
+  "size": 46744,
+  "package": "zerocal",
+  "version": "1.1.1",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
