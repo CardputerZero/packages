@@ -1,8 +1,8 @@
 {
   "filename": "cz-deck-link_1.0_arm64.deb",
-  "url": "https://raw.githubusercontent.com/Kostadinosk/cz-deck-link/5aea3a5f8e6832aaa02c70dc1604fdefd6b071d2/dist/cz-deck-link_1.0_arm64.deb",
-  "sha256": "dd1d58b8d4be59d7f1b0824cdfb1b5a5dafe3a6d899470cc4e270b32a75ee7fc",
-  "size": 18984,
+  "url": "https://raw.githubusercontent.com/Kostadinosk/cz-deck-link/20c4a4565b9bbe6240a735b273f3cb1e74bae0f0/dist/cz-deck-link_1.0_arm64.deb",
+  "sha256": "ae2f27cee6bc94ef008dc07d7447faf4a02ea77ffeb98ee62aef7a3a82b58e73",
+  "size": 18860,
   "package": "cz-deck-link",
   "version": "1.0",
   "architecture": "arm64",
