@@ -23,6 +23,29 @@ remain authoritative. In particular, index/CDN caching can make a precheck
 stale. GitHub's bot token does not trigger a push workflow after merging, so
 bot paths explicitly dispatch deployment.
 
+## Reopened submissions and missing checks
+
+The read-only PR validator resolves a portal login only for the original
+single-commit bot PR in this repository. It checks GitHub's opening run for
+the exact head and branch, the successful portal dispatch on main, and the
+package paths before using the login from that pinned commit. Edited PR
+text cannot change ownership. Missing evidence or a replaced head requires
+maintainer review. A new validation still runs the normal package checks.
+The comment workflow never auto-merges a bot PR.
+
+**Audit Package Validation** scans open PRs targeting main every 15 minutes.
+Manual runs default to a preview. Scheduled runs synchronize only these labels.
+
+| Label | When it appears | Maintainer action |
+| --- | --- | --- |
+| `validation:missing` | No validation for the current head after 10 minutes without PR activity | Check merge conflicts, paths and triggers. If appropriate, reopen to trigger validation. |
+| `validation:approval` | GitHub is waiting for approval | Review the changes before allowing the workflow to run. |
+| `validation:report` | A completed check still has no matching bot comment after 10 minutes | Inspect the validation run and its Comment Package Validation follow-up. |
+
+The audit removes obsolete labels and lists duplicate portal approval prompts
+separately in the run summary. It cannot approve workflows, merge PRs, or
+run code from a submission. A reported validation failure counts as delivered.
+
 ## Shared deployment
 
 1. Read merged main and plan historical withdrawals plus superseded versions.
