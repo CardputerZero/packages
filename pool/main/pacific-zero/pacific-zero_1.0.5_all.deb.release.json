@@ -1,0 +1,11 @@
+{
+  "filename": "pacific-zero_1.0.5_all.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/TheBeserkerBob-f41f44e6-c149-4742-a5d0-da82ac75ff54__pacific-zero_1.0.5_all.deb",
+  "sha256": "8b14d1aa67035eb61779e9c9448e2183c47ea91609ec52c6a91e2f36ad580e90",
+  "size": 3112104,
+  "package": "pacific-zero",
+  "version": "1.0.5",
+  "architecture": "all",
+  "uploaded_by": "TheBeserkerBob",
+  "uploader_email": "thebeserkerbob@users.noreply.github.com"
+}
