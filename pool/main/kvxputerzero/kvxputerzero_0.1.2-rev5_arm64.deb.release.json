@@ -1,0 +1,11 @@
+{
+  "filename": "kvxputerzero_0.1.2-rev5_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/kvx17-392adb36-1a63-44a0-b8e6-dc9e799d08a0__kvxputerzero_0.1.2-rev5_arm64.deb",
+  "sha256": "d56d41dd78e14845d18859aab71cb9903ef0f0dd52a6db8892f3b887a8f24178",
+  "size": 51318972,
+  "package": "kvxputerzero",
+  "version": "0.1.2-rev5",
+  "architecture": "arm64",
+  "uploaded_by": "kvx17",
+  "uploader_email": "kvx17@users.noreply.github.com"
+}
