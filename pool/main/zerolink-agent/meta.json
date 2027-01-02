@@ -1,0 +1,32 @@
+{
+  "title": "ZeroLink Agent",
+  "summary": "手机端配套局域网助手：实时投屏、手机键盘粘贴输入、硬件/音量/蓝牙/红外遥控与系统监控。",
+  "description": "ZeroLink Agent 是专为 CardputerZero 打造的轻量级免 root 局域网管理助手与 320×170 可视化控制面板。与同一 Wi-Fi 下的 ZeroLink iOS 客户端直连，无需公网服务器或账号登录，即可在手机上轻松操控你的掌机：\r\n• 毫秒级实时小屏：25FPS RGB565 流畅画面预览，随时截图保存\r\n• 手机键盘与粘贴：直接用手机打字、发送快捷键与一键粘贴长文本，告别小键盘输入烦恼\r\n• 实时硬件遥测：查看 CPU、内存、温度、电量、Wi-Fi 信号及 IMU 传感器状态\r\n• 硬件与外设控制：调节背光与 Grove/EXT 供电开关、PipeWire 音量、蓝牙扫描配对、板载红外学习与发射\r\n• 系统效率工具：文件浏览与配置编辑、已装应用管理及快捷终端\r\n• 安全与免 root：纯局域网直连（支持 Bonjour 自动发现），可一键开启 6 位访问 PIN 与开机自启；退出界面后后台服务持续运行\r\n快捷按键：\r\n4 启停服务 ｜ 5 开关 PIN ｜ 6 开机自启 ｜ 7 切换状态页 ｜ 8/ESC 退出界面",
+  "categories": [
+    "System Tools"
+  ],
+  "license": "MIT",
+  "share_code": "LINK",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "Level6",
+    "github": "Level6me"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "zerolink-agent_icon.png",
+  "published_at": "2027-01-02T09:27:02+00:00",
+  "updated_at": "2027-01-02T09:27:02+00:00"
+}

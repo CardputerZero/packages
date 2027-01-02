@@ -1,0 +1,11 @@
+{
+  "filename": "zerolink-agent_1.0.0-1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/Level6me-2d7a4d48-bb6a-4c4b-a070-c8b2697c97d0__zerolink-agent_1.0.0-1_arm64.deb",
+  "sha256": "738be59db390fe6df73b881117e76289f858d350a3d1153402eb79463861a630",
+  "size": 2146496,
+  "package": "zerolink-agent",
+  "version": "1.0.0-1",
+  "architecture": "arm64",
+  "uploaded_by": "Level6me",
+  "uploader_email": "level6me@users.noreply.github.com"
+}
