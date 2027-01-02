@@ -1,0 +1,11 @@
+{
+  "filename": "zerotodo_1.0.0_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/wwhebian-sudo-d6aeb139-89cd-4eea-9c1b-32fe1114a550__zerotodo_1.0.0_arm64.deb",
+  "sha256": "58c40fd3931413ab9a36825acdf31756de1fdd7ca26f5ea00cf691e0ca7f88fc",
+  "size": 33336,
+  "package": "zerotodo",
+  "version": "1.0.0",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
