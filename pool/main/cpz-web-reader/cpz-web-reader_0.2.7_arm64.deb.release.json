@@ -1,0 +1,11 @@
+{
+  "filename": "cpz-web-reader_0.2.7_arm64.deb",
+  "url": "https://github.com/jmas/packages/releases/download/czdev-buffer/cpz-web-reader_0.2.7_arm64.deb",
+  "sha256": "4a3d732000499793abb87f29dfd30812b3757bfc264b62450a06cc27b52821d3",
+  "size": 1343772,
+  "package": "cpz-web-reader",
+  "version": "0.2.7",
+  "architecture": "arm64",
+  "uploaded_by": "jmas",
+  "uploader_email": "jmas@users.noreply.github.com"
+}
