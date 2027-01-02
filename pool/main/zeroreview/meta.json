@@ -1,0 +1,40 @@
+{
+  "title": "ZeroReview",
+  "summary": "Track your cardputer.cc AppStore PR reviews, CI checks & mirror sync.",
+  "categories": [
+    "System Tools",
+    "Development"
+  ],
+  "screenshots": [
+    "screenshots/01_queue.png",
+    "screenshots/02_detail.png",
+    "screenshots/03_sync.png",
+    "screenshots/04_settings.png"
+  ],
+  "description": "A clean 320x170 native framebuffer (/dev/fb0 RGB565) app for M5Stack CardputerZero that tracks your own cardputer.cc (CardputerZero/packages) app submissions, CI check runs, reviewer comments, and 3-stage publishing pipeline (PR Review -> Global Hub -> CN Mirror). Supports both czdev publish and dev.cardputer.cc portal submissions, in-app GitHub username setup (press U, no SSH needed), offline cache fallback, soft two-tone chime alerts, bare 46-key arrow navigation (Z/C/F/X), and 1.5s long-press ESC exit with progress bar.",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroReview",
+  "icon": "zeroreview.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZREV",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "ZeroReview",
+      "summary": "查看你提交到 cardputer.cc 商店的应用审核进度、CI 检查与双源同步状态。"
+    }
+  },
+  "published_at": "2026-12-30T12:50:18+00:00",
+  "updated_at": "2026-12-30T12:50:18+00:00"
+}
