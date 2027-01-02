@@ -1,0 +1,11 @@
+{
+  "filename": "zerocalc_1.0.0-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/wwccyy2912-3b10014d-acb8-4302-ab43-84f0ae86c330__zerocalc_1.0.0-rev1_arm64.deb",
+  "sha256": "d2109507bfaf9e659bc02a362cc2ebdabe0fbb78e36087708683ed11dc3e0551",
+  "size": 221256,
+  "package": "zerocalc",
+  "version": "1.0.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "wwccyy2912",
+  "uploader_email": "wwccyy2912@users.noreply.github.com"
+}
