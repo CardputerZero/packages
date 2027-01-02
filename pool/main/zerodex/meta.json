@@ -1,0 +1,40 @@
+{
+  "title": "ZeroDex",
+  "summary": "Offline pocket object detection Pokedex (80 classes in Chinese).",
+  "categories": [
+    "AI",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/01_demo.png",
+    "screenshots/02_demo.png",
+    "screenshots/03_demo.png",
+    "screenshots/04_demo.png"
+  ],
+  "description": "ZeroDex turns M5Stack CardputerZero into a 100% offline pocket object detection Pokedex built natively for the 320x170 /dev/fb_lcd (RGB565), 46-key tca8418c keyboard, and 8MP imx219 camera. Powered by NanoDet-Plus-m 320 (COCO 80 classes in Chinese) on Cortex-A53-compatible ONNX Runtime 1.17.3 (~350-400 ms per shot), fast rpicam-vid 1640:1232:8:P startup (~2.1s), YCbCr fast path rendering, 1.0x-4.0x centered zoom via F/X keys, non-overlapping bounding box labels, shutter sound via aplay, and a collectible scan history gallery (X/80 species).",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroDex",
+  "icon": "zerodex.png",
+  "permissions": {
+    "camera": true,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZDEX",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "ZeroDex 口袋图鉴",
+      "summary": "纯离线口袋拍照识物图鉴（NanoDet-Plus-m 320，80 类中文标签，支持变焦与历史图鉴）。"
+    }
+  },
+  "published_at": "2026-12-28T21:38:16+00:00",
+  "updated_at": "2026-12-28T21:38:16+00:00"
+}
