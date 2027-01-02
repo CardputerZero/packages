@@ -1,0 +1,11 @@
+{
+  "filename": "portalpass_0.1.2_arm64.deb",
+  "url": "https://github.com/Moo93egy/packages/releases/download/czdev-buffer/portalpass_0.1.2_arm64.deb",
+  "sha256": "af1b0dabae7d8f9f90274c615371cbc75c46289a21762a8888a9282f84d7236c",
+  "size": 1979434,
+  "package": "portalpass",
+  "version": "0.1.2",
+  "architecture": "arm64",
+  "uploaded_by": "Moo93egy",
+  "uploader_email": "Moo93egy@users.noreply.github.com"
+}
