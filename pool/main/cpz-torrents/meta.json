@@ -1,0 +1,35 @@
+{
+  "title": "Torrents",
+  "summary": "Download and seed torrents on your CardputerZero.",
+  "categories": [
+    "Other"
+  ],
+  "screenshots": [
+    "screenshots/list.png",
+    "screenshots/detail.png",
+    "screenshots/add.png",
+    "screenshots/settings.png",
+    "screenshots/empty.png",
+    "screenshots/delete-dialog.png"
+  ],
+  "description": "Torrents is a BitTorrent client for the CardputerZero.\n\nWhy it exists: the CardputerZero is a pocket Linux computer with Wi-Fi, a card slot, a battery and a keyboard. It can fetch a Linux image, a document bundle or media over BitTorrent and keep sharing it back without a desktop running. Torrents brings that workflow to Gh0st with a small Transmission-like interface: one transfer list, one detail page, one Add screen and a short settings list.\n\nWhat it does:\n- Adds magnet links, HTTP and HTTPS .torrent URLs, local .torrent files, and .torrent files opened from Files.\n- Pastes a link from the shared clipboard with Alt+V or Ctrl+V, or lets you type it into the Add field.\n- Picks a .torrent file in Files with Ctrl+O, starting in Downloads.\n- Downloads and seeds finished files until paused or until the seed ratio is reached.\n- Pauses, resumes, removes a torrent from the list, or deletes its files after a held confirmation.\n- Limits download and upload speed, changes the download folder, sets the seed ratio and the peer port.\n- Runs behind another app or while the device is locked, and remembers torrents and their progress across starts.\n\nThe engine is librqbit, written in Rust, on a background runtime thread; the interface runs on Gh0st SDK v1.\n\nDemo video: https://youtu.be/ZMsxSAQ5AL8",
+  "license": "MIT",
+  "source_repo": "https://github.com/jmas/cpz-torrents",
+  "icon": "icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "TRNT",
+  "author": {
+    "github": "jmas",
+    "display_name": "Olex Maslakov"
+  },
+  "published_at": "2026-12-28T15:54:21+00:00",
+  "updated_at": "2026-12-28T15:54:21+00:00"
+}
