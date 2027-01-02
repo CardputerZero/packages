@@ -1,0 +1,31 @@
+{
+  "title": "CZ Deck Link",
+  "summary": "Connect the CZ Deck Android app over Wi-Fi, Bluetooth or USB",
+  "description": "Companion for the CZ Deck Android app (installed on your phone separately). Shows the address and SSH key fingerprint to check on the phone, and turns on SSH, Bluetooth or USB networking when you press a key and enter your sudo password. Bluetooth installs a small root service (czdeck-bt) that forwards to SSH. USB mode edits the boot config and takes over the right-hand USB-C port. Both can be removed from the same screen.",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/status.png",
+    "screenshots/password.png"
+  ],
+  "icon": "store-icon.png",
+  "license": "GPL-3.0-or-later",
+  "author": {
+    "github": "Kostadinosk",
+    "display_name": "Konstantinos Kourtis"
+  },
+  "share_code": "LINK",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": true,
+    "external_display": false
+  },
+  "source_repo": "https://github.com/Kostadinosk/cz-deck-link",
+  "published_at": "2026-12-29T12:22:43+00:00",
+  "updated_at": "2026-12-30T11:29:38+00:00"
+}
