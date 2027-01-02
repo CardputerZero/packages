@@ -1,0 +1,41 @@
+{
+  "title": "ZeroStock",
+  "summary": "Bilingual pocket stock monitor with K-line MA/vol, CNY portfolio & alerts.",
+  "categories": [
+    "System Tools",
+    "Lifestyle"
+  ],
+  "screenshots": [
+    "screenshots/01_watchlist.png",
+    "screenshots/02_intraday.png",
+    "screenshots/03_kline_en.png",
+    "screenshots/04_portfolio_en.png",
+    "screenshots/05_search.png"
+  ],
+  "description": "Bilingual (ZH/EN) pocket stock monitor and simulated portfolio terminal for M5Stack CardputerZero (320x170). Runs natively on /dev/fb0 (RGB565) with exclusive tca8418c keyboard grab, verified 46-key mapping (bare F/X/Z/C arrows, S search, E language toggle, sym+B decimal dot, W CSV export, 1.2s hold ESC exit), and FBIOBLANK auto-wake.\n\nFeatures:\n- Mixed A-share / HK / US / ETF / Index real-time quotes (SSE, HSI, IXIC rotating topbar)\n- Intraday price + golden VWAP average line + volume histogram\n- Daily / Weekly K-line candlesticks + MA5 / MA10 + volume bars + interactive crosshair cursor (Z/C)\n- Simulated portfolio with live USDCNY/HKDCNY conversion to CNY and CSV export\n- Price/move-% alerts with onboard speaker chime, persistent cooldown, and optional webhook\n- Adaptive trading-hours polling interval for battery life",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroStock",
+  "icon": "zerostock.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZSTK",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "股零 ZeroStock",
+      "summary": "中英双语口袋盯盘终端：A股/港股/美股、分时均价、K线十字光标、折合CNY模拟持仓与到价预警。"
+    }
+  },
+  "published_at": "2026-12-30T05:29:35+00:00",
+  "updated_at": "2026-12-30T05:29:35+00:00"
+}
