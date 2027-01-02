@@ -1,6 +1,6 @@
 {
   "title": "ZeroNote",
-  "summary": "Offline pocket OneNote-style Markdown notebook with Pinyin IME and ZeroTodo sync.",
+  "summary": "Offline pocket OneNote Markdown notebook with Pinyin IME and ZeroTodo sync.",
   "categories": [
     "Creative & Office"
   ],
@@ -24,7 +24,7 @@
     "background_service": false,
     "external_display": false
   },
-  "share_code": "ZNOT",
+  "share_code": "ZNT1",
   "author": {
     "display_name": "wwhebian-sudo",
     "github": "wwhebian-sudo"
