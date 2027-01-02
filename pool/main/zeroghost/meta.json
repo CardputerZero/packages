@@ -1,0 +1,39 @@
+{
+  "title": "ZeroGhost",
+  "summary": "13-floor cyberpunk 2D stealth game with EMP, lasers, vaults, and ZH/EN UI.",
+  "categories": [
+    "Games"
+  ],
+  "screenshots": [
+    "screenshots/01_title_zh.png",
+    "screenshots/02_gameplay_f01.png",
+    "screenshots/03_gameplay_f11.png",
+    "screenshots/04_select_zh.png"
+  ],
+  "description": "ZeroGhost brings crisp, fast 2D cyberpunk stealth gameplay natively to M5Stack Cardputer Zero (320x170 RGB565).\n\nHighlights:\n- 13 progressive stealth floors with sentries, fast quad-rotor drones, shadow alcoves, high-value vaults (rotating lockpick dial), EMP terminals (with live linked conduit lines), timed dual laser grids, and keypad-locked security doors.\n- 2x supersampled clean dark corridors & bloomed neon walls for effortless readability at 320x170.\n- Electronic decoy (Q) and moving hologram clone (R) gadgets, S/A/B ghost ranking, and floor select menu (S, press U to unlock all).\n- Instant bilingual ZH/EN UI toggle (L), looping stealth BGM with independent volume (-/+), Red Alert heartbeat pulse, backlight micro-flash feedback, and persisted settings.\n- Full Cardputer Zero Key Support: F/X/Z/C navigation without Fn, keys 4-8 aligned pause action bar, ESC short-press pause / long-press 1s exit to HOME.",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroGhost",
+  "icon": "zeroghost.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZG01",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "Zero潜影 ZeroGhost",
+      "summary": "13 关赛博朋克 2D 潜行游戏：视线锥、EMP 终端、撬锁金库、双激光网、密码门禁与中英双语。"
+    }
+  },
+  "published_at": "2027-01-02T14:45:00+00:00",
+  "updated_at": "2027-01-02T14:45:00+00:00"
+}
