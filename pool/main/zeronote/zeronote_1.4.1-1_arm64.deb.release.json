@@ -1,0 +1,11 @@
+{
+  "filename": "zeronote_1.4.1-1_arm64.deb",
+  "url": "https://github.com/wwhebian-sudo/ZeroNote/releases/download/v1.4.1/zeronote_1.4.1-1_arm64.deb",
+  "sha256": "3e92e6599cee644049c94a8a78fa8162e5ded172370e1a59f363a6791928404a",
+  "size": 33608,
+  "package": "zeronote",
+  "version": "1.4.1-1",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}

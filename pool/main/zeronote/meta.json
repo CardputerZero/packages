@@ -1,0 +1,40 @@
+{
+  "title": "ZeroNote",
+  "summary": "Offline pocket OneNote Markdown notebook with Pinyin IME and ZeroTodo sync.",
+  "categories": [
+    "Creative & Office"
+  ],
+  "screenshots": [
+    "screenshots/01_list_zh.png",
+    "screenshots/02_view_wrap.png",
+    "screenshots/03_pinyin_input.png",
+    "screenshots/04_daily_review.png",
+    "screenshots/05_tags.png"
+  ],
+  "description": "ZeroNote turns M5Stack Cardputer Zero into a lightweight, 100% offline pocket OneNote.\n\nHighlights:\n- Three-Level Structure: Notebook -> Section -> Page, stored as plain UTF-8 Markdown files with SQLite index for instant Chinese/English search and #tag browsing.\n- Soft-Wrap Block Reader & Editor: Pixel-accurate soft wrap (W toggle), # Headings, > Quotes, interactive - [ ] checkboxes (Space), Q/E paging, K/J line reordering, and cached rendering.\n- Offline Chinese Pinyin IME: Reuses shared SQLite Pinyin index with 25-candidate paging, user frequency memory, auto Chinese punctuation (Shift for ASCII), and multi-line cursor editing.\n- Deep ZeroTodo Synergy: Send or batch-sync unchecked todos (deduplicated), auto-pull completed status on page open, generate one-click Daily Review pages, and reverse-archive completed tasks.\n- Complete Pocket UX: Templates, persistent Trash, rolling daily tar.gz backups, 4-digit PIN privacy lock, idle auto-dim, always-visible CN/EN toggle (G key), and ESC 1.5s long-press exit progress bar.",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroNote",
+  "icon": "zeronote.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZNT1",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "零笔记 ZeroNote",
+      "summary": "纯本机离线口袋版 OneNote：三级 Markdown 笔记、离线拼音输入与 ZeroTodo 双向联动。"
+    }
+  },
+  "published_at": "2027-01-02T13:10:18+00:00",
+  "updated_at": "2027-01-02T13:10:18+00:00"
+}
