@@ -1,0 +1,34 @@
+{
+  "title": "kvxcam",
+  "summary": "A creative camera with analog feel for the cardputer zero",
+  "description": "A standalone port of the Camera from kvxputerzero \r\nA creative camera and gallery for the **M5Stack Cardputer Zero** (320x170) and the\r\n**HackberryPi CM5** (720x720). 51 live filters, film-style multiple exposures with masks, video,\r\nself-timer and a phone remote, all from the keyboard. It is the camera of kvxputerzero as an app of\r\nits own, and it opens straight into the viewfinder.",
+  "categories": [
+    "Creative & Office",
+    "Media"
+  ],
+  "license": "GPL-3.0",
+  "share_code": "KVXC",
+  "source_repo": "https://github.com/kvx17/kvxcam",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": false,
+    "camera": true,
+    "external_display": false,
+    "imu": false,
+    "microphone": true,
+    "network": false
+  },
+  "author": {
+    "display_name": "kvx17",
+    "github": "kvx17"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png"
+  ],
+  "icon": "kvxcam_icon.png",
+  "published_at": "2027-01-02T18:05:59+00:00",
+  "updated_at": "2027-01-02T18:05:59+00:00"
+}
