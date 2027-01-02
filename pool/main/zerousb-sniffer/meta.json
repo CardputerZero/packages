@@ -1,0 +1,33 @@
+{
+  "title": "ZeroUSB",
+  "summary": "双模USB抓包与文件还原工具| Dual-mode USB sniffer & file recovery",
+  "description": "【核心功能】\r\n• 双抓包模式：\r\n  - 直连模式（Direct / usbmon）：无需额外硬件，直接通过 Linux usbmon + dumpcap 抓取接入本机 USB 口的设备流量。\r\n  - 硬件嗅探模式（Sniffer）：内置针对 CM0 优化的 ARM64 usb_sniffer，支持外接 USB Sniffer Pro 透传嗅探，提供自动速率探测（HS 480M / FS 12M / LS 1.5M）与实时 IN+NAK 杂帧过滤。\r\n• 离线流式文件还原与预览：逐 Block 流式解析 .pcapng（峰值内存 ≤ 25 MB），自动识别并提取 JPEG/PNG/GIF/WEBP/PDF/ZIP/MP4/WAV/TXT 文件，标注完整性（OK / Partial / Enc），支持机内缩略图与文本预览。\r\n• 防卡死与历史管理：内置单次抓包体积上限、历史文件数量上限自动轮转、以及长按 ESC 防误触退出保护。\r\n• 按键操作：F/Z/X/C 方向导航，数字键 4-8 底部软键，ESC 返回（运行中长按 3 秒退出）。\r\n\r\n---\r\n\r\n[Key Features]\r\n• Dual Capture Modes:\r\n  - Direct Mode (usbmon): Zero extra hardware required — captures USB devices attached directly to CardputerZero via Linux usbmon + dumpcap.\r\n  - Hardware Sniffer Mode: Bundles CM0-tuned ARM64 usb_sniffer for USB Sniffer Pro hardware taps, featuring two-stage speed auto-detection (HS 480M / FS 12M / LS 1.5M) and real-time IN+NAK noise filtering.\r\n• Streaming Offline File Recovery & Preview: Parses .pcapng block-by-block (<= 25 MB peak RAM), carves JPEG/PNG/GIF/WEBP/PDF/ZIP/MP4/WAV/TXT payloads with integrity status (OK / Partial / Enc), and supports on-device image thumbnail & text preview.\r\n• Safe Capture & History Limits: Configurable per-capture size caps, automatic history rotation, and long-press ESC exit protection.\r\n• Controls: F/Z/X/C navigation, number keys 4-8 for bottom softkeys, ESC to go back (hold 3s to exit while active).",
+  "categories": [
+    "Development",
+    "Hardware & IoT"
+  ],
+  "license": "MIT",
+  "share_code": "ZUSB",
+  "source_repo": "https://github.com/ZevinLeo/ZeroUSB-Sniffer",
+  "permissions": {
+    "additional_hardware": true,
+    "background_service": false,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "ZevinLeo",
+    "github": "ZevinLeo"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "icon": "zerousb-sniffer_icon.png",
+  "published_at": "2027-01-02T11:57:39+00:00",
+  "updated_at": "2027-01-02T11:57:39+00:00"
+}
