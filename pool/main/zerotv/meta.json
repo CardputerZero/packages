@@ -1,0 +1,39 @@
+{
+  "title": "ZeroTV",
+  "summary": "Live IPTV player with auto HDMI detection, IR remote, ZH/EN, and LAN M3U import.",
+  "categories": [
+    "Media"
+  ],
+  "screenshots": [
+    "screenshots/01_list_zh.png",
+    "screenshots/02_list_en.png",
+    "screenshots/03_web_import.png",
+    "screenshots/04_help.png"
+  ],
+  "description": "ZeroTV turns M5Stack Cardputer Zero into a pocket TV and mini set-top box.\n\nHighlights:\n- Auto HDMI Hot-Plug Detection: Dynamically checks /sys/class/drm/card*-HDMI-*/status and automatically switches mpv between the built-in 320x170 SPI LCD (DRM + PipeWire audio) and external HDMI displays (Wayland fullscreen + ALSA vc4hdmi audio, 480x270 smooth scaling).\n- Bilingual (ZH/EN) UI & Synced OSD: Press L to switch Chinese/English instantly across menus, bottom bar, help page, and OSD (battery %, time, volume bar).\n- Phone Web Import & One-Click mpv Live Probe: Press 8 or W to open an on-demand LAN web page (:8088) for pasting M3U URLs, uploading .m3u/.txt files, or running real mpv decode verification directly on Zero.\n- Full Cardputer Zero Key & IR Support: F/X/Z/C navigation without Fn, keys 4-8 aligned icon bar, ESC short-press back / long-press home, plus direct /dev/lirc1 NEC decoding for the included Cardputer-Adv IR remote firmware.\n\nSource repository also includes the bilingual M5Stack Cardputer-Adv infrared remote firmware under adv_ir_remote/.",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroTV",
+  "icon": "zerotv.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": true
+  },
+  "share_code": "ZTV1",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "零电视 ZeroTV",
+      "summary": "支持 HDMI 自动识别切换大屏、中英双语、红外遥控与手机导源测活的电视直播播放器。"
+    }
+  },
+  "published_at": "2027-01-02T12:29:47+00:00",
+  "updated_at": "2027-01-02T12:29:47+00:00"
+}
