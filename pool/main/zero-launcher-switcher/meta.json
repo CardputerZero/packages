@@ -1,0 +1,35 @@
+{
+  "title": "Zero Launcher Switcher",
+  "summary": "一个新的启动器，配置管理员凭据，一键将完整 Zero 启动器部署到系统，并随时切换到它。",
+  "description": "Zero 启动器切换是 CardputerZero 上的独立启动器部署与切换工具。它用于把功能完整的 Zero Launcher 安装到设备，并在部署完成后从官方 APPLaunch 切换过去。\r\n\r\n 应用本身只负责部署和切换，不会把部署功能塞进启动器设置里。首次打开后，按以下流程操作：\r\n\r\n 1. 输入管理员用户名：root 或当前设备用户；\r\n 2. 输入管理员密码；\r\n 3. 点击“部署”执行完整部署；\r\n 4. 部署完成后点击“切换到启动器”；\r\n 5. 系统会重新启动 tty1 会话并进入 Zero Launcher。\r\n\r\n 部署过程会完成以下操作：\r\n\r\n - 将完整 Zero Launcher 安装到 /usr/local/bin/zero-launcher\r\n - 安装特权辅助程序 zero-priv、启动器切换脚本 zero-launcher-switch 和守护运行脚本 zero-launcher-run\r\n - 写入经过 visudo 校验的 sudoers 规则，仅授权启动器使用必要的辅助命令\r\n - 在用户登录配置中加入 tty1 自动启动入口\r\n - 配置 getty 自动登录和 tty1 启动流程\r\n - 屏蔽官方 APPLaunch 与 fb_load 的自动启动，避免抢占显示和输入\r\n - 安装 Zero Launcher 桌面入口与图标\r\n - 清理旧版重复的启动器桌面项和图标\r\n - 部署失败时尽可能回滚已经修改的文件和服务状态\r\n\r\n 部署完成后，点击“切换到启动器”会停止官方 APPLaunch 和当前切换工具，启动新的 tty1 会话并进入完整 Zero Launcher。之后可以在 Zero Launcher 的设置中选择“切换到官方桌面”返回官方启动器，也可以再次运行本工具重新部署。\r\n\r\n 完整 Zero Launcher 提供以下功能：\r\n\r\n - 自定义主界面、应用启动器、滑动窗口和全部应用抽屉\r\n - 亮度、音量、按键音、字体、主题、图标风格和界面缩放设置\r\n - 自动锁屏、锁屏后延时熄屏、长按自定义按键锁屏\r\n - 支持三连 OK 解锁或锁屏密码解锁，带圆点进度与错误抖动提示\r\n - 锁屏/熄屏时自动降低 CPU 频率、暂停音频输出、关闭面板背光并真正熄灭背光\r\n - Wi-Fi、以太网和蓝牙管理\r\n - 时间、时区、NTP 同步和手动时间设置\r\n - 存储空间、USB 设备管理和清理工具\r\n - 电池电量、健康度、电压、电流、温度和功耗信息\r\n - 系统诊断信息导出\r\n - SSH 连接配置、密钥和 known_hosts 管理\r\n - 终端、CLI、Python 和 IP 信息页面\r\n - 外部应用详情、启动统计、隐藏和卸载管理\r\n - 官方桌面与 Zero Launcher 之间自由切换\r\n\r\n 安全说明：\r\n\r\n - 用户名和密码仅用于本次部署或切换操作，不会保存到配置文件，也不会写入日志。\r\n - 支持 root 账户认证，也支持当前具有管理员权限的用户通过 sudo 认证。\r\n - 密码只通过标准输入传递给系统认证流程，不会出现在命令行参数中。\r\n - 部署后的 sudoers 规则仅放行 zero-priv 辅助程序。\r\n\r\n 权限说明：\r\n\r\n - 网络权限：用于 Wi-Fi 管理、NTP/时间同步、SSH 连接和网络状态查询。\r\n - 附加硬件权限：用于屏幕背光、LED、电池状态和设备存储等硬件功能。\r\n - 相机、麦克风、IMU、后台服务、外部显示权限均未使用。\r\n\r\n 适用设备：CardputerZero（ARM64 Linux 环境，已安装官方 APPLaunch）。首次部署需要管理员认证。",
+  "categories": [
+    "System Tools"
+  ],
+  "license": "MIT",
+  "share_code": "HZYZ",
+  "source_repo": "https://github.com/hzykiss/CardputerZero-Launcher",
+  "permissions": {
+    "additional_hardware": false,
+    "background_service": true,
+    "camera": false,
+    "external_display": false,
+    "imu": false,
+    "microphone": false,
+    "network": false
+  },
+  "author": {
+    "display_name": "hzy",
+    "github": "hzykiss"
+  },
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png",
+    "screenshots/screenshot-3.png",
+    "screenshots/screenshot-4.png",
+    "screenshots/screenshot-5.png"
+  ],
+  "icon": "zero-launcher-switcher_icon.png",
+  "published_at": "2026-12-31T05:43:31+00:00",
+  "updated_at": "2026-12-31T05:43:31+00:00"
+}

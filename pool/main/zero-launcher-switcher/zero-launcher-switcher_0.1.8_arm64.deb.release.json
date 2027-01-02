@@ -1,0 +1,11 @@
+{
+  "filename": "zero-launcher-switcher_0.1.8_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/hzykiss-4d81395d-e15e-4f67-9aab-6f92b424b99c__zero-launcher-switcher_0.1.8_arm64.deb",
+  "sha256": "4de4291492916fb9d2be70cb4350c4dd6ef69e6c332ec4a747587bf3a88fbb3b",
+  "size": 813220,
+  "package": "zero-launcher-switcher",
+  "version": "0.1.8",
+  "architecture": "arm64",
+  "uploaded_by": "hzykiss",
+  "uploader_email": "hzykiss@users.noreply.github.com"
+}
