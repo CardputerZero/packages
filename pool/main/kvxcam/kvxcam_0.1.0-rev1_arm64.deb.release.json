@@ -1,0 +1,11 @@
+{
+  "filename": "kvxcam_0.1.0-rev1_arm64.deb",
+  "url": "https://github.com/CardputerZero/packages/releases/download/staging/kvx17-5c192917-b251-4b93-a4d5-54228cc6546a__kvxcam_0.1.0-rev1_arm64.deb",
+  "sha256": "a5ec5c21fb6cea76da90e1408a8d0248592b76f614be7186df13da07b824e5e1",
+  "size": 4567988,
+  "package": "kvxcam",
+  "version": "0.1.0-rev1",
+  "architecture": "arm64",
+  "uploaded_by": "kvx17",
+  "uploader_email": "kvx17@users.noreply.github.com"
+}
