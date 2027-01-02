@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: read
+  actions: read  # verify the original portal run and its bot-created head
 
 jobs:
   validate:
@@ -41,6 +42,19 @@ jobs:
           # Run the validator from the trusted base, never from the PR checkout.
           script=$(mktemp "$RUNNER_TEMP/validate-package-pr.XXXXXX")
           git show "$BASE_SHA:.github/scripts/validate-package-pr.sh" > "$script"
+          if [[ "$PR_AUTHOR" == 'github-actions[bot]' ]]; then
+            resolver=$(mktemp "$RUNNER_TEMP/portal-identity.XXXXXX")
+            git show "$BASE_SHA:.github/scripts/portal_identity.py" > "$resolver"
+            if ! PR_AUTHOR=$(python3 -I "$resolver"); then
+              mkdir -p /tmp/out
+              printf '%s\n' '## ❌ Package Validation Failed' '' \
+                'Could not verify the original portal submission. Maintainer review required.' \
+                '无法核实门户原始投稿，请维护者复核。' > /tmp/out/result.md
+              echo 'status=failure' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            export PR_AUTHOR
+          fi
           bash -e "$script"
 
       - name: Upload validation result

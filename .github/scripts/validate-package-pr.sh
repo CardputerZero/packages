@@ -20,8 +20,8 @@ if ! DIFF_BASE_SHA=$(git merge-base "$BASE_SHA" "$HEAD_SHA"); then
   exit 0
 fi
 
-# Ownership is first-come-first-served by GitHub login. For all submissions the
-# PR author login is trusted, so it is the authoritative uploader key.
+# Ownership is first-come-first-served by GitHub login. PR_AUTHOR is the GitHub
+# author for direct submissions or the verified submitter for portal PRs.
 author_lc=$(printf '%s' "$PR_AUTHOR" | tr '[:upper:]' '[:lower:]')
 
 # A submission may only touch its own pool entry. Anything else — a
@@ -228,7 +228,7 @@ PY
   if [[ -z "$manifest_owner" ]]; then
     ERRORS="${ERRORS}- ❌ \`$manifest\` is missing \`uploaded_by\` (should be your GitHub login '${PR_AUTHOR}'; re-run \`czdev publish\`)\n"; ERRORS_ZH="${ERRORS_ZH}- ❌ \`$manifest\` 缺少 \`uploaded_by\`（应为你的 GitHub 登录名 '${PR_AUTHOR}'；请重新运行 \`czdev publish\`）\n"
   elif [[ "$manifest_owner" != "$author_lc" ]]; then
-    ERRORS="${ERRORS}- ❌ \`$manifest\` records uploaded_by '@${manifest_owner}' but the PR author is '@${PR_AUTHOR}'\n"; ERRORS_ZH="${ERRORS_ZH}- ❌ \`$manifest\` 记录的 uploaded_by 为 '@${manifest_owner}'，但 PR 作者为 '@${PR_AUTHOR}'\n"
+    ERRORS="${ERRORS}- ❌ \`$manifest\` records uploaded_by '@${manifest_owner}' but the verified submitter is '@${PR_AUTHOR}'\n"; ERRORS_ZH="${ERRORS_ZH}- ❌ \`$manifest\` 记录的 uploaded_by 为 '@${manifest_owner}'，但核实的投稿人为 '@${PR_AUTHOR}'\n"
   fi
 
   # Existing owner + latest version from the manifests on base.
