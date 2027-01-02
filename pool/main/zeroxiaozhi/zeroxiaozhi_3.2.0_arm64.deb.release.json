@@ -1,0 +1,11 @@
+{
+  "filename": "zeroxiaozhi_3.2.0_arm64.deb",
+  "url": "https://github.com/wwhebian-sudo/ZeroXiaoZhi/releases/download/v3.2.0/zeroxiaozhi_3.2.0_arm64.deb",
+  "sha256": "8b8c19124686d37c5f3f56091bbd4da33c065602adf8f2f72d3d87229bbc659d",
+  "size": 40896,
+  "package": "zeroxiaozhi",
+  "version": "3.2.0",
+  "architecture": "arm64",
+  "uploaded_by": "wwhebian-sudo",
+  "uploader_email": "wwhebian-sudo@users.noreply.github.com"
+}
