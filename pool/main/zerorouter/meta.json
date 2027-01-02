@@ -1,0 +1,45 @@
+{
+  "title": "ZeroRouter",
+  "summary": "Router for the Ethernet ports, with DHCP, VLANs, 1:1 NAT, OSPF and a web page.",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/01-home.png",
+    "screenshots/02-ports.png",
+    "screenshots/07-network.png",
+    "screenshots/08-machines.png",
+    "screenshots/11-one-to-one.png",
+    "screenshots/13-routes.png"
+  ],
+  "description": "ZeroRouter makes a router of the Cardputer Zero and its Ethernet ports: the built-in one and USB Ethernet adapters.\n\nYou choose what each port does. One is the internet side, by cable or by Wi-Fi. The others belong to networks behind the Zero, each with its own addresses, DHCP and rules. A VLAN on a port acts like a port of its own, and Wi-Fi can be a hotspot for one of the networks. An adapter keeps its job when you plug it into another USB socket.\n\nFor machines and plants: 1:1 addresses give machines with awkward built-in addresses their own address on the other side, for one machine or a whole network. Machines without a router set can be reached too.\n\nAlso: port forwards, fixed addresses and names for machines, blocking a machine, a speed limit per network, fixed routes, and OSPF, BGP or RIP through FRRouting, which you install once with one command.\n\nA web page with a password shows the same settings in a browser. It is off until you switch it on, and closed to the internet side unless you open it.\n\nBefore ZeroRouter hands out addresses it looks for another DHCP server on the cable, and stays silent when there is one. Switched off, it takes back its rules, routes and port settings.\n\nIPv4 only. The web page is not encrypted: use it in networks you trust.",
+  "locales": {
+    "zh-CN": {
+      "title": "ZeroRouter",
+      "summary": "以太网口路由器：DHCP、VLAN、防火墙、1:1 地址映射、OSPF/BGP/RIP 和网页管理"
+    },
+    "ar": {
+      "title": "ZeroRouter",
+      "summary": "موجّه لمنافذ الإيثرنت: DHCP وVLAN وجدار حماية وعناوين 1:1 وOSPF وصفحة ويب"
+    }
+  },
+  "license": "MIT",
+  "source_repo": "https://github.com/Moo93egy/cardputer-zero-apps",
+  "icon": "zerorouter-256.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": false,
+    "background_service": true,
+    "external_display": false
+  },
+  "share_code": "ZRTR",
+  "author": {
+    "github": "Moo93egy",
+    "display_name": "Osama"
+  },
+  "published_at": "2026-12-28T19:18:33+00:00",
+  "updated_at": "2026-12-28T19:18:33+00:00"
+}
