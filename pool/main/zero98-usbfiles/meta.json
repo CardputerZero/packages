@@ -1,0 +1,40 @@
+{
+  "title": "Zero98 USB Files",
+  "summary": "Browse and copy your folders from a computer over USB, like a phone",
+  "categories": [
+    "System Tools"
+  ],
+  "screenshots": [
+    "screenshots/screenshot-0.png",
+    "screenshots/screenshot-1.png",
+    "screenshots/screenshot-2.png"
+  ],
+  "description": "Shares your home folder (Downloads, Documents, Pictures and the rest) with a computer over USB using MTP, the protocol phones use. Files stay on the CardputerZero, so both sides can use them at the same time and there is nothing to eject. Set the side switch to Slave and plug the right-hand USB-C port into the computer. Windows and Linux need nothing extra; on a Mac use OpenMTP. Press R to refresh the computer's view. Starting the USB connection asks for your password once through sudo; the app itself runs as you, and the MTP server runs as you too, so it can only reach what you can. Includes uMTP-Responder 1.8.1 (GPL-3.0-or-later). Windows 98 look, with light and dark themes (W switches). (Formerly USB Files.)",
+  "locales": {
+    "ja": {
+      "summary": "スマホのように、USB でパソコンからフォルダを閲覧・コピー"
+    },
+    "zh-CN": {
+      "summary": "像手机一样，通过 USB 在电脑上浏览和复制你的文件夹"
+    }
+  },
+  "license": "GPL-3.0-or-later",
+  "source_repo": "https://github.com/Gr00vyZero/zero98-usbfiles",
+  "icon": "zero98-usbfiles_icon.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": false,
+    "additional_hardware": false,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "USBF",
+  "author": {
+    "display_name": "Gr00vyZero",
+    "github": "Gr00vyZero"
+  },
+  "published_at": "2027-01-01T21:01:24+00:00",
+  "updated_at": "2027-01-01T21:01:24+00:00"
+}
