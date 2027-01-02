@@ -1,0 +1,40 @@
+{
+  "title": "ZeroConsole",
+  "summary": "Pocket USB serial console tool for Cisco, Ruijie, and Huawei switches & routers.",
+  "categories": [
+    "System Tools",
+    "Hardware & IoT"
+  ],
+  "screenshots": [
+    "screenshots/01_terminal.png",
+    "screenshots/02_menu.png",
+    "screenshots/03_wizard.png",
+    "screenshots/04_export.png"
+  ],
+  "description": "ZeroConsole turns M5Stack CardputerZero into a pocket USB-to-Serial console terminal for network engineers. Built natively for 320x170 /dev/fb0 (RGB565) with tca8418c input (no-Fn menu nav via F/Z/X/C and ;/,/./, hold ESC 2s to exit). Supports Cisco IOS, Ruijie RGOS, and Huawei VRP with YAML config wizards, error-pause injection, auto-paging backup, session logging, built-in log viewer, two-step delete, modifier badges, hot-plug detection, BREAK signal, and one-click LAN web export.",
+  "license": "MIT",
+  "source_repo": "https://github.com/wwhebian-sudo/ZeroConsole",
+  "icon": "zeroconsole.png",
+  "permissions": {
+    "camera": false,
+    "microphone": false,
+    "imu": false,
+    "network": true,
+    "additional_hardware": true,
+    "background_service": false,
+    "external_display": false
+  },
+  "share_code": "ZCON",
+  "author": {
+    "display_name": "wwhebian-sudo",
+    "github": "wwhebian-sudo"
+  },
+  "locales": {
+    "zh-CN": {
+      "title": "ZeroConsole 口袋控制台",
+      "summary": "支持 Cisco / 锐捷 / 华为交换机与路由器的口袋 Console 调试工具。"
+    }
+  },
+  "published_at": "2026-12-30T13:09:43+00:00",
+  "updated_at": "2026-12-30T13:09:43+00:00"
+}
